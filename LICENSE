@@ -1,0 +1,39 @@
+Nur al-Bayan Dataset - Provisional License
+==========================================
+
+Status: PROVISIONAL. This license applies until the publisher of the book
+states its own terms in writing. The final terms will replace this file.
+
+Book text
+---------
+The text of the book «نور البيان» (5th edition), compiled by Tarek El-Saeed
+(طارق السعيد), belongs to its publisher. It is included here with the
+publisher's permission and is licensed under:
+
+  Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International
+  (CC BY-NC-ND 4.0)
+  https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+
+Attribution must name the book, its compiler and its publisher.
+
+Quranic text condition
+----------------------
+In addition to the license above: no one may alter the Quranic text in this
+dataset, in any copy, adaptation, or derived work. Any letter, diacritic or
+Quranic mark must stay exactly as published here.
+
+Tools
+-----
+Scripts and tools in this repository, if any, are licensed separately and
+say so in their own files.
+
+---
+
+الترخيص المؤقت لداتا سيت نور البيان
+
+هذا الترخيص مؤقت حتى يكتب ناشر الكتاب شروطه، ثم يحلّ محله.
+نص كتاب «نور البيان» (الطبعة الخامسة)، جمع طارق السعيد، ملك لناشره، ومنشور هنا بإذنه
+برخصة المشاع الإبداعي: النسبة، غير تجاري، منع الاشتقاق 4.0 (CC BY-NC-ND 4.0).
+ويُنسب إلى الكتاب وجامعه وناشره.
+ويُشترط فوق ذلك ألّا يغيّر أحدٌ النص القرآني في هذه البيانات ولا في أي نسخة أو عمل مأخوذ منها،
+حرفاً ولا ضبطاً ولا علامة.
