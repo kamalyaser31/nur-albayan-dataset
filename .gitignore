@@ -1,0 +1,7 @@
+# Internal review material (page crops, PDF images) is never committed
+.tmp/
+*.pdf
+*.png
+*.jpg
+*.webp
+__pycache__/
