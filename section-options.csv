@@ -117,3 +117,11 @@ page,section,option,value,reason,reviewer,date
 69,2,retint,purple:blue,story letters printed blue not purple (image p70),Kamal,2026-12-07
 74,1,retint,purple:blue,story letters printed blue not purple (image p75),Kamal,2026-12-07
 74,2,retint,purple:blue,story letters printed blue not purple (image p75),Kamal,2026-12-07
+89,2,inkcol,3:purple,ordinary-spelling column printed purple (image p90),Kamal,2026-12-07
+90,2,inkcol,2:purple,ordinary-spelling column printed purple (image p91),Kamal,2026-12-07
+91,3,inkcol,2:purple,ordinary-spelling column printed purple (image p92),Kamal,2026-12-07
+91,5,ink,purple,both columns printed purple (image p92),Kamal,2026-12-07
+92,7,inkitem,3:purple,ordinary-spelling line printed purple (image p93),Kamal,2026-12-07
+92,9,inkitem,3:purple,ordinary-spelling line printed purple (image p93),Kamal,2026-12-07
+92,10,inkitem,3:purple,ordinary-spelling line printed purple (image p93),Kamal,2026-12-07
+94,1,inkitem,"5,6,7,8:purple",hadith lines printed purple (image p95),Kamal,2026-12-07

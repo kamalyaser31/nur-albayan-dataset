@@ -169,6 +169,11 @@ def test_section_options(pages, src):
     story = {c[2] for c in find_card(pages, "p074-r02-i1")["colours"] if c[1] == "base"}
     assert story == {"blue"}, story
     assert find_card(pages, "p049-r02-i1")["colours"][0][2] == "blue"  # ink=blue
+    # inkcol / inkitem: one column or some cards of a section take another ink.
+    assert find_card(pages, "p089-r02-i2")["colours"][0][2] == "ink"
+    assert find_card(pages, "p089-r02-i3")["colours"][0][2] == "purple"
+    assert find_card(pages, "p094-r04-i1")["colours"][0][2] == "ink"
+    assert find_card(pages, "p094-r05-i1")["colours"][0][2] == "purple"
 
 
 def test_dropped_letter(pages, src):

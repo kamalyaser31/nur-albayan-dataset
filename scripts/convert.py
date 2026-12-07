@@ -360,6 +360,18 @@ def parse_item(src, page_script, section, row, band, stats, problems, where):
     old_tint, _, new_tint = cfg.get("retint", "").partition(":")
     if tint and tint == old_tint:
         tint = new_tint
+    # inkcol=<column>:<colour> and inkitem=<n>,<n>:<colour> (1-based) give the
+    # plain letters of one table column or of some cards another ink, as the
+    # ordinary-spelling column of pages 89-91 and the hadith lines of page 94.
+    ink = cfg.get("ink")
+    index = len(section["cards"])
+    for opt, place in (
+        ("inkcol", index % int(cfg.get("cols", 1)) + 1),
+        ("inkitem", index + 1),
+    ):
+        where, _, colour = cfg.get(opt, "").partition(":")
+        if str(place) in where.split(","):
+            ink = colour
 
     def colour_of(c: Char, kind: str) -> str:
         # picture_grid: the letter's forms before the picture word take strip=.
@@ -375,8 +387,8 @@ def parse_item(src, page_script, section, row, band, stats, problems, where):
             return cfg.get("inkmarks") or cfg["marks"]
         # ink=<colour>: the section prints its plain letters (and their marks)
         # in that colour instead of black, as on pages 70-71.
-        if c.role == "base" and not tint and cfg.get("ink"):
-            return cfg["ink"]
+        if c.role == "base" and not tint and ink:
+            return ink
         if c.role == "base" and tint:
             return tint
         return ROLE_COLOUR[c.role]
