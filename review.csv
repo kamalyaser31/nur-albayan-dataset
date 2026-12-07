@@ -1214,10 +1214,10 @@ p050-r08-i3,50,B1,uthmani,وَكِيلًا,agree,exact,agree,,
 p050-r08-i4,50,B1,uthmani,ثِقَالࣰا,agree_normalized,exact,agree,,
 p050-r08-i5,50,B1,uthmani,مَلُومࣰا,agree_normalized,exact,agree,,
 p051-r01-i1,51,B1,uthmani,لَبَنًا,agree,marks,mushaf_marks,mushaf: لَّبَنًا (->U+0651),as_printed
-p051-r01-i2,51,B1,uthmani,وَجِيهًا,agree,marks,mushaf_marks,mushaf: وَجِيهࣰا (U+064B>U+08F0),as_printed
+p051-r01-i2,51,B1,uthmani,وَجِيهࣰا,agree_normalized,exact,agree,,corrected
 p051-r01-i3,51,B1,uthmani,لَهۡوًا,agree,exact,agree,,
-p051-r01-i4,51,B1,uthmani,سَعۡيًا,agree,marks,mushaf_marks,mushaf: سَعۡيࣰاۚ (U+064B>U+08F0; ->U+06DA),as_printed
-p051-r01-i5,51,B1,uthmani,قُرًى,agree,marks,mushaf_marks,mushaf: قُرࣰى (U+064B>U+08F0),as_printed
+p051-r01-i4,51,B1,uthmani,سَعۡيࣰا,agree_normalized,waqf,mushaf_waqf,mushaf: سَعۡيࣰاۚ (->U+06DA),corrected
+p051-r01-i5,51,B1,uthmani,قُرࣰى,agree_normalized,exact,agree,,corrected
 p051-r02-i1,51,B1,uthmani,بِطَانَةࣰ,agree_normalized,exact,agree,,
 p051-r02-i2,51,B1,uthmani,وَبِيلࣰا,agree_normalized,exact,agree,,
 p051-r02-i3,51,B1,uthmani,حَيَوٰةࣰ,agree_normalized,exact,agree,,
@@ -1256,7 +1256,7 @@ p052-r04-i2,52,A,uthmani,وَخُذۡ بِيَدِكَ ضِغۡثࣰا,agree_nor
 p052-r05-i1,52,A,uthmani,وَكَانَ أَبُوهُمَا صَٰلِحࣰا,agree_normalized,exact,agree,,
 p052-r05-i2,52,A,uthmani,تَصۡلَىٰ نَارًا حَامِيَةࣰ,agree_normalized,exact,agree,,
 p052-r06-i1,52,A,uthmani,لَا تَرَىٰ فِيهَا عِوَجࣰا,agree_normalized,marks,mushaf_marks,mushaf: لَّا تَرَىٰ فِيهَا عِوَجࣰا (->U+0651),as_printed
-p052-r06-i2,52,A,uthmani,لَا رَيۡبَ فِيهِ هُدًى,agree,marks,mushaf_marks,mushaf: لَا رَيۡبَۛ فِيهِۛ هُدࣰى (->U+06DB; ->U+06DB; U+064B>U+08F0),as_printed
+p052-r06-i2,52,A,uthmani,لَا رَيۡبَ فِيهِ هُدࣰى,agree_normalized,waqf,mushaf_waqf,mushaf: لَا رَيۡبَۛ فِيهِۛ هُدࣰى (->U+06DB; ->U+06DB),corrected
 p052-r07-i1,52,A,uthmani,لَنَرَىٰكَ فِينَا ضَعِيفࣰا,agree_normalized,waqf,mushaf_waqf,mushaf: لَنَرَىٰكَ فِينَا ضَعِيفࣰاۖ (->U+06D6),as_printed
 p052-r07-i2,52,A,uthmani,بِذُنُوبِ عِبَادِهِۦ خَبِيرًا,agree,exact,agree,,
 p052-r08-i1,52,A,uthmani,وَجَعَلۡنَا نَوۡمَكُمۡ سُبَاتࣰا,agree_normalized,exact,agree,,
@@ -1276,92 +1276,92 @@ p053-r03-i2,53,C,uthmani,غٍ,agree,-,agree,,
 p053-r03-i3,53,C,uthmani,شٍ,agree,-,agree,,
 p053-r03-i4,53,C,uthmani,قِۭ,none,-,no_witness,,
 p053-r03-i5,53,C,uthmani,فِۭ,none,-,no_witness,,
-p053-r04-i1,53,B1,uthmani,نَبَإٍ,agree,marks,mushaf_marks,mushaf: نَبَإࣲ (U+064D>U+08F2),
-p053-r04-i2,53,B1,uthmani,حَمَإٍ,agree,marks,mushaf_marks,mushaf: حَمَإࣲ (U+064D>U+08F2),
-p053-r04-i3,53,B1,uthmani,شُعَبٍ,agree,marks,mushaf_marks,mushaf: شُعَبࣲ (U+064D>U+08F2),
-p053-r04-i4,53,B1,uthmani,بَيۡتٍ,agree,marks,mushaf_marks,mushaf: بَيۡتࣲ (U+064D>U+08F2),
-p053-r04-i5,53,B1,uthmani,مُكۡثٍ,agree,marks,mushaf_marks,mushaf: مُكۡثࣲ (U+064D>U+08F2),
-p053-r05-i1,53,B1,uthmani,بَهِيجٍ,agree,marks,mushaf_marks,mushaf: بَهِيجࣲ (U+064D>U+08F2),
-p053-r05-i2,53,B1,uthmani,حِلۡيَةٍ,agree,exact,agree,,
-p053-r05-i3,53,B1,uthmani,أَيۡدٍ,agree,marks,mushaf_marks,mushaf: أَيۡدࣲ (U+064D>U+08F2),
-p053-r05-i4,53,B1,uthmani,حَنِيذٍ,agree,marks,mushaf_marks,mushaf: حَنِيذࣲ (U+064D>U+08F2),
-p053-r05-i5,53,B1,uthmani,سُورٍ,agree,marks,mushaf_marks,mushaf: سُوَرࣲ (->U+064E; U+064D>U+08F2),
+p053-r04-i1,53,B1,uthmani,نَبَإࣲ,agree_normalized,exact,agree,,corrected
+p053-r04-i2,53,B1,uthmani,حَمَإࣲ,agree_normalized,exact,agree,,corrected
+p053-r04-i3,53,B1,uthmani,شُعَبࣲ,agree_normalized,exact,agree,,corrected
+p053-r04-i4,53,B1,uthmani,بَيۡتࣲ,agree_normalized,exact,agree,,corrected
+p053-r04-i5,53,B1,uthmani,مُكۡثࣲ,agree_normalized,exact,agree,,corrected
+p053-r05-i1,53,B1,uthmani,بَهِيجࣲ,agree_normalized,exact,agree,,corrected
+p053-r05-i2,53,B1,uthmani,حِلۡيَةࣰ,differ,exact,differ_html,حِلۡىَةٍ (U+064B>U+064D),corrected
+p053-r05-i3,53,B1,uthmani,أَيۡدࣲ,agree_normalized,exact,agree,,corrected
+p053-r05-i4,53,B1,uthmani,حَنِيذࣲ,agree_normalized,exact,agree,,corrected
+p053-r05-i5,53,B1,uthmani,سُورࣲ,agree_normalized,marks,mushaf_marks,mushaf: سُوَرࣲ (->U+064E),corrected
 p053-r06-i1,53,B1,uthmani,زَنِيمٍ,agree,exact,agree,,
-p053-r06-i2,53,B1,uthmani,أُنَاسٍ,agree,marks,mushaf_marks,mushaf: أُنَاسࣲ (U+064D>U+08F2),
-p053-r06-i3,53,B1,uthmani,غَوَاشٍ,agree,marks,mushaf_marks,mushaf: غَوَاشࣲۚ (U+064D>U+08F2 U+06DA),
+p053-r06-i2,53,B1,uthmani,أُنَاسࣲ,agree_normalized,exact,agree,,corrected
+p053-r06-i3,53,B1,uthmani,غَوَاشࣲ,agree_normalized,waqf,mushaf_waqf,mushaf: غَوَاشࣲۚ (->U+06DA),corrected
 p053-r06-i4,53,B1,uthmani,هُزُوًا,agree,exact,agree,,
-p053-r06-i5,53,B1,uthmani,وَزۡنًا,agree,marks,mushaf_marks,mushaf: وَزۡنࣰا (U+064B>U+08F0),
+p053-r06-i5,53,B1,uthmani,وَزۡنࣰا,agree_normalized,exact,agree,,corrected
 p053-r07-i1,53,B1,uthmani,لُوطٍ,agree,exact,agree,,
-p053-r07-i2,53,B1,uthmani,حَفِيظٍ,agree,marks,mushaf_marks,mushaf: حَفِيظࣱ (U+064D>U+08F1),
-p053-r07-i3,53,B1,uthmani,جُوعٍ,agree,marks,mushaf_marks,mushaf: جُوعࣲ (U+064D>U+08F2),
+p053-r07-i2,53,B1,uthmani,حَفِيظٍ,agree,marks,mushaf_marks,mushaf: حَفِيظࣱ (U+064D>U+08F1),as_printed
+p053-r07-i3,53,B1,uthmani,جُوعࣲ,agree_normalized,exact,agree,,corrected
 p053-r07-i4,53,B1,uthmani,سَبَبًا,agree,exact,agree,,
 p053-r07-i5,53,B1,uthmani,جُرُفٍ,agree,exact,agree,,
-p053-r08-i1,53,B1,uthmani,عَلَقَةٍ,agree,marks,mushaf_marks,mushaf: عَلَقَةࣲ (U+064D>U+08F2),
-p053-r08-i2,53,B1,uthmani,مَدَدًا,agree,marks,mushaf_marks,mushaf: مَدَدࣰا (U+064B>U+08F0),
-p053-r08-i3,53,B1,uthmani,ظَلِيلٍ,agree,marks,mushaf_marks,mushaf: ظَلِيلࣲ (U+064D>U+08F2),
+p053-r08-i1,53,B1,uthmani,عَلَقَةࣲ,agree_normalized,exact,agree,,corrected
+p053-r08-i2,53,B1,uthmani,مَدَدࣰا,agree_normalized,exact,agree,,corrected
+p053-r08-i3,53,B1,uthmani,ظَلِيلࣲ,agree_normalized,exact,agree,,corrected
 p053-r08-i4,53,B1,uthmani,مَعۡرُوفٍ,agree,exact,agree,,
-p053-r08-i5,53,B1,uthmani,تَدۡمِيرًا,agree,marks,mushaf_marks,mushaf: تَدۡمِيرࣰا (U+064B>U+08F0),
-p054-r01-i1,54,B1,uthmani,كَاهِنٍ,agree,marks,mushaf_marks,mushaf: كَاهِنࣲۚ (U+064D>U+08F2 U+06DA),
+p053-r08-i5,53,B1,uthmani,تَدۡمِيرࣰا,agree_normalized,exact,agree,,corrected
+p054-r01-i1,54,B1,uthmani,كَاهِنࣲ,agree_normalized,waqf,mushaf_waqf,mushaf: كَاهِنࣲۚ (->U+06DA),corrected
 p054-r01-i2,54,B1,uthmani,مُسۡتَخۡفِۭ,agree,exact,agree,,
-p054-r01-i3,54,B1,uthmani,مُطَاعٍ,agree,marks,mushaf_marks,mushaf: مُّطَاعࣲ (->U+0651; U+064D>U+08F2),
-p054-r01-i4,54,B1,uthmani,حِوَلًا,differ,marks,differ_html,حَوۡلًا (U+0650>U+064E; U+064E>U+06E1) | mushaf: حِوَلࣰا (U+064B>U+08F0),
+p054-r01-i3,54,B1,uthmani,مُطَاعࣲ,agree_normalized,marks,mushaf_marks,mushaf: مُّطَاعࣲ (->U+0651),corrected
+p054-r01-i4,54,B1,uthmani,حِوَلًا,differ,marks,differ_html,حَوۡلًا (U+0650>U+064E; U+064E>U+06E1) | mushaf: حِوَلࣰا (U+064B>U+08F0),as_printed
 p054-r01-i5,54,B1,uthmani,حَرَضًا,agree,exact,agree,,
-p054-r02-i1,54,B1,uthmani,رَهۡطٍ,agree,marks,mushaf_marks,mushaf: رَهۡطࣲ (U+064D>U+08F2),
+p054-r02-i1,54,B1,uthmani,رَهۡطࣲ,agree_normalized,exact,agree,,corrected
 p054-r02-i2,54,B1,uthmani,صُنۡعًا,agree,exact,agree,,
-p054-r02-i3,54,B1,uthmani,فَلَكٍ,agree,marks,mushaf_marks,mushaf: فَلَكࣲ (U+064D>U+08F2),
-p054-r02-i4,54,B1,uthmani,خُبۡرًا,agree,marks,mushaf_marks,mushaf: خُبۡرࣰا (U+064B>U+08F0),
-p054-r02-i5,54,B1,uthmani,كَأۡسٍ,agree,marks,mushaf_marks,mushaf: كَأۡسࣲ (U+064D>U+08F2),
+p054-r02-i3,54,B1,uthmani,فَلَكࣲ,agree_normalized,exact,agree,,corrected
+p054-r02-i4,54,B1,uthmani,خُبۡرࣰا,agree_normalized,exact,agree,,corrected
+p054-r02-i5,54,B1,uthmani,كَأۡسࣲ,agree_normalized,exact,agree,,corrected
 p054-r03-i1,54,B1,uthmani,وَكِيلًا,agree,exact,agree,,
 p054-r03-i2,54,B1,uthmani,حَدِيثِۭ,agree,exact,agree,,
-p054-r03-i3,54,B1,uthmani,عَالِيَةٍ,agree,marks,mushaf_marks,mushaf: عَالِيَةࣲ (U+064D>U+08F2),
+p054-r03-i3,54,B1,uthmani,عَالِيَةࣲ,agree_normalized,exact,agree,,corrected
 p054-r03-i4,54,B1,uthmani,تَبۡدِيلًا,agree,exact,agree,,
 p054-r03-i5,54,B1,uthmani,لِيَوۡمٍ,agree,exact,agree,,
-p054-r04-i1,54,B1,uthmani,سَمِينٍ,agree,marks,mushaf_marks,mushaf: سَمِينࣲ (U+064D>U+08F2),
-p054-r04-i2,54,B1,uthmani,حِسَانٍ,agree,marks,mushaf_marks,mushaf: حِسَانࣱ (U+064D>U+08F1),
-p054-r04-i3,54,B1,uthmani,هَرَبًا,agree,marks,mushaf_marks,mushaf: هَرَبࣰا (U+064B>U+08F0),
-p054-r04-i4,54,B1,uthmani,جُدُرِۭ,agree,waqf,mushaf_waqf,mushaf: جُدُرِۭۚ (->U+06DA),
-p054-r04-i5,54,B1,uthmani,مُهَٰجِرَٰتٍ,agree_normalized,marks,mushaf_marks,mushaf: مُهَٰجِرَٰتࣲ (U+064D>U+08F2),
-p054-r05-i1,54,B1,uthmani,رِكَابٍ,agree,marks,mushaf_marks,mushaf: رِكَابࣲ (U+064D>U+08F2),
-p054-r05-i2,54,B1,uthmani,مَصۡرِفًا,agree,marks,mushaf_marks,mushaf: مَصۡرِفࣰا (U+064B>U+08F0),
-p054-r05-i3,54,B1,uthmani,مَسۡجِدًا,agree,marks,mushaf_marks,mushaf: مَسۡجِدࣰا (U+064B>U+08F0),
+p054-r04-i1,54,B1,uthmani,سَمِينࣲ,agree_normalized,exact,agree,,corrected
+p054-r04-i2,54,B1,uthmani,حِسَانٍ,agree,marks,mushaf_marks,mushaf: حِسَانࣱ (U+064D>U+08F1),as_printed
+p054-r04-i3,54,B1,uthmani,هَرَبࣰا,agree_normalized,exact,agree,,corrected
+p054-r04-i4,54,B1,uthmani,جُدُرِۭ,agree,waqf,mushaf_waqf,mushaf: جُدُرِۭۚ (->U+06DA),as_printed
+p054-r04-i5,54,B1,uthmani,مُهَٰجِرَٰتࣲ,agree_normalized,exact,agree,,corrected
+p054-r05-i1,54,B1,uthmani,رِكَابࣲ,agree_normalized,exact,agree,,corrected
+p054-r05-i2,54,B1,uthmani,مَصۡرِفࣰا,agree_normalized,exact,agree,,corrected
+p054-r05-i3,54,B1,uthmani,مَسۡجِدࣰا,agree_normalized,exact,agree,,corrected
 p054-r05-i4,54,B1,uthmani,قِطۡمِيرٍ,agree,exact,agree,,
-p054-r05-i5,54,B1,uthmani,دَافِقٍ,agree,marks,mushaf_marks,mushaf: دَافِقࣲ (U+064D>U+08F2),
-p054-r06-i1,54,A,uthmani,فَمَكَثَ غَيۡرَ بَعِيدٍ,agree,marks,mushaf_marks,mushaf: فَمَكَثَ غَيۡرَ بَعِيدࣲ (U+064D>U+08F2),
-p054-r06-i2,54,A,uthmani,فَسۡـَٔلۡ بِهِۦ خَبِيرًا,agree,marks,mushaf_marks,mushaf: فَسۡـَٔلۡ بِهِۦ خَبِيرࣰا (U+064B>U+08F0),
-p054-r06-i3,54,A,uthmani,نُذِقۡهُ مِنۡ عَذَابٍ أَلِيمٍ,agree,marks,mushaf_marks,mushaf: نُّذِقۡهُ مِنۡ عَذَابٍ أَلِيمࣲ (->U+0651; U+064D>U+08F2),
-p054-r07-i1,54,A,uthmani,تَغۡرُبُ فِى عَيۡنٍ حَمِئَةٍ,agree,marks,mushaf_marks,mushaf: تَغۡرُبُ فِي عَيۡنٍ حَمِئَةࣲ (U+0649>U+064A; U+064D>U+08F2),
-p054-r07-i2,54,A,uthmani,وَلَمُلِئۡتَ مِنۡهُمۡ رُعۡبًا,agree,marks,mushaf_marks,mushaf: وَلَمُلِئۡتَ مِنۡهُمۡ رُعۡبࣰا (U+064B>U+08F0),
-p054-r07-i3,54,A,uthmani,مَثَلُ نُورِهِۦ كَمِشۡكَوٰةٍ,agree,marks,mushaf_marks,mushaf: مَثَلُ نُورِهِۦ كَمِشۡكَوٰةࣲ (U+064D>U+08F2),
-p054-r08-i1,54,A,uthmani,أَدۡخِلۡنِى مُدۡخَلَ صِدۡقٍ,agree_normalized,marks,mushaf_marks,mushaf: أَدۡخِلۡنِي مُدۡخَلَ صِدۡقࣲ (U+0649>U+064A; U+064D>U+08F2),
+p054-r05-i5,54,B1,uthmani,دَافِقࣲ,agree_normalized,exact,agree,,corrected
+p054-r06-i1,54,A,uthmani,فَمَكَثَ غَيۡرَ بَعِيدࣲ,agree_normalized,exact,agree,,corrected
+p054-r06-i2,54,A,uthmani,فَسۡـَٔلۡ بِهِۦ خَبِيرࣰا,agree_normalized,exact,agree,,corrected
+p054-r06-i3,54,A,uthmani,نُذِقۡهُ مِنۡ عَذَابٍ أَلِيمࣲ,agree_normalized,marks,mushaf_marks,mushaf: نُّذِقۡهُ مِنۡ عَذَابٍ أَلِيمࣲ (->U+0651),corrected
+p054-r07-i1,54,A,uthmani,تَغۡرُبُ فِى عَيۡنٍ حَمِئَةࣲ,agree_normalized,normalized,agree,,corrected
+p054-r07-i2,54,A,uthmani,وَلَمُلِئۡتَ مِنۡهُمۡ رُعۡبࣰا,agree_normalized,exact,agree,,corrected
+p054-r07-i3,54,A,uthmani,مَثَلُ نُورِهِۦ كَمِشۡكَوٰةࣲ,agree_normalized,exact,agree,,corrected
+p054-r08-i1,54,A,uthmani,أَدۡخِلۡنِى مُدۡخَلَ صِدۡقࣲ,agree_normalized,normalized,agree,,corrected
 p054-r08-i2,54,A,uthmani,وَأُوحِىَ إِلَىٰ نُوحٍ,agree,normalized,agree,,
-p054-r08-i3,54,A,uthmani,جِئۡنَا بِكُمۡ لَفِيفًا,agree,marks,mushaf_marks,mushaf: جِئۡنَا بِكُمۡ لَفِيفࣰا (U+064B>U+08F0),
-p055-r01-i1,55,A,uthmani,وَأُخَرَ يَابِسَٰتٍ,agree_normalized,marks,mushaf_marks,mushaf: وَأُخَرَ يَابِسَٰتࣲ (U+064D>U+08F2),
+p054-r08-i3,54,A,uthmani,جِئۡنَا بِكُمۡ لَفِيفࣰا,agree_normalized,exact,agree,,corrected
+p055-r01-i1,55,A,uthmani,وَأُخَرَ يَابِسَٰتࣲ,agree_normalized,exact,agree,,corrected
 p055-r01-i2,55,A,uthmani,بِسَلَٰمٍ ءَامِنِينَ,agree_normalized,exact,agree,,
 p055-r01-i3,55,A,uthmani,يَخُوضُوا۟ فِى حَدِيثٍ,agree,normalized,agree,,
-p055-r02-i1,55,A,uthmani,وَلَاتَ حِينَ مَنَاصٍ,agree,marks,mushaf_marks,mushaf: وَّلَاتَ حِينَ مَنَاصࣲ (->U+0651; U+064D>U+08F2),
-p055-r02-i2,55,A,uthmani,لَعَلَىٰ خُلُقٍ عَظِيمٍ,agree,marks,mushaf_marks,mushaf: لَعَلَىٰ خُلُقٍ عَظِيمࣲ (U+064D>U+08F2),
+p055-r02-i1,55,A,uthmani,وَلَاتَ حِينَ مَنَاصࣲ,agree_normalized,marks,mushaf_marks,mushaf: وَّلَاتَ حِينَ مَنَاصࣲ (->U+0651),corrected
+p055-r02-i2,55,A,uthmani,لَعَلَىٰ خُلُقٍ عَظِيمࣲ,agree_normalized,exact,agree,,corrected
 p055-r02-i3,55,A,uthmani,فِى ٱلۡفُلۡكِ ٱلۡمَشۡحُونِ,agree,normalized,agree,,
-p055-r03-i1,55,A,uthmani,بِحُورٍ عِينٍ,agree,marks,mushaf_marks,mushaf: بِحُورٍ عِينࣲ (U+064D>U+08F2),
-p055-r03-i2,55,A,uthmani,تِجَٰرَةً حَاضِرَةً,agree_normalized,marks,mushaf_marks,mushaf: تِجَٰرَةً حَاضِرَةࣰ (U+064B>U+08F0),
-p055-r03-i3,55,A,uthmani,نَبَأَهُۥ بَعۡدَ حِينٍ,agree,marks,mushaf_marks,mushaf: نَبَأَهُۥ بَعۡدَ حِينِۭ (U+064D>U+0650 U+06ED),
+p055-r03-i1,55,A,uthmani,بِحُورٍ عِينࣲ,agree_normalized,exact,agree,,corrected
+p055-r03-i2,55,A,uthmani,تِجَٰرَةً حَاضِرَةࣰ,agree_normalized,exact,agree,,corrected
+p055-r03-i3,55,A,uthmani,نَبَأَهُۥ بَعۡدَ حِينٍ,agree,marks,mushaf_marks,mushaf: نَبَأَهُۥ بَعۡدَ حِينِۭ (U+064D>U+0650 U+06ED),as_printed
 p055-r04-i1,55,A,uthmani,وَٱلۡقَمَرِ إِذَا تَلَىٰهَا,agree,exact,agree,,
-p055-r04-i2,55,A,uthmani,وَمَثَلُ كَلِمَةٍ خَبِيثَةٍ,agree,marks,mushaf_marks,mushaf: وَمَثَلُ كَلِمَةٍ خَبِيثَةࣲ (U+064D>U+08F2),
-p055-r04-i3,55,A,uthmani,لَبَنًا خَالِصًا,agree,marks,mushaf_marks,mushaf: لَّبَنًا خَالِصࣰا (->U+0651; U+064B>U+08F0),
-p055-r05-i1,55,A,uthmani,بِعِجۡلٍ حَنِيذٍ,agree,marks,mushaf_marks,mushaf: بِعِجۡلٍ حَنِيذࣲ (U+064D>U+08F2),
-p055-r05-i2,55,A,uthmani,ذِى ثَلَٰثِ شُعَبٍ,agree_normalized,marks,mushaf_marks,mushaf: ذِي ثَلَٰثِ شُعَبࣲ (U+0649>U+064A; U+064D>U+08F2),
+p055-r04-i2,55,A,uthmani,وَمَثَلُ كَلِمَةٍ خَبِيثَةࣲ,agree_normalized,exact,agree,,corrected
+p055-r04-i3,55,A,uthmani,لَبَنًا خَالِصࣰا,agree_normalized,marks,mushaf_marks,mushaf: لَّبَنًا خَالِصࣰا (->U+0651),corrected
+p055-r05-i1,55,A,uthmani,بِعِجۡلٍ حَنِيذࣲ,agree_normalized,exact,agree,,corrected
+p055-r05-i2,55,A,uthmani,ذِى ثَلَٰثِ شُعَبࣲ,agree_normalized,normalized,agree,,corrected
 p055-r05-i3,55,A,uthmani,لَا يُفۡلِحُ ٱلۡكَٰفِرُونَ,agree_normalized,exact,agree,,
-p055-r06-i1,55,A,uthmani,يَعُوذُونَ بِرِجَالٍ,agree,marks,mushaf_marks,mushaf: يَعُوذُونَ بِرِجَالࣲ (U+064D>U+08F2),
-p055-r06-i2,55,A,uthmani,ٱلۡأَرۡضَ مِهَٰدًا,agree_normalized,marks,mushaf_marks,mushaf: ٱلۡأَرۡضَ مِهَٰدࣰا (U+064B>U+08F0),
-p055-r06-i3,55,A,uthmani,وَلَيَالٍ عَشۡرٍ,agree,marks,mushaf_marks,mushaf: وَلَيَالٍ عَشۡرࣲ (U+064D>U+08F2),
-p055-r07-i1,55,A,uthmani,وَمَتَٰعًا إِلَىٰ حِينٍ,agree_normalized,marks,mushaf_marks,mushaf: وَمَتَٰعًا إِلَىٰ حِينࣲ (U+064D>U+08F2),
-p055-r07-i2,55,A,uthmani,مِيثَٰقًا غَلِيظًا,agree_normalized,marks,mushaf_marks,mushaf: مِّيثَٰقًا غَلِيظࣰا (->U+0651; U+064B>U+08F0),
-p055-r07-i3,55,A,uthmani,كَيۡدَهُمۡ فِى تَضۡلِيلٍ,agree,marks,mushaf_marks,mushaf: كَيۡدَهُمۡ فِي تَضۡلِيلࣲ (U+0649>U+064A; U+064D>U+08F2),
-p055-r08-i1,55,A,uthmani,وَهَدَىٰهُ إِلَىٰ صِرَٰطٍ,agree,marks,mushaf_marks,mushaf: وَهَدَىٰهُ إِلَىٰ صِرَٰطࣲ (U+064D>U+08F2),
+p055-r06-i1,55,A,uthmani,يَعُوذُونَ بِرِجَالࣲ,agree_normalized,exact,agree,,corrected
+p055-r06-i2,55,A,uthmani,ٱلۡأَرۡضَ مِهَٰدࣰا,agree_normalized,exact,agree,,corrected
+p055-r06-i3,55,A,uthmani,وَلَيَالٍ عَشۡرࣲ,agree_normalized,exact,agree,,corrected
+p055-r07-i1,55,A,uthmani,وَمَتَٰعًا إِلَىٰ حِينࣲ,agree_normalized,exact,agree,,corrected
+p055-r07-i2,55,A,uthmani,مِيثَٰقًا غَلِيظࣰا,agree_normalized,marks,mushaf_marks,mushaf: مِّيثَٰقًا غَلِيظࣰا (->U+0651),corrected
+p055-r07-i3,55,A,uthmani,كَيۡدَهُمۡ فِى تَضۡلِيلࣲ,agree_normalized,normalized,agree,,corrected
+p055-r08-i1,55,A,uthmani,وَهَدَىٰهُ إِلَىٰ صِرَٰطࣲ,agree_normalized,exact,agree,,corrected
 p055-r08-i2,55,A,uthmani,ذُو فَضۡلٍ عَظِيمٍ,agree,exact,agree,,
-p055-r08-i3,55,A,uthmani,فِى مَقَامٍ أَمِينٍ,agree,marks,mushaf_marks,mushaf: فِي مَقَامٍ أَمِينࣲ (U+0649>U+064A; U+064D>U+08F2),
-p055-r09-i1,55,A,uthmani,بُيُوتًا غَيۡرَ مَسۡكُونَةٍ,agree,marks,mushaf_marks,mushaf: بُيُوتًا غَيۡرَ مَسۡكُونَةࣲ (U+064D>U+08F2),
-p055-r09-i2,55,A,uthmani,يَهۡدِى بِهِۦ كَثِيرًا,agree,marks,mushaf_marks,mushaf: وَيَهۡدِي بِهِۦ كَثِيرࣰاۚ (->U+0648 U+064E; U+0649>U+064A; U+064B>U+08F0; ->U+06DA),
-p055-r09-i3,55,A,uthmani,بِغُلَٰمٍ عَلِيمٍ,agree_normalized,marks,mushaf_marks,mushaf: بِغُلَٰمٍ عَلِيمࣲ (U+064D>U+08F2),
+p055-r08-i3,55,A,uthmani,فِى مَقَامٍ أَمِينࣲ,agree_normalized,normalized,agree,,corrected
+p055-r09-i1,55,A,uthmani,بُيُوتًا غَيۡرَ مَسۡكُونَةࣲ,agree_normalized,exact,agree,,corrected
+p055-r09-i2,55,A,uthmani,يَهۡدِى بِهِۦ كَثِيرࣰا,agree_normalized,waqf,mushaf_waqf,mushaf: وَيَهۡدِي بِهِۦ كَثِيرࣰاۚ (->U+0648 U+064E; U+0649>U+064A; ->U+06DA),corrected
+p055-r09-i3,55,A,uthmani,بِغُلَٰمٍ عَلِيمࣲ,agree_normalized,exact,agree,,corrected
 p056-r01-i1,56,C,uthmani,ثُنۡ - ثࣱ,agree_normalized,-,agree,,
 p056-r01-i2,56,C,uthmani,خُنۡ - خࣱ,agree_normalized,-,agree,,
 p056-r01-i3,56,C,uthmani,رُنۡ - رࣱ,agree_normalized,-,agree,,

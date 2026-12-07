@@ -252,7 +252,8 @@
    "options": {
     "cols": "5",
     "colors": "sky,sky,sky,pink,pink",
-    "label": "(تدريب ١) أمثلة قرآنية"
+    "label": "(تدريب ١) أمثلة قرآنية",
+    "inkmarks": "red"
    },
    "cards": [
     {
@@ -262,13 +263,13 @@
      "item": 1,
      "row": 4,
      "script": "uthmani",
-     "text": "نَبَإٍ",
+     "text": "نَبَإࣲ",
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "red"],
       [5, "mark", "red"]
      ]
@@ -280,13 +281,13 @@
      "item": 2,
      "row": 4,
      "script": "uthmani",
-     "text": "حَمَإٍ",
+     "text": "حَمَإࣲ",
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "red"],
       [5, "mark", "red"]
      ]
@@ -298,13 +299,13 @@
      "item": 3,
      "row": 4,
      "script": "uthmani",
-     "text": "شُعَبٍ",
+     "text": "شُعَبࣲ",
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "red"],
       [5, "mark", "red"]
      ]
@@ -316,13 +317,13 @@
      "item": 4,
      "row": 4,
      "script": "uthmani",
-     "text": "بَيۡتٍ",
+     "text": "بَيۡتࣲ",
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "red"],
       [5, "mark", "red"]
      ]
@@ -334,13 +335,13 @@
      "item": 5,
      "row": 4,
      "script": "uthmani",
-     "text": "مُكۡثٍ",
+     "text": "مُكۡثࣲ",
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "red"],
       [5, "mark", "red"]
      ]
@@ -352,13 +353,13 @@
      "item": 1,
      "row": 5,
      "script": "uthmani",
-     "text": "بَهِيجٍ",
+     "text": "بَهِيجࣲ",
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "ink"],
       [5, "base", "red"],
       [6, "mark", "red"]
@@ -371,15 +372,15 @@
      "item": 2,
      "row": 5,
      "script": "uthmani",
-     "text": "حِلۡيَةٍ",
+     "text": "حِلۡيَةࣰ",
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "ink"],
-      [5, "mark", "ink"],
+      [5, "mark", "red"],
       [6, "base", "red"],
       [7, "mark", "red"]
      ]
@@ -391,13 +392,13 @@
      "item": 3,
      "row": 5,
      "script": "uthmani",
-     "text": "أَيۡدٍ",
+     "text": "أَيۡدࣲ",
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "red"],
       [5, "mark", "red"]
      ]
@@ -409,13 +410,13 @@
      "item": 4,
      "row": 5,
      "script": "uthmani",
-     "text": "حَنِيذٍ",
+     "text": "حَنِيذࣲ",
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "ink"],
       [5, "base", "red"],
       [6, "mark", "red"]
@@ -428,11 +429,11 @@
      "item": 5,
      "row": 5,
      "script": "uthmani",
-     "text": "سُورٍ",
+     "text": "سُورࣲ",
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
       [3, "base", "red"],
       [4, "mark", "red"]
@@ -449,9 +450,9 @@
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "ink"],
       [5, "base", "red"],
       [6, "mark", "red"]
@@ -464,13 +465,13 @@
      "item": 2,
      "row": 6,
      "script": "uthmani",
-     "text": "أُنَاسٍ",
+     "text": "أُنَاسࣲ",
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "ink"],
       [5, "base", "red"],
       [6, "mark", "red"]
@@ -483,13 +484,13 @@
      "item": 3,
      "row": 6,
      "script": "uthmani",
-     "text": "غَوَاشٍ",
+     "text": "غَوَاشࣲ",
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "ink"],
       [5, "base", "red"],
       [6, "mark", "red"]
@@ -506,9 +507,9 @@
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "base", "red"]
@@ -521,13 +522,13 @@
      "item": 5,
      "row": 6,
      "script": "uthmani",
-     "text": "وَزۡنًا",
+     "text": "وَزۡنࣰا",
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "base", "red"]
@@ -544,7 +545,7 @@
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
       [3, "base", "red"],
       [4, "mark", "red"]
@@ -561,9 +562,9 @@
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "ink"],
       [5, "base", "red"],
       [6, "mark", "red"]
@@ -576,11 +577,11 @@
      "item": 3,
      "row": 7,
      "script": "uthmani",
-     "text": "جُوعٍ",
+     "text": "جُوعࣲ",
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
       [3, "base", "red"],
       [4, "mark", "red"]
@@ -597,9 +598,9 @@
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "base", "red"]
@@ -616,9 +617,9 @@
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "red"],
       [5, "mark", "red"]
      ]
@@ -630,15 +631,15 @@
      "item": 1,
      "row": 8,
      "script": "uthmani",
-     "text": "عَلَقَةٍ",
+     "text": "عَلَقَةࣲ",
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "ink"],
-      [5, "mark", "ink"],
+      [5, "mark", "red"],
       [6, "base", "red"],
       [7, "mark", "red"]
      ]
@@ -650,13 +651,13 @@
      "item": 2,
      "row": 8,
      "script": "uthmani",
-     "text": "مَدَدًا",
+     "text": "مَدَدࣰا",
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "base", "red"]
@@ -669,13 +670,13 @@
      "item": 3,
      "row": 8,
      "script": "uthmani",
-     "text": "ظَلِيلٍ",
+     "text": "ظَلِيلࣲ",
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "ink"],
       [5, "base", "red"],
       [6, "mark", "red"]
@@ -692,11 +693,11 @@
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "ink"],
-      [5, "mark", "ink"],
+      [5, "mark", "red"],
       [6, "base", "ink"],
       [7, "base", "red"],
       [8, "mark", "red"]
@@ -709,15 +710,15 @@
      "item": 5,
      "row": 8,
      "script": "uthmani",
-     "text": "تَدۡمِيرًا",
+     "text": "تَدۡمِيرࣰا",
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "ink"],
-      [5, "mark", "ink"],
+      [5, "mark", "red"],
       [6, "base", "ink"],
       [7, "base", "red"],
       [8, "mark", "red"],

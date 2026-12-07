@@ -63,9 +63,9 @@ p050-r05-i3,as_printed,2026-12-07,pause mark only
 p050-r06-i5,as_printed,2026-12-07,matches the image
 p050-r08-i1,as_printed,2026-12-07,iqlab meem in the image; HTML drops it
 p051-r01-i1,as_printed,2026-12-07,"tanween shape, madda or idgham shadda only"
-p051-r01-i2,as_printed,2026-12-07,"tanween shape, madda or idgham shadda only"
-p051-r01-i4,as_printed,2026-12-07,"tanween shape, madda or idgham shadda only"
-p051-r01-i5,as_printed,2026-12-07,"tanween shape, madda or idgham shadda only"
+p051-r01-i2,corrected,2026-12-07,tanween shape as the Mushaf
+p051-r01-i4,corrected,2026-12-07,tanween shape as the Mushaf
+p051-r01-i5,corrected,2026-12-07,tanween shape as the Mushaf
 p051-r03-i2,as_printed,2026-12-07,pause mark only
 p051-r03-i3,as_printed,2026-12-07,iqlab meem in the image
 p051-r04-i1,as_printed,2026-12-07,pause mark only
@@ -75,5 +75,70 @@ p051-r06-i1,as_printed,2026-12-07,dagger alif as in the Mushaf
 p051-r06-i3,as_printed,2026-12-07,dagger alif as in the Mushaf
 p051-r07-i2,as_printed,2026-12-07,pause mark only
 p052-r06-i1,as_printed,2026-12-07,"tanween shape, madda or idgham shadda only"
-p052-r06-i2,as_printed,2026-12-07,"tanween shape, madda or idgham shadda only"
+p052-r06-i2,corrected,2026-12-07,tanween shape as the Mushaf
 p052-r07-i1,as_printed,2026-12-07,pause mark only
+p053-r04-i1,corrected,2026-12-07,tanween shape as the Mushaf
+p053-r04-i2,corrected,2026-12-07,tanween shape as the Mushaf
+p053-r04-i3,corrected,2026-12-07,tanween shape as the Mushaf
+p053-r04-i4,corrected,2026-12-07,tanween shape as the Mushaf
+p053-r04-i5,corrected,2026-12-07,tanween shape as the Mushaf
+p053-r05-i1,corrected,2026-12-07,tanween shape as the Mushaf
+p053-r05-i3,corrected,2026-12-07,tanween shape as the Mushaf
+p053-r05-i4,corrected,2026-12-07,tanween shape as the Mushaf
+p053-r05-i5,corrected,2026-12-07,tanween shape as the Mushaf
+p053-r06-i2,corrected,2026-12-07,tanween shape as the Mushaf
+p053-r06-i3,corrected,2026-12-07,tanween shape as the Mushaf
+p053-r06-i5,corrected,2026-12-07,tanween shape as the Mushaf
+p053-r07-i2,as_printed,2026-12-07,"pause mark, neighbour shadda or dropped wa- only"
+p053-r07-i3,corrected,2026-12-07,tanween shape as the Mushaf
+p053-r08-i1,corrected,2026-12-07,tanween shape as the Mushaf
+p053-r08-i2,corrected,2026-12-07,tanween shape as the Mushaf
+p053-r08-i3,corrected,2026-12-07,tanween shape as the Mushaf
+p053-r08-i5,corrected,2026-12-07,tanween shape as the Mushaf
+p054-r01-i1,corrected,2026-12-07,tanween shape as the Mushaf
+p054-r01-i3,corrected,2026-12-07,tanween shape as the Mushaf
+p054-r02-i1,corrected,2026-12-07,tanween shape as the Mushaf
+p054-r02-i3,corrected,2026-12-07,tanween shape as the Mushaf
+p054-r02-i4,corrected,2026-12-07,tanween shape as the Mushaf
+p054-r02-i5,corrected,2026-12-07,tanween shape as the Mushaf
+p054-r03-i3,corrected,2026-12-07,tanween shape as the Mushaf
+p054-r04-i1,corrected,2026-12-07,tanween shape as the Mushaf
+p054-r04-i2,as_printed,2026-12-07,"pause mark, neighbour shadda or dropped wa- only"
+p054-r04-i3,corrected,2026-12-07,tanween shape as the Mushaf
+p054-r04-i4,as_printed,2026-12-07,"pause mark, neighbour shadda or dropped wa- only"
+p054-r04-i5,corrected,2026-12-07,tanween shape as the Mushaf
+p054-r05-i1,corrected,2026-12-07,tanween shape as the Mushaf
+p054-r05-i2,corrected,2026-12-07,tanween shape as the Mushaf
+p054-r05-i3,corrected,2026-12-07,tanween shape as the Mushaf
+p054-r05-i5,corrected,2026-12-07,tanween shape as the Mushaf
+p054-r06-i1,corrected,2026-12-07,tanween shape as the Mushaf
+p054-r06-i2,corrected,2026-12-07,tanween shape as the Mushaf
+p054-r06-i3,corrected,2026-12-07,tanween shape as the Mushaf
+p054-r07-i1,corrected,2026-12-07,tanween shape as the Mushaf
+p054-r07-i2,corrected,2026-12-07,tanween shape as the Mushaf
+p054-r07-i3,corrected,2026-12-07,tanween shape as the Mushaf
+p054-r08-i1,corrected,2026-12-07,tanween shape as the Mushaf
+p054-r08-i3,corrected,2026-12-07,tanween shape as the Mushaf
+p055-r01-i1,corrected,2026-12-07,tanween shape as the Mushaf
+p055-r02-i1,corrected,2026-12-07,tanween shape as the Mushaf
+p055-r02-i2,corrected,2026-12-07,tanween shape as the Mushaf
+p055-r03-i1,corrected,2026-12-07,tanween shape as the Mushaf
+p055-r03-i2,corrected,2026-12-07,tanween shape as the Mushaf
+p055-r03-i3,as_printed,2026-12-07,kasratan printed; the Mushaf has kasra with small meem
+p055-r04-i2,corrected,2026-12-07,tanween shape as the Mushaf
+p055-r04-i3,corrected,2026-12-07,tanween shape as the Mushaf
+p055-r05-i1,corrected,2026-12-07,tanween shape as the Mushaf
+p055-r05-i2,corrected,2026-12-07,tanween shape as the Mushaf
+p055-r06-i1,corrected,2026-12-07,tanween shape as the Mushaf
+p055-r06-i2,corrected,2026-12-07,tanween shape as the Mushaf
+p055-r06-i3,corrected,2026-12-07,tanween shape as the Mushaf
+p055-r07-i1,corrected,2026-12-07,tanween shape as the Mushaf
+p055-r07-i2,corrected,2026-12-07,tanween shape as the Mushaf
+p055-r07-i3,corrected,2026-12-07,tanween shape as the Mushaf
+p055-r08-i1,corrected,2026-12-07,tanween shape as the Mushaf
+p055-r08-i3,corrected,2026-12-07,tanween shape as the Mushaf
+p055-r09-i1,corrected,2026-12-07,tanween shape as the Mushaf
+p055-r09-i2,corrected,2026-12-07,tanween shape as the Mushaf
+p055-r09-i3,corrected,2026-12-07,tanween shape as the Mushaf
+p054-r01-i4,as_printed,2026-12-07,book right; HTML differs
+p053-r05-i2,corrected,2026-12-07,fathatan above the ta in the 1914px scan

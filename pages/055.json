@@ -25,7 +25,7 @@
      "item": 1,
      "row": 1,
      "script": "uthmani",
-     "text": "وَأُخَرَ يَابِسَٰتٍ",
+     "text": "وَأُخَرَ يَابِسَٰتࣲ",
      "pill": "yellow",
      "colours": [
       [0, "base", "ink"],
@@ -118,7 +118,7 @@
      "item": 1,
      "row": 2,
      "script": "uthmani",
-     "text": "وَلَاتَ حِينَ مَنَاصٍ",
+     "text": "وَلَاتَ حِينَ مَنَاصࣲ",
      "pill": "yellow",
      "colours": [
       [0, "base", "ink"],
@@ -149,7 +149,7 @@
      "item": 2,
      "row": 2,
      "script": "uthmani",
-     "text": "لَعَلَىٰ خُلُقٍ عَظِيمٍ",
+     "text": "لَعَلَىٰ خُلُقٍ عَظِيمࣲ",
      "pill": "yellow",
      "colours": [
       [0, "base", "ink"],
@@ -218,7 +218,7 @@
      "item": 1,
      "row": 3,
      "script": "uthmani",
-     "text": "بِحُورٍ عِينٍ",
+     "text": "بِحُورٍ عِينࣲ",
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
@@ -242,7 +242,7 @@
      "item": 2,
      "row": 3,
      "script": "uthmani",
-     "text": "تِجَٰرَةً حَاضِرَةً",
+     "text": "تِجَٰرَةً حَاضِرَةࣰ",
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
@@ -341,7 +341,7 @@
      "item": 2,
      "row": 4,
      "script": "uthmani",
-     "text": "وَمَثَلُ كَلِمَةٍ خَبِيثَةٍ",
+     "text": "وَمَثَلُ كَلِمَةٍ خَبِيثَةࣲ",
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
@@ -378,7 +378,7 @@
      "item": 3,
      "row": 4,
      "script": "uthmani",
-     "text": "لَبَنًا خَالِصًا",
+     "text": "لَبَنًا خَالِصࣰا",
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
@@ -405,7 +405,7 @@
      "item": 1,
      "row": 5,
      "script": "uthmani",
-     "text": "بِعِجۡلٍ حَنِيذٍ",
+     "text": "بِعِجۡلٍ حَنِيذࣲ",
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
@@ -432,7 +432,7 @@
      "item": 2,
      "row": 5,
      "script": "uthmani",
-     "text": "ذِى ثَلَٰثِ شُعَبٍ",
+     "text": "ذِى ثَلَٰثِ شُعَبࣲ",
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
@@ -496,7 +496,7 @@
      "item": 1,
      "row": 6,
      "script": "uthmani",
-     "text": "يَعُوذُونَ بِرِجَالٍ",
+     "text": "يَعُوذُونَ بِرِجَالࣲ",
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
@@ -527,7 +527,7 @@
      "item": 2,
      "row": 6,
      "script": "uthmani",
-     "text": "ٱلۡأَرۡضَ مِهَٰدًا",
+     "text": "ٱلۡأَرۡضَ مِهَٰدࣰا",
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
@@ -556,7 +556,7 @@
      "item": 3,
      "row": 6,
      "script": "uthmani",
-     "text": "وَلَيَالٍ عَشۡرٍ",
+     "text": "وَلَيَالٍ عَشۡرࣲ",
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
@@ -583,7 +583,7 @@
      "item": 1,
      "row": 7,
      "script": "uthmani",
-     "text": "وَمَتَٰعًا إِلَىٰ حِينٍ",
+     "text": "وَمَتَٰعًا إِلَىٰ حِينࣲ",
      "pill": "green",
      "colours": [
       [0, "base", "ink"],
@@ -616,7 +616,7 @@
      "item": 2,
      "row": 7,
      "script": "uthmani",
-     "text": "مِيثَٰقًا غَلِيظًا",
+     "text": "مِيثَٰقًا غَلِيظࣰا",
      "pill": "green",
      "colours": [
       [0, "base", "ink"],
@@ -645,7 +645,7 @@
      "item": 3,
      "row": 7,
      "script": "uthmani",
-     "text": "كَيۡدَهُمۡ فِى تَضۡلِيلٍ",
+     "text": "كَيۡدَهُمۡ فِى تَضۡلِيلࣲ",
      "pill": "green",
      "colours": [
       [0, "base", "ink"],
@@ -679,7 +679,7 @@
      "item": 1,
      "row": 8,
      "script": "uthmani",
-     "text": "وَهَدَىٰهُ إِلَىٰ صِرَٰطٍ",
+     "text": "وَهَدَىٰهُ إِلَىٰ صِرَٰطࣲ",
      "pill": "green",
      "colours": [
       [0, "base", "ink"],
@@ -742,7 +742,7 @@
      "item": 3,
      "row": 8,
      "script": "uthmani",
-     "text": "فِى مَقَامٍ أَمِينٍ",
+     "text": "فِى مَقَامٍ أَمِينࣲ",
      "pill": "green",
      "colours": [
       [0, "base", "ink"],
@@ -771,7 +771,7 @@
      "item": 1,
      "row": 9,
      "script": "uthmani",
-     "text": "بُيُوتًا غَيۡرَ مَسۡكُونَةٍ",
+     "text": "بُيُوتًا غَيۡرَ مَسۡكُونَةࣲ",
      "pill": "green",
      "colours": [
       [0, "base", "ink"],
@@ -808,7 +808,7 @@
      "item": 2,
      "row": 9,
      "script": "uthmani",
-     "text": "يَهۡدِى بِهِۦ كَثِيرًا",
+     "text": "يَهۡدِى بِهِۦ كَثِيرࣰا",
      "pill": "green",
      "colours": [
       [0, "base", "ink"],
@@ -840,7 +840,7 @@
      "item": 3,
      "row": 9,
      "script": "uthmani",
-     "text": "بِغُلَٰمٍ عَلِيمٍ",
+     "text": "بِغُلَٰمٍ عَلِيمࣲ",
      "pill": "green",
      "colours": [
       [0, "base", "ink"],
