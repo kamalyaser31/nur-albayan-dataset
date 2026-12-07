@@ -557,8 +557,9 @@ def apply_colour_changes(pages: list, colours_csv: Path, problems: list) -> None
 def apply_changes(pages: list, changes_csv: Path, problems: list) -> None:
     """Apply the reviewed corrections of changes.csv (seed/book stays read-only).
 
-    A change applies only when the card still reads its old value, and only
-    when old and new are the same length, so every colour keeps its letter.
+    A change applies only when the card still reads its old value. A new text of
+    the same length replaces it; a shorter one may only drop characters, and the
+    card's colour, form and cell indexes then shift so each keeps its letter.
     """
     try:
         with changes_csv.open(encoding="utf-8-sig", newline="") as fh:
@@ -572,10 +573,44 @@ def apply_changes(pages: list, changes_csv: Path, problems: list) -> None:
             problems.append(f"changes.csv {row['id']}: no such card")
         elif card["text"] != row["old"]:
             problems.append(f"changes.csv {row['id']}: card reads {card['text']}")
-        elif len(row["new"]) != len(row["old"]):
-            problems.append(f"changes.csv {row['id']}: new text changes the length")
+        elif len(row["new"]) == len(row["old"]):
+            card["text"] = row["new"]
+        elif (gone := dropped_indexes(row["old"], row["new"])) is None:
+            problems.append(
+                f"changes.csv {row['id']}: a shorter text may only drop characters"
+            )
         else:
             card["text"] = row["new"]
+            drop_from_card(card, gone)
+
+
+def dropped_indexes(old: str, new: str) -> list[int] | None:
+    """Indexes of old that new leaves out, or None if new is not old minus some."""
+    gone, j = [], 0
+    for i, ch in enumerate(old):
+        if j < len(new) and new[j] == ch:
+            j += 1
+        else:
+            gone.append(i)
+    return gone if j == len(new) else None
+
+
+def drop_from_card(card: dict, gone: list[int]) -> None:
+    """Shift every index of a card past the dropped characters (Kamal 2026-12-07:
+    the book prints «عَلَى» without the dagger alef in p061-r02-i1, p074-r04-i1)."""
+
+    def shift(i: int) -> int:
+        return i - sum(g < i for g in gone)
+
+    card["colours"] = [
+        [shift(n), k, col] for n, k, col in card["colours"] if n not in gone
+    ]
+    for f in card.get("forms", []):
+        f["start"], f["end"] = shift(f["start"]), shift(f["end"])
+    if "cells" in card:
+        card["cells"] = [[shift(a), shift(b)] for a, b in card["cells"]]
+    for m in card.get("lone_marks", []):
+        m["index"] = shift(m["index"])
 
 
 CSV_FIELDS = (

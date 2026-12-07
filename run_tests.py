@@ -171,6 +171,21 @@ def test_section_options(pages, src):
     assert find_card(pages, "p049-r02-i1")["colours"][0][2] == "blue"  # ink=blue
 
 
+def test_dropped_letter(pages, src):
+    """changes.csv may drop a letter; every colour index still meets its letter."""
+    import unicodedata
+
+    for cid, kept in (
+        ("p061-r02-i1", "عَلَى وَقْتِهِ"),
+        ("p074-r04-i1", "عَلَى النِّعَمِ"),
+    ):
+        card = find_card(pages, cid)
+        assert kept in card["text"], cid
+        for n, kind, _ in card["colours"]:
+            is_mark = unicodedata.category(card["text"][n]) == "Mn"
+            assert is_mark == (kind == "mark"), (cid, n, card["text"][n], kind)
+
+
 def test_html_alignment(pages, src):
     """Cards in another order on the site still pair; strangers stay apart."""
     book = ["ابتث", "جحخد", "ذرزس", "شصضط"]
