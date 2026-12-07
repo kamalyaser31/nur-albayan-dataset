@@ -1463,26 +1463,26 @@ p058-r08-i3,58,A,uthmani,فَمَا لَهُۥ مِنۡ هَادٍ,agree,exact,a
 p058-r09-i1,58,A,uthmani,يَكُونُ لِى غُلَٰمࣱ,agree_normalized,normalized,agree,,corrected
 p058-r09-i2,58,A,uthmani,قَالُوا۟ سَلَٰمࣰا قَالَ سَلَٰمࣱ,agree_normalized,waqf,mushaf_waqf,mushaf: قَالُواْ سَلَٰمࣰاۖ قَالَ سَلَٰمࣱۖ (U+06DF>U+0652; ->U+06D6; ->U+06D6),corrected
 p058-r09-i3,58,A,uthmani,وَمَتَٰعٌ إِلَىٰ حِينࣲ,agree_normalized,exact,agree,,corrected
-p059-r01-i1,59,A,uthmani,لَا يَأۡتِيكُمَا طَعَامٌ,agree_normalized,marks,mushaf_marks,mushaf: لَا يَأۡتِيكُمَا طَعَامࣱ (U+064C>U+08F1),
-p059-r01-i2,59,A,uthmani,أَوۡ يُحۡدِثُ لَهُمۡ ذِكۡرًا,agree,marks,mushaf_marks,mushaf: أَوۡ يُحۡدِثُ لَهُمۡ ذِكۡرࣰا (U+064B>U+08F0),
+p059-r01-i1,59,A,uthmani,لَا يَأۡتِيكُمَا طَعَامࣱ,agree_normalized,exact,agree,,corrected
+p059-r01-i2,59,A,uthmani,أَوۡ يُحۡدِثُ لَهُمۡ ذِكۡرࣰا,agree_normalized,exact,agree,,corrected
 p059-r01-i3,59,A,uthmani,قَالَ قَدۡ أُوتِيتَ سُؤۡلَكَ,agree,exact,agree,,
-p059-r02-i1,59,A,uthmani,وَلۡيَجِدُوا۟ فِيكُمۡ غِلۡظَةً,agree,marks,mushaf_marks,mushaf: وَلۡيَجِدُواْ فِيكُمۡ غِلۡظَةࣰۚ (U+06DF>U+0652; U+064B>U+08F0 U+06DA),
-p059-r02-i2,59,A,uthmani,إِذۡ نَادَىٰ وَهُوَ مَكۡظُومٌ,agree_normalized,marks,mushaf_marks,mushaf: إِذۡ نَادَىٰ وَهُوَ مَكۡظُومࣱ (U+064C>U+08F1),
-p059-r02-i3,59,A,uthmani,أَفۡرِغۡ عَلَيۡنَا صَبۡرًا,agree,marks,mushaf_marks,mushaf: أَفۡرِغۡ عَلَيۡنَا صَبۡرࣰا (U+064B>U+08F0),
-p059-r03-i1,59,A,uthmani,إِذۡ هُمۡ عَلَيۡهَا قُعُودٌ,agree_normalized,marks,mushaf_marks,mushaf: إِذۡ هُمۡ عَلَيۡهَا قُعُودࣱ (U+064C>U+08F1),
-p059-r03-i2,59,A,uthmani,قُلۡنَا يَٰنَارُ كُونِى بَرۡدًا,agree_normalized,marks,mushaf_marks,mushaf: قُلۡنَا يَٰنَارُ كُونِي بَرۡدࣰا (U+0649>U+064A; U+064B>U+08F0),
+p059-r02-i1,59,A,uthmani,وَلۡيَجِدُوا۟ فِيكُمۡ غِلۡظَةࣰ,agree_normalized,waqf,mushaf_waqf,mushaf: وَلۡيَجِدُواْ فِيكُمۡ غِلۡظَةࣰۚ (U+06DF>U+0652; ->U+06DA),corrected
+p059-r02-i2,59,A,uthmani,إِذۡ نَادَىٰ وَهُوَ مَكۡظُومࣱ,agree_normalized,exact,agree,,corrected
+p059-r02-i3,59,A,uthmani,أَفۡرِغۡ عَلَيۡنَا صَبۡرࣰا,agree_normalized,exact,agree,,corrected
+p059-r03-i1,59,A,uthmani,إِذۡ هُمۡ عَلَيۡهَا قُعُودࣱ,agree_normalized,exact,agree,,corrected
+p059-r03-i2,59,A,uthmani,قُلۡنَا يَٰنَارُ كُونِى بَرۡدࣰا,agree_normalized,normalized,agree,,corrected
 p059-r03-i3,59,A,uthmani,فِيهَا جَمَالٌ حِينَ تُرِيحُونَ,agree,exact,agree,,
-p059-r04-i1,59,A,uthmani,يَأۡكُلُونَ فِى بُطُونِهِمۡ نَارًا,agree,marks,mushaf_marks,mushaf: يَأۡكُلُونَ فِي بُطُونِهِمۡ نَارࣰاۖ (U+0649>U+064A; U+064B>U+08F0; ->U+06D6),
-p059-r04-i2,59,A,uthmani,وَلَكُمۡ فِيهَا مَنَٰفِعُ كَثِيرَةٌ,agree_normalized,marks,mushaf_marks,mushaf: وَلَكُمۡ فِيهَا مَنَٰفِعُ كَثِيرَةࣱ (U+064C>U+08F1),
+p059-r04-i1,59,A,uthmani,يَأۡكُلُونَ فِى بُطُونِهِمۡ نَارࣰا,agree_normalized,waqf,mushaf_waqf,mushaf: يَأۡكُلُونَ فِي بُطُونِهِمۡ نَارࣰاۖ (U+0649>U+064A; ->U+06D6),corrected
+p059-r04-i2,59,A,uthmani,وَلَكُمۡ فِيهَا مَنَٰفِعُ كَثِيرَةࣱ,agree_normalized,exact,agree,,corrected
 p059-r04-i3,59,A,uthmani,فَإِذَا هِىَ شَٰخِصَةٌ أَبۡصَٰرُ,agree_normalized,normalized,agree,,
-p059-r05-i1,59,A,uthmani,لَا يَكَادُونَ يَفۡقَهُونَ حَدِيثًا,agree,marks,mushaf_marks,mushaf: لَا يَكَادُونَ يَفۡقَهُونَ حَدِيثࣰا (U+064B>U+08F0),
+p059-r05-i1,59,A,uthmani,لَا يَكَادُونَ يَفۡقَهُونَ حَدِيثࣰا,agree_normalized,exact,agree,,corrected
 p059-r05-i2,59,A,uthmani,فَلَيۡسَ عَلَيۡكُمۡ جُنَاحٌ,agree_normalized,exact,agree,,
-p059-r05-i3,59,A,uthmani,عَلَىٰ رَجۡعِهِۦ لَقَادِرٌ,agree_normalized,marks,mushaf_marks,mushaf: عَلَىٰ رَجۡعِهِۦ لَقَادِرࣱ (U+064C>U+08F1),
+p059-r05-i3,59,A,uthmani,عَلَىٰ رَجۡعِهِۦ لَقَادِرࣱ,agree_normalized,exact,agree,,corrected
 p059-r06-i1,59,A,uthmani,وَلَهُمۡ فِى ٱلۡأٓخِرَةِ عَذَابٌ,agree_normalized,normalized,agree,,
 p059-r06-i2,59,A,uthmani,لِيُرِيَهُۥ كَيۡفَ يُوَٰرِى,agree,normalized,agree,,
-p059-r06-i3,59,A,uthmani,تَمِيلُوا۟ مَيۡلًا عَظِيمًا,agree,marks,mushaf_marks,mushaf: تَمِيلُواْ مَيۡلًا عَظِيمࣰا (U+06DF>U+0652; U+064B>U+08F0),
+p059-r06-i3,59,A,uthmani,تَمِيلُوا۟ مَيۡلًا عَظِيمࣰا,agree_normalized,normalized,agree,,corrected
 p059-r07-i1,59,A,uthmani,وَأَرۡسَلۡنَٰهُ إِلَىٰ مِاْئَةِ أَلۡفٍ أَوۡ يَزِيدُونَ,agree_normalized,exact,agree,,
-p059-r08-i1,59,A,uthmani,لَقَدۡ كَانَ لَكُمۡ فِيهِمۡ أُسۡوَةٌ حَسَنَةٌ,agree_normalized,marks,mushaf_marks,mushaf: لَقَدۡ كَانَ لَكُمۡ فِيهِمۡ أُسۡوَةٌ حَسَنَةࣱ (U+064C>U+08F1),
+p059-r08-i1,59,A,uthmani,لَقَدۡ كَانَ لَكُمۡ فِيهِمۡ أُسۡوَةٌ حَسَنَةࣱ,agree_normalized,exact,agree,,corrected
 p060-r01-i1,60,D,imlaei,قَرَأْتُ سُورَةً عَظِيمَةً,agree,-,agree,,
 p060-r01-i2,60,D,imlaei,دَرَسْتُ عِلْمًا نَافِعًا,agree,-,agree,,
 p060-r02-i1,60,D,imlaei,سَلَكْتُ طَرِيقًا مُسْتَقِيمًا,agree,-,agree,,
@@ -1529,12 +1529,12 @@ p062-r05-i3,62,D,imlaei,فَتَحَ ← فَتَّحَ,agree_normalized,-,agree
 p062-r06-i1,62,D,imlaei,دَرَسَ ← دَرَّسَ,agree_normalized,-,agree,,
 p062-r06-i2,62,D,imlaei,رَسَخَ ← رَسَّخَ,agree_normalized,-,agree,,
 p062-r06-i3,62,D,imlaei,وَقَعَ ← وَقَّعَ,agree_normalized,-,agree,,
-p062-r07-i1,62,D,imlaei,نَجَّرَ ← نَجَّارُ,differ,-,differ_html,نَجَرَنَجَّارُ (U+0651>-),
-p062-r07-i2,62,D,imlaei,بَحَّرَ ← بَحَّارُ,differ,-,differ_html,بَحَرَبَحَّارُ (U+0651>-),
-p062-r07-i3,62,D,imlaei,طَوَّفَ ← طَوَّافُ,differ,-,differ_html,طَوَفَطَوَّافُ (U+0651>-),
-p062-r08-i1,62,D,imlaei,عَدَّدَ ← عَدَّادُ,differ,-,differ_html,عَدَدَعَدَّادُ (U+0651>-),
-p062-r08-i2,62,D,imlaei,حَمَّلَ ← حَمَّالُ,differ,-,differ_html,حَمَلَحَمَّالُ (U+0651>-),
-p062-r08-i3,62,D,imlaei,وَقَّفَ ← وَقَّافُ,differ,-,differ_html,وَقَفَوَقَّافُ (U+0651>-),
+p062-r07-i1,62,D,imlaei,نَجَّرَ ← نَجَّارُ,differ,-,differ_html,نَجَرَنَجَّارُ (U+0651>-),as_printed
+p062-r07-i2,62,D,imlaei,بَحَّرَ ← بَحَّارُ,differ,-,differ_html,بَحَرَبَحَّارُ (U+0651>-),as_printed
+p062-r07-i3,62,D,imlaei,طَوَّفَ ← طَوَّافُ,differ,-,differ_html,طَوَفَطَوَّافُ (U+0651>-),as_printed
+p062-r08-i1,62,D,imlaei,عَدَّدَ ← عَدَّادُ,differ,-,differ_html,عَدَدَعَدَّادُ (U+0651>-),as_printed
+p062-r08-i2,62,D,imlaei,حَمَّلَ ← حَمَّالُ,differ,-,differ_html,حَمَلَحَمَّالُ (U+0651>-),as_printed
+p062-r08-i3,62,D,imlaei,وَقَّفَ ← وَقَّافُ,differ,-,differ_html,وَقَفَوَقَّافُ (U+0651>-),as_printed
 p063-r01-i1,63,B1,uthmani,وَدَّ,agree,exact,agree,,
 p063-r01-i2,63,B1,uthmani,وَصَّىٰ,agree,exact,agree,,
 p063-r01-i3,63,B1,uthmani,صَلَّىٰ,agree,exact,agree,,
@@ -1553,10 +1553,10 @@ p063-r03-i5,63,B1,uthmani,لُجَّةࣰ,agree_normalized,exact,agree,,
 p063-r04-i1,63,B1,uthmani,رُجَّتِ,agree,exact,agree,,
 p063-r04-i2,63,B1,uthmani,غُصَّةࣲ,agree_normalized,exact,agree,,
 p063-r04-i3,63,B1,uthmani,فِضَّةࣲ,agree_normalized,exact,agree,,
-p063-r04-i4,63,B1,uthmani,أَسَّسَ,differ,exact,differ_html,أُسِّسَ (U+064E>U+064F; U+064E>U+0650),
+p063-r04-i4,63,B1,uthmani,أَسَّسَ,differ,exact,differ_html,أُسِّسَ (U+064E>U+064F; U+064E>U+0650),as_printed
 p063-r04-i5,63,B1,uthmani,أَطَّلَعَ,agree,exact,agree,,
-p063-r05-i1,63,B1,uthmani,مَنَّاعࣲ,agree_normalized,marks,mushaf_marks,mushaf: مَّنَّاعࣲ (->U+0651),
-p063-r05-i2,63,B1,uthmani,سَحَّارࣲ,agree_normalized,marks,mushaf_marks,mushaf: سَحَّارٍ (U+08F2>U+064D),
+p063-r05-i1,63,B1,uthmani,مَنَّاعࣲ,agree_normalized,marks,mushaf_marks,mushaf: مَّنَّاعࣲ (->U+0651),as_printed
+p063-r05-i2,63,B1,uthmani,سَحَّارࣲ,agree_normalized,marks,mushaf_marks,mushaf: سَحَّارٍ (U+08F2>U+064D),as_printed
 p063-r05-i3,63,B1,uthmani,سُلَّمࣰا,agree_normalized,exact,agree,,
 p063-r05-i4,63,B1,uthmani,فَعَّالࣱ,agree_normalized,exact,agree,,
 p063-r05-i5,63,B1,uthmani,كُبَّارࣰا,agree_normalized,exact,agree,,
@@ -1564,20 +1564,20 @@ p063-r06-i1,63,B1,uthmani,وَهَّاجࣰا,agree_normalized,exact,agree,,
 p063-r06-i2,63,B1,uthmani,حَلَّافࣲ,agree_normalized,exact,agree,,
 p063-r06-i3,63,B1,uthmani,تَزَكَّىٰ,agree,exact,agree,,
 p063-r06-i4,63,B1,uthmani,قِطَّنَا,agree,exact,agree,,
-p063-r06-i5,63,B1,uthmani,يَتَمَطَّىٰ,agree,marks,mushaf_marks,mushaf: يَتَمَطَّىٰٓ (->U+0653),
+p063-r06-i5,63,B1,uthmani,يَتَمَطَّىٰ,agree,marks,mushaf_marks,mushaf: يَتَمَطَّىٰٓ (->U+0653),as_printed
 p063-r07-i1,63,B1,uthmani,يُمِدَّكُمۡ,agree,exact,agree,,
 p063-r07-i2,63,B1,uthmani,فَنَرُدَّهَا,agree,exact,agree,,
 p063-r07-i3,63,B1,uthmani,تَلَقَّوۡنَهُۥ,agree,exact,agree,,
 p063-r07-i4,63,B1,uthmani,يَتَوَلَّوۡنَ,agree,exact,agree,,
 p063-r07-i5,63,B1,uthmani,تَبَّرۡنَا,agree,exact,agree,,
-p063-r08-i1,63,B1,uthmani,مَكَّنَّاكُمۡ,differ,spelling,differ_html,مَكَّنَّٰكُمۡ (U+0627>U+0670) | mushaf: مَكَّنَّٰكُمۡ (U+0627>U+0670),
-p063-r08-i2,63,B1,uthmani,فَأَتَمَّهُنَّ,agree,waqf,mushaf_waqf,mushaf: فَأَتَمَّهُنَّۖ (->U+06D6),
+p063-r08-i1,63,B1,uthmani,مَكَّنَّاكُمۡ,differ,spelling,differ_html,مَكَّنَّٰكُمۡ (U+0627>U+0670) | mushaf: مَكَّنَّٰكُمۡ (U+0627>U+0670),as_printed
+p063-r08-i2,63,B1,uthmani,فَأَتَمَّهُنَّ,agree,waqf,mushaf_waqf,mushaf: فَأَتَمَّهُنَّۖ (->U+06D6),as_printed
 p063-r08-i3,63,B1,uthmani,يَصَّعَّدُ,agree,exact,agree,,
 p063-r08-i4,63,B1,uthmani,يَغُرَّنَّكَ,agree,exact,agree,,
 p063-r08-i5,63,B1,uthmani,ذَكَّيۡتُمۡ,agree,exact,agree,,
 p064-r01-i1,64,D,uthmani,اللام الشمسية: هى لام تكتب ولا تنطق وخالية من أى تشكيل وليس عليها سكون والحرف الذى يليها يكون مشدداً,none,-,no_witness,,
 p064-r02-i1,64,B1,uthmani,ٱلطَّارِقِ,agree,exact,agree,,
-p064-r02-i2,64,B1,uthmani,ٱلثَّوَابُ,differ,exact,differ_html,ٱلتَّوَّابُ (U+062B>U+062A; ->U+0651),
+p064-r02-i2,64,B1,uthmani,ٱلثَّوَابُ,differ,exact,differ_html,ٱلتَّوَّابُ (U+062B>U+062A; ->U+0651),as_printed
 p064-r02-i3,64,B1,uthmani,ٱلصَّٰعِقَةُ,agree_normalized,exact,agree,,
 p064-r02-i4,64,B1,uthmani,ٱلرَّأۡسُ,agree,exact,agree,,
 p064-r03-i1,64,B1,uthmani,ٱلتَّقۡوَىٰ,agree,exact,agree,,
@@ -1587,14 +1587,14 @@ p064-r03-i4,64,B1,uthmani,ٱلذُّبَابُ,agree,exact,agree,,
 p064-r04-i1,64,B1,uthmani,ٱلزَّبَدُ,agree,exact,agree,,
 p064-r04-i2,64,B1,uthmani,ٱلسَّٰجِدُونَ,agree_normalized,exact,agree,,
 p064-r04-i3,64,B1,uthmani,ٱلرَّاجِفَةُ,agree,exact,agree,,
-p064-r04-i4,64,B1,uthmani,ٱلدَّهۡرُ,agree,waqf,mushaf_waqf,mushaf: ٱلدَّهۡرُۚ (->U+06DA),
-p064-r05-i1,64,B1,uthmani,ٱلنَّاسَ,differ,exact,differ_html,ٱلنَّاسِ (U+064E>U+0650),
+p064-r04-i4,64,B1,uthmani,ٱلدَّهۡرُ,agree,waqf,mushaf_waqf,mushaf: ٱلدَّهۡرُۚ (->U+06DA),as_printed
+p064-r05-i1,64,B1,uthmani,ٱلنَّاسَ,differ,exact,differ_html,ٱلنَّاسِ (U+064E>U+0650),as_printed
 p064-r05-i2,64,B1,uthmani,لِلزَّكَوٰةِ,agree,exact,agree,,
 p064-r05-i3,64,B1,uthmani,لِلصَّلَوٰةِ,agree,exact,agree,,
-p064-r05-i4,64,B1,uthmani,لِلذَّكَرِ,differ,exact,differ_html,لِلذِّكۡرِ (U+064E>U+0650; U+064E>U+06E1),
+p064-r05-i4,64,B1,uthmani,لِلذَّكَرِ,differ,exact,differ_html,لِلذِّكۡرِ (U+064E>U+0650; U+064E>U+06E1),as_printed
 p064-r06-i1,64,B1,uthmani,ٱلضَّأۡنِ,agree,exact,agree,,
 p064-r06-i2,64,B1,uthmani,ٱلثَّقَلَانِ,agree,exact,agree,,
-p064-r06-i3,64,B1,uthmani,ٱلصَّرۡحَ,agree,waqf,mushaf_waqf,mushaf: ٱلصَّرۡحَۖ (->U+06D6),
+p064-r06-i3,64,B1,uthmani,ٱلصَّرۡحَ,agree,waqf,mushaf_waqf,mushaf: ٱلصَّرۡحَۖ (->U+06D6),as_printed
 p064-r06-i4,64,B1,uthmani,ٱلظَّٰلِمِينَ,agree_normalized,exact,agree,,
 p064-r07-i1,64,A,uthmani,يُولِجُ ٱلَّيۡلَ فِى ٱلنَّهَارِ,agree,normalized,agree,,
 p064-r07-i2,64,A,uthmani,لَعَلَّنَا نَتَّبِعُ ٱلسَّحَرَةَ,agree,exact,agree,,
@@ -1606,8 +1606,8 @@ p065-r01-i1,65,A,uthmani,ٱلَّذِينَ يَتَّبِعُونَ ٱلرَّ�
 p065-r01-i2,65,A,uthmani,وَٱتَّبِعُوهُ لَعَلَّكُمۡ تَهۡتَدُونَ,agree,exact,agree,,
 p065-r02-i1,65,A,uthmani,كَأَنَّمَا يُسَاقُونَ إِلَى ٱلۡمَوۡتِ,agree,exact,agree,,
 p065-r02-i2,65,A,uthmani,فَلَا صَدَّقَ وَلَا صَلَّىٰ,agree,exact,agree,,
-p065-r03-i1,65,A,uthmani,أَوۡ لَتَعُودُنَّ فِى مِلَّتِنَا,agree,waqf,mushaf_waqf,mushaf: أَوۡ لَتَعُودُنَّ فِي مِلَّتِنَاۚ (U+0649>U+064A; ->U+06DA),
-p065-r03-i2,65,A,uthmani,قَٰتَلَهُمُ ٱللَّهُ أَنَّىٰ يُؤۡفَكُونَ,agree_normalized,waqf,mushaf_waqf,mushaf: قَٰتَلَهُمُ ٱللَّهُۖ أَنَّىٰ يُؤۡفَكُونَ (->U+06D6),
+p065-r03-i1,65,A,uthmani,أَوۡ لَتَعُودُنَّ فِى مِلَّتِنَا,agree,waqf,mushaf_waqf,mushaf: أَوۡ لَتَعُودُنَّ فِي مِلَّتِنَاۚ (U+0649>U+064A; ->U+06DA),as_printed
+p065-r03-i2,65,A,uthmani,قَٰتَلَهُمُ ٱللَّهُ أَنَّىٰ يُؤۡفَكُونَ,agree_normalized,waqf,mushaf_waqf,mushaf: قَٰتَلَهُمُ ٱللَّهُۖ أَنَّىٰ يُؤۡفَكُونَ (->U+06D6),as_printed
 p065-r04-i1,65,A,uthmani,فَلَمَّا تَغَشَّىٰهَا حَمَلَتۡ,agree,exact,agree,,
 p065-r04-i2,65,A,uthmani,وَٱلَّذِينَ هُمۡ عَنِ ٱللَّغۡوِ مُعۡرِضُونَ,agree,exact,agree,,
 p065-r05-i1,65,A,uthmani,وَإِنَّكُمۡ لَمِنَ ٱلۡمُقَرَّبِينَ,agree,exact,agree,,
@@ -1615,8 +1615,8 @@ p065-r05-i2,65,A,uthmani,فَضَّلَ ٱللَّهُ ٱلۡمُجَٰهِدِ�
 p065-r06-i1,65,A,uthmani,وَأَنَّ ٱللَّهَ عَلَّٰمُ ٱلۡغُيُوبِ,agree_normalized,exact,agree,,
 p065-r06-i2,65,A,uthmani,إِنَّ رَبَّكَ هُوَ ٱلۡخَلَّٰقُ ٱلۡعَلِيمُ,agree_normalized,exact,agree,,
 p065-r07-i1,65,A,uthmani,وَهُوَ يَتَوَلَّى ٱلصَّٰلِحِينَ,agree_normalized,exact,agree,,
-p065-r07-i2,65,A,uthmani,وَجَٰهِدُوا۟ فِى ٱللَّهِ حَقَّ جِهَادِهِۦ,agree_normalized,waqf,mushaf_waqf,mushaf: وَجَٰهِدُواْ فِي ٱللَّهِ حَقَّ جِهَادِهِۦۚ (U+06DF>U+0652; U+0649>U+064A; ->U+06DA),
-p065-r08-i1,65,A,uthmani,وَإِبۡرَٰهِيمَ ٱلَّذِى وَفَّىٰ,differ,marks,differ_html,وَإِبۡرَٰهِىمَٱلَّذِىوَفَّىٰٓ (->U+0653) | mushaf: وَإِبۡرَٰهِيمَ ٱلَّذِي وَفَّىٰٓ (U+0649>U+064A; ->U+0653),
+p065-r07-i2,65,A,uthmani,وَجَٰهِدُوا۟ فِى ٱللَّهِ حَقَّ جِهَادِهِۦ,agree_normalized,waqf,mushaf_waqf,mushaf: وَجَٰهِدُواْ فِي ٱللَّهِ حَقَّ جِهَادِهِۦۚ (U+06DF>U+0652; U+0649>U+064A; ->U+06DA),as_printed
+p065-r08-i1,65,A,uthmani,وَإِبۡرَٰهِيمَ ٱلَّذِى وَفَّىٰ,differ,marks,differ_html,وَإِبۡرَٰهِىمَٱلَّذِىوَفَّىٰٓ (->U+0653) | mushaf: وَإِبۡرَٰهِيمَ ٱلَّذِي وَفَّىٰٓ (U+0649>U+064A; ->U+0653),as_printed
 p065-r08-i2,65,A,uthmani,لَنَكُونَنَّ مِنَ ٱلشَّٰكِرِينَ,agree_normalized,exact,agree,,
 p066-r01-i1,66,C,uthmani,رَبۡ بِ = رَبِّ,agree_normalized,-,agree,,
 p066-r01-i2,66,C,uthmani,عَفۡ فِ = عَفِّ,agree_normalized,-,agree,,
@@ -1626,10 +1626,10 @@ p066-r03-i1,66,C,imlaei,صَلِّ,agree,-,agree,,
 p066-r03-i2,66,C,imlaei,مَكِّ,agree,-,agree,,
 p066-r03-i3,66,C,imlaei,رَبِّ,agree,-,agree,,
 p066-r03-i4,66,C,imlaei,قَطِّ,agree,-,agree,,
-p066-r03-i5,66,C,imlaei,قَرِّ,differ,-,differ_html,قِرِّ (U+064E>U+0650),
-p066-r03-i6,66,C,imlaei,حَقِّ,differ,-,differ_html,حِقِّ (U+064E>U+0650),
+p066-r03-i5,66,C,imlaei,قَرِّ,differ,-,differ_html,قِرِّ (U+064E>U+0650),as_printed
+p066-r03-i6,66,C,imlaei,حَقِّ,differ,-,differ_html,حِقِّ (U+064E>U+0650),as_printed
 p066-r04-i1,66,C,imlaei,بُنِّ,agree,-,agree,,
-p066-r04-i2,66,C,imlaei,فِضِّ,differ,-,differ_html,فَضِّ (U+0650>U+064E),
+p066-r04-i2,66,C,imlaei,فِضِّ,differ,-,differ_html,فَضِّ (U+0650>U+064E),as_printed
 p066-r04-i3,66,D,imlaei,هُزِّى,agree,-,agree,,
 p066-r04-i4,66,D,imlaei,أُمِّى,agree,-,agree,,
 p066-r04-i5,66,D,imlaei,جَدِّى,agree,-,agree,,
@@ -1649,7 +1649,7 @@ p066-r08-i1,66,D,imlaei,حَرِّضِ,agree,-,agree,,
 p066-r08-i2,66,D,imlaei,زُيِّنَ,agree,-,agree,,
 p066-r08-i3,66,D,imlaei,كَطَىِّ,agree,-,agree,,
 p066-r08-i4,66,D,imlaei,بَثِّى,agree,-,agree,,
-p066-r08-i5,66,D,imlaei,إِيَّاكَ,differ,-,differ_html,إِىَّاكِ (U+064E>U+0650),
+p066-r08-i5,66,D,imlaei,إِيَّاكَ,differ,-,differ_html,إِىَّاكِ (U+064E>U+0650),as_printed
 p066-r09-i1,66,D,imlaei,عَزَّنِى,agree,-,agree,,
 p066-r09-i2,66,D,imlaei,بِشِقِّ,agree,-,agree,,
 p066-r09-i3,66,D,imlaei,عَدُوِّى,agree,-,agree,,
