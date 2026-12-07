@@ -5,3 +5,5 @@
 *.jpg
 *.webp
 __pycache__/
+# Machine-specific paths for scripts/convert.py
+config.local.ini

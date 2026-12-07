@@ -1,0 +1,128 @@
+"""Manual checks of the converter's real logic: python run_tests.py [--src DIR]."""
+
+import argparse
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT / "scripts"))
+
+import convert  # noqa: E402
+
+TATWEEL = "ـ"
+
+
+def source_item_count(src: Path) -> int:
+    """Count items straight from the DSL, independently of the converter."""
+    total = 0
+    for path in sorted(src.glob("*.txt")):
+        if int(path.stem) < convert.FIRST_PAGE:
+            continue
+        in_body = False
+        for raw in path.read_text(encoding="utf-8-sig").splitlines():
+            line = raw.strip()
+            if line.startswith("## "):
+                in_body = True
+            elif in_body and line and not line.startswith("//"):
+                total += len(line.split(" ; "))
+    return total
+
+
+def all_cards(pages):
+    for page in pages:
+        for sec in page["sections"]:
+            yield from sec["cards"]
+
+
+def parse_one(item: str, options: str = "") -> dict:
+    """Run one DSL item through the converter as an Uthmani page would."""
+    _, cfg = convert.parse_options(f"## sentences {options}".strip())
+    section = {"kind": "sentences", "options": cfg, "cards": []}
+    stats = dict.fromkeys(convert.STAT_KEYS, 0)
+    problems: list[str] = []
+    card = convert.parse_item(item, "uthmani", section, 1, 0, stats, problems, "t")
+    assert not problems, problems
+    return card
+
+
+def test_card_count(pages, src):
+    got = sum(1 for _ in all_cards(pages))
+    want = source_item_count(src)
+    assert got == want, f"{got} cards, source has {want} items"
+
+
+def test_ids_stable(pages, src):
+    ids = [c["id"] for c in all_cards(pages)]
+    assert len(ids) == len(set(ids)), "duplicate card ids"
+    assert all(re.fullmatch(r"p\d{3}-r\d{2,}-i\d+", i) for i in ids)
+    again, _, _ = convert.convert(src, ROOT)
+    assert ids == [c["id"] for c in all_cards(again)], "ids changed between runs"
+
+
+def test_tatweel_left(pages, src):
+    """Only a carrier in Uthmani text or a spaced dash may keep its tatweel."""
+    for card in all_cards(pages):
+        text = card["text"]
+        for m in re.finditer(TATWEEL, text):
+            i = m.start()
+            after = text[i + 1 : i + 4]
+            carrier = card["script"] == "uthmani" and re.match("[ً-ࣰٟ-ࣲٰ]*[ٔۧ]", after)
+            dash = text[i - 1 : i] == " " and text[i + 1 : i + 2] == " "
+            assert carrier or dash, f"{card['id']}: {text}"
+            assert not text[i + 1 :].startswith("ٰ"), card["id"]
+
+
+def test_dagger_alef(pages, src):
+    """p88: ءَآلۡـَٔـٰنَ keeps the hamza carrier and loses the one before U+0670."""
+    # As typed on p88: madd alif as U+0627 U+0653, hamza before fatha (step 4).
+    want = "ءَآلۡـَٰٔنَ"
+    p88 = [c["text"] for c in all_cards(pages) if c["id"].startswith("p088")]
+    assert any(want in t for t in p88), "p88 aan not converted as expected"
+    yabunayya = "يَٰبُنَىَّ"
+    p87 = [c["text"] for c in all_cards(pages) if c["id"].startswith("p087")]
+    assert any(yabunayya in t for t in p87), "p87 yabunayya keeps its tatweel"
+
+
+def test_forms_and_number(pages, src):
+    card = parse_one("بَـ/ـبَـ/ـبَ/[بَـ]يت")
+    assert card["text"] == "بَ بَ بَ بَيت", card["text"]
+    assert [f["form"] for f in card["forms"]] == ["initial", "medial", "final"]
+    card = parse_one("~١ـ السكون~")
+    assert (card["number"], card["text"]) == ("١", "السكون"), card
+    card = parse_one("~( ـۡ )~")
+    assert card["text"] == "( ۡ )" and card["lone_marks"][0]["text"] == "ۡ", card
+
+
+def test_colours(pages, src):
+    card = parse_one("أَ[بۡ]", "marks=red")
+    assert card["colours"] == [
+        [0, "base", "ink"],
+        [1, "mark", "red"],
+        [2, "base", "red"],
+        [3, "mark", "red"],
+    ], card["colours"]
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--src", default=convert.default_src(), help="seed/book folder")
+    src = Path(ap.parse_args().src)
+    pages, _, problems = convert.convert(src, ROOT)
+    if problems:
+        print("converter stops:", *problems[:5], sep="\n  ", file=sys.stderr)
+        return 1
+    failed = 0
+    for name, fn in list(globals().items()):
+        if name.startswith("test_"):
+            try:
+                fn(pages, src)
+                print(f"ok   {name}")
+            except AssertionError as exc:
+                failed += 1
+                print(f"FAIL {name}: {exc}", file=sys.stderr)
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
