@@ -1,0 +1,79 @@
+id,verdict,date,note
+p018-r06-i2,as_printed,2026-12-07,image order قِ قُ قَ
+p018-r07-i3,as_printed,2026-12-07,image order نِ نُ نَ
+p018-r08-i2,as_printed,2026-12-07,image order وِ وُ وَ
+p021-r04-i4,corrected,2026-12-07,see changes.csv
+p025-r02-i1,as_printed,2026-12-07,ظَالِمُ without tanween; Mushaf ظَالِمٞ
+p025-r05-i1,as_printed,2026-12-07,hamza on a seat; Mushaf مَـَٔارِبُ
+p025-r07-i1,as_printed,2026-12-07,full alif; Mushaf يُدَٰفِعُ
+p025-r07-i2,as_printed,2026-12-07,kasra on lam as printed; in errata.csv
+p025-r07-i3,as_printed,2026-12-07,hamza on a seat; Mushaf شَنَـَٔانُ
+p025-r07-i5,as_printed,2026-12-07,the book's own form; Mushaf فَأَذَٰقَهَا 16:112
+p025-r08-i3,as_printed,2026-12-07,no madda; Mushaf تَحَاوُرَكُمَآۚ
+p025-r08-i4,as_printed,2026-12-07,pause mark only
+p027-r09-i1,as_printed,2026-12-07,no madda; Mushaf تَخَافَآۖ 20:46
+p027-r09-i3,as_printed,2026-12-07,book leaves off the wa- of 4:3; pause mark only
+p029-r01-i5,as_printed,2026-12-07,no madda; nearest Mushaf نُرِيٓ 6:75
+p029-r03-i4,as_printed,2026-12-07,no idgham shadda; Mushaf مِّيعَادُ 34:30
+p029-r06-i2,as_printed,2026-12-07,no iqlab meem; Mushaf بَصِيرُۢ
+p029-r08-i1,as_printed,2026-12-07,full alif in the image; HTML and Mushaf سَرَٰبِيلَ
+p029-r08-i3,as_printed,2026-12-07,no idgham shadda; Mushaf مَّحَٰرِيبَ 34:13
+p030-r06-i2,as_printed,2026-12-07,no fatha on the waw in the image; HTML has one
+p031-r07-i1,as_printed,2026-12-07,pause mark only
+p031-r08-i2,as_printed,2026-12-07,HTML dropped the ta; image and Mushaf have it
+p033-r05-i3,as_printed,2026-12-07,no madda; Mushaf تُوبُوٓاْ
+p033-r08-i3,as_printed,2026-12-07,kasra on ha in the image; HTML has fatha
+p035-r03-i1,as_printed,2026-12-07,pause mark only
+p035-r07-i2,as_printed,2026-12-07,no madda; Mushaf وَوَلَدُهُۥٓ
+p036-r01-i1,as_printed,2026-12-07,no madda; Mushaf مُوسَىٰٓ
+p036-r08-i3,as_printed,2026-12-07,no madda; Mushaf وَلُومُوٓاْ
+p037-r01-i1,as_printed,2026-12-07,no madda; Mushaf عَذَابَهُۥٓۚ
+p037-r01-i2,as_printed,2026-12-07,pause mark only
+p037-r09-i1,as_printed,2026-12-07,book leaves off the wa- of 2:61; pause mark only
+p038-r02-i1,as_printed,2026-12-07,no fatha on the waw in the image; HTML has one
+p038-r07-i1,as_printed,2026-12-07,dagger alif on عَلَىٰ in the image; HTML drops it
+p038-r08-i1,as_printed,2026-12-07,dagger alif on عَلَىٰ in the image; HTML drops it
+p039-r08-i3,as_printed,2026-12-07,damma on sad in the image; HTML has fatha
+p040-r02-i3,as_printed,2026-12-07,damma on ha; Mushaf يَشۡرَحۡ
+p040-r03-i2,as_printed,2026-12-07,book leaves off the wa-; pause mark only
+p041-r03-i2,as_printed,2026-12-07,book leaves off the wa-; pause mark only
+p041-r06-i3,as_printed,2026-12-07,damma on ha in the image; HTML has kasra
+p041-r07-i1,as_printed,2026-12-07,no idgham shadda; Mushaf مَّبۡعُوثُونَ
+p041-r07-i3,as_printed,2026-12-07,sukun on meem; Mushaf قَضَيۡتُم
+p042-r01-i1,as_printed,2026-12-07,dagger alif over alif maqsura in the image; HTML and Mushaf ٱلۡأَتۡقَى
+p042-r02-i4,as_printed,2026-12-07,dagger alif without fatha in the image; HTML and Mushaf ٱلۡخَٰلِقُ
+p042-r03-i2,as_printed,2026-12-07,full alif; Mushaf ٱلۡعَٰكِفُ 22:25
+p042-r05-i2,as_printed,2026-12-07,ٱلۡمَلِكُ in the image; HTML has ٱلۡمُلۡكُ
+p042-r08-i2,as_printed,2026-12-07,pause mark only
+p043-r01-i2,as_printed,2026-12-07,pause mark only
+p043-r02-i1,as_printed,2026-12-07,"tanween shape, madda or idgham shadda only"
+p043-r06-i1,as_printed,2026-12-07,"tanween shape, madda or idgham shadda only"
+p043-r07-i2,as_printed,2026-12-07,pause mark only
+p043-r09-i2,as_printed,2026-12-07,pause mark only
+p044-r02-i3,as_printed,2026-12-07,pause mark only
+p044-r04-i2,as_printed,2026-12-07,pause mark only
+p045-r06-i2,as_printed,2026-12-07,pause mark only
+p046-r02-i1,as_printed,2026-12-07,pause mark only
+p046-r06-i2,as_printed,2026-12-07,"image shows a slanted fatha, not madda; in errata"
+p046-r08-i1,as_printed,2026-12-07,"image shows a slanted fatha, not madda; in errata"
+p047-r08-i4,as_printed,2026-12-07,fatha on the ra in the image; HTML has sukun
+p048-r02-i2,as_printed,2026-12-07,clear in the image; HTML font trick
+p050-r04-i1,as_printed,2026-12-07,kasra under kha in the image; matches Mushaf
+p050-r05-i3,as_printed,2026-12-07,pause mark only
+p050-r06-i5,as_printed,2026-12-07,matches the image
+p050-r08-i1,as_printed,2026-12-07,iqlab meem in the image; HTML drops it
+p051-r01-i1,as_printed,2026-12-07,"tanween shape, madda or idgham shadda only"
+p051-r01-i2,as_printed,2026-12-07,"tanween shape, madda or idgham shadda only"
+p051-r01-i4,as_printed,2026-12-07,"tanween shape, madda or idgham shadda only"
+p051-r01-i5,as_printed,2026-12-07,"tanween shape, madda or idgham shadda only"
+p051-r03-i2,as_printed,2026-12-07,pause mark only
+p051-r03-i3,as_printed,2026-12-07,iqlab meem in the image
+p051-r04-i1,as_printed,2026-12-07,pause mark only
+p051-r04-i5,as_printed,2026-12-07,iqlab meem in the image
+p051-r05-i5,as_printed,2026-12-07,sukun as in 52:44
+p051-r06-i1,as_printed,2026-12-07,dagger alif as in the Mushaf
+p051-r06-i3,as_printed,2026-12-07,dagger alif as in the Mushaf
+p051-r07-i2,as_printed,2026-12-07,pause mark only
+p052-r06-i1,as_printed,2026-12-07,"tanween shape, madda or idgham shadda only"
+p052-r06-i2,as_printed,2026-12-07,"tanween shape, madda or idgham shadda only"
+p052-r07-i1,as_printed,2026-12-07,pause mark only

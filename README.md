@@ -27,7 +27,9 @@
 | [run_tests.py](run_tests.py) | فحوص المحوّل: عدد البطاقات، وثبات الأرقام، وقاعدة الكاشيدة، والأشكال، والألوان |
 | [scripts/compare.py](scripts/compare.py) | يكتب `review.csv` و`quran-refs.csv` من الشاهدين دون تغيير نص: `python scripts/compare.py` (المسارات في `config.local.ini` أو `--html` و`--mushaf`)، و`--pages 43-46` لصفحات بعينها |
 | [scripts/compare_html.py](scripts/compare_html.py) | يقارن بطاقات `seed/book` بصفحات `nur-albayan-pages` ويعرض الفروق دون أن يكتب شيئاً |
-| `changes.csv` و`checksums.txt` | سجل التعديلات وبصمات ملفات الإصدار |
+| [changes.csv](changes.csv) | كل تصحيح بعد المراجعة: رقم البطاقة، والقديم، والجديد، والسبب، والمراجع، والتاريخ؛ يطبّقه المحوّل ولا يُمسّ `seed/book` |
+| [verdicts.csv](verdicts.csv) | حكم المراجع لكل بطاقة رُوجعت (`as_printed` أو `corrected`)، ومنه عمود `verified` في `review.csv` |
+| `checksums.txt` | بصمات ملفات الإصدار (قبل 1.0) |
 
 ## طريقة الاستعمال
 

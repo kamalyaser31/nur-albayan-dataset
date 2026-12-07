@@ -242,6 +242,14 @@ def check_mushaf(card: dict, mushaf: Mushaf) -> tuple[str, list[dict]]:
                 level = lv
                 break
         refs = sorted({mushaf.ref(p, len(words)) for p in hits}, key=ref_key)
+        # Show the place nearest to the book's own marks, not merely the first.
+        mine = "".join(exact_word(w) for w in words)
+        hits = sorted(
+            hits,
+            key=lambda p: -ratio(
+                mine, "".join(exact_word(w) for w in mushaf.raw[p : p + len(words)])
+            ),
+        )
         found = " ".join(mushaf.raw[hits[0] : hits[0] + len(words)]) if hits else ""
         diff = ""
         if level in ("waqf", "marks", "spelling"):
@@ -351,6 +359,16 @@ def compare(pages_dir: Path, html_dir: Path, mushaf: Mushaf, wanted):
     return review, refs, extras
 
 
+def read_verdicts(path: Path) -> dict[str, str]:
+    """The reviewer's verdict per card (step 4), kept apart because review.csv
+    is rebuilt on every run."""
+    try:
+        with path.open(encoding="utf-8-sig", newline="") as fh:
+            return {r["id"]: r["verdict"] for r in csv.DictReader(fh)}
+    except FileNotFoundError:
+        return {}
+
+
 def write_csv(path: Path, header: list[str], rows: list) -> None:
     with path.open("w", encoding="utf-8-sig", newline="") as fh:
         w = csv.writer(fh, lineterminator="\n")
@@ -388,6 +406,9 @@ def main(argv: list[str] | None = None) -> int:
     review, refs, extras = compare(
         ROOT / "pages", Path(args.html), mushaf, page_range(args.pages)
     )
+    verdicts = read_verdicts(ROOT / "verdicts.csv")
+    for row in review:
+        row[-1] = verdicts.get(row[0], "")
     out = Path(args.out)
     write_csv(
         out / "review.csv",

@@ -483,7 +483,32 @@ def convert(src: Path, out_root: Path) -> tuple[list, dict, list]:
         for path in sorted(src.glob("*.txt"))
         if int(path.stem) >= FIRST_PAGE
     ]
+    apply_changes(pages, out_root / "changes.csv", problems)
     return pages, stats, problems
+
+
+def apply_changes(pages: list, changes_csv: Path, problems: list) -> None:
+    """Apply the reviewed corrections of changes.csv (seed/book stays read-only).
+
+    A change applies only when the card still reads its old value, and only
+    when old and new are the same length, so every colour keeps its letter.
+    """
+    try:
+        with changes_csv.open(encoding="utf-8-sig", newline="") as fh:
+            rows = list(csv.DictReader(fh))
+    except FileNotFoundError:
+        return
+    cards = {c["id"]: c for p in pages for s in p["sections"] for c in s["cards"]}
+    for row in rows:
+        card = cards.get(row["id"])
+        if card is None:
+            problems.append(f"changes.csv {row['id']}: no such card")
+        elif card["text"] != row["old"]:
+            problems.append(f"changes.csv {row['id']}: card reads {card['text']}")
+        elif len(row["new"]) != len(row["old"]):
+            problems.append(f"changes.csv {row['id']}: new text changes the length")
+        else:
+            card["text"] = row["new"]
 
 
 CSV_FIELDS = (
@@ -562,7 +587,7 @@ def main(argv: list[str] | None = None) -> int:
     pages, stats, problems = convert(src, Path(args.out))
     if problems:
         print(
-            f"{len(problems)} unclassified tatweel place(s); nothing written:",
+            f"{len(problems)} problem(s) (tatweel or changes.csv); nothing written:",
             file=sys.stderr,
         )
         for p in problems:

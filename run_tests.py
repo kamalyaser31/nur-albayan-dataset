@@ -143,6 +143,18 @@ def test_mushaf_prefix_and_cells(pages, src):
     assert level == "exact" and res[0]["text"] == "ٱلۡبُرُوجِ", res
 
 
+def test_changes_applied(pages, src):
+    """changes.csv corrects a card only while it still reads the old text."""
+    assert find_card(pages, "p021-r04-i4")["text"] == "مَثَلُ"
+    stale = [{"sections": [{"cards": [{"id": "x", "text": "أ"}]}]}]
+    problems: list[str] = []
+    tmp = ROOT / ".tmp" / "changes-test.csv"
+    tmp.parent.mkdir(exist_ok=True)
+    tmp.write_text("id,old,new\nx,ب,ت\n", encoding="utf-8")
+    convert.apply_changes(stale, tmp, problems)
+    assert problems and stale[0]["sections"][0]["cards"][0]["text"] == "أ"
+
+
 def test_html_alignment(pages, src):
     """Cards in another order on the site still pair; strangers stay apart."""
     book = ["ابتث", "جحخد", "ذرزس", "شصضط"]
