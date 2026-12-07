@@ -8,6 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
+import compare  # noqa: E402
 import convert  # noqa: E402
 
 TATWEEL = "ـ"
@@ -102,6 +103,49 @@ def test_colours(pages, src):
         [2, "base", "red"],
         [3, "mark", "red"],
     ], card["colours"]
+
+
+_MUSHAF = []
+
+
+def mushaf():
+    """The Mushaf index, built once (it takes a few seconds)."""
+    if not _MUSHAF:
+        _MUSHAF.append(compare.Mushaf(Path(compare.config_path("mushaf"))))
+    return _MUSHAF[0]
+
+
+def find_card(pages, ident):
+    return next(c for c in all_cards(pages) if c["id"] == ident)
+
+
+def test_mushaf_places(pages, src):
+    """plan.md: one example has three places, the other only one."""
+    level, res = compare.check_mushaf(find_card(pages, "p043-r01-i1"), mushaf())
+    assert (level, res[0]["refs"]) == ("exact", ["15:88", "16:127", "27:70"]), res
+    level, res = compare.check_mushaf(find_card(pages, "p046-r01-i1"), mushaf())
+    assert (level, res[0]["refs"]) == ("exact", ["26:181"]), res
+
+
+def test_mushaf_normalising(pages, src):
+    """p88 ءَآلۡـَٔـٰنَ: NFC puts the marks in order and joins alif + madda."""
+    level, res = compare.check_mushaf(find_card(pages, "p088-r07-i1"), mushaf())
+    assert (level, res[0]["refs"]) == ("exact", ["10:51"]), res
+
+
+def test_mushaf_prefix_and_cells(pages, src):
+    """p37 leaves off the Mushaf's wa-; p42 splits one word into two cells."""
+    level, res = compare.check_mushaf(find_card(pages, "p037-r09-i1"), mushaf())
+    assert (level, res[0]["refs"], res[0]["prefix"]) == ("exact", ["2:61"], "yes")
+    level, res = compare.check_mushaf(find_card(pages, "p042-r01-i2"), mushaf())
+    assert level == "exact" and res[0]["text"] == "ٱلۡبُرُوجِ", res
+
+
+def test_html_alignment(pages, src):
+    """Cards in another order on the site still pair; strangers stay apart."""
+    book = ["ابتث", "جحخد", "ذرزس", "شصضط"]
+    html = ["ابتث", "ذرزس", "جحخد", "ظعغف"]
+    assert compare.align(book, html) == [0, 2, 1, None]
 
 
 def main() -> int:

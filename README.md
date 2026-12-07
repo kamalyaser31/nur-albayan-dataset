@@ -2,7 +2,7 @@
 
 نصُّ كتاب «نور البيان لتعليم القراءة وترتيل القرآن» (الطبعة الخامسة، جمع طارق السعيد) بيانات مفتوحة البنية، مطابقةً للمطبوع حرفاً وضبطاً ولوناً، يقرؤها أي برنامج وأي خط، بلا صور ولا ملفات خطوط.
 
-> **الحالة:** قيد البناء، مستودع خاص حتى الإصدار 1.0. حُوّلت صفحات الكتاب 8-95 ولم تُراجع بعد؛ والخطة كاملة في [plan.md](plan.md).
+> **الحالة:** قيد البناء، مستودع خاص حتى الإصدار 1.0. حُوّلت صفحات الكتاب 8-95 وقوبلت بالشاهدين، ولم تُراجع على الصور بعد؛ والخطة كاملة في [plan.md](plan.md).
 
 ## الغاية
 
@@ -21,9 +21,11 @@
 | [pages/](pages) | صفحة لكل ملف (`008.json` إلى `095.json`): رأس الصفحة، وأقسامها، وبطاقاتها برقمها الثابت ونصها ورسمها ونوعها (A مثال قرآني، B1 كلمة قرآنية، C حروف ومقاطع، D إملائي ونثر) وألوانها حرفاً حرفاً |
 | [exports/items.csv](exports/items.csv) | كل البطاقات في جدول واحد لغير المبرمجين، والألوان فيه مختصرة (من-إلى:نوع:لون) |
 | `book.json` | بيانات الكتاب (تأتي قبل 1.0) |
-| `quran-refs.csv` | الأمثلة القرآنية ومواضعها في المصحف (تأتي في الخطوة 3) |
+| [quran-refs.csv](quran-refs.csv) | مواضع النوعين A وB1 في المصحف: مستوى المطابقة، وعدد المواضع، والمراجع (سورة:آية)، ونص المصحف، وعمود `decision` لقرار المراجع |
+| [review.csv](review.csv) | حالة كل بطاقة بالشاهدين: `agree`، أو `differ_html`، أو `not_in_mushaf`، أو `mushaf_spelling` أو `mushaf_marks` أو `mushaf_tanween`، أو `no_witness`؛ وهي قائمة عمل المراجعة |
 | [scripts/convert.py](scripts/convert.py) | يحوّل `seed/book` من مستودع nur-albayan إلى `pages/` و`exports/`: `python scripts/convert.py --src <nur-albayan>/seed/book` (أو `[paths] seed_book` في `config.local.ini`)، و`--dry-run` للفحص بلا كتابة |
 | [run_tests.py](run_tests.py) | فحوص المحوّل: عدد البطاقات، وثبات الأرقام، وقاعدة الكاشيدة، والأشكال، والألوان |
+| [scripts/compare.py](scripts/compare.py) | يكتب `review.csv` و`quran-refs.csv` من الشاهدين دون تغيير نص: `python scripts/compare.py` (المسارات في `config.local.ini` أو `--html` و`--mushaf`)، و`--pages 43-46` لصفحات بعينها |
 | [scripts/compare_html.py](scripts/compare_html.py) | يقارن بطاقات `seed/book` بصفحات `nur-albayan-pages` ويعرض الفروق دون أن يكتب شيئاً |
 | `changes.csv` و`checksums.txt` | سجل التعديلات وبصمات ملفات الإصدار |
 
