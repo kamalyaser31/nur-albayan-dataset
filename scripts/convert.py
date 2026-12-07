@@ -368,6 +368,10 @@ def parse_item(src, page_script, section, row, band, stats, problems, where):
         mark_like = kind == "mark" or c.ch in SMALL_WAW_YEH
         if ink_mark and mark_like and (cfg.get("inkmarks") or cfg.get("marks")):
             return cfg.get("inkmarks") or cfg["marks"]
+        # ink=<colour>: the section prints its plain letters (and their marks)
+        # in that colour instead of black, as on pages 70-71.
+        if c.role == "base" and not tint and cfg.get("ink"):
+            return cfg["ink"]
         if c.role == "base" and tint:
             return tint
         return ROLE_COLOUR[c.role]
