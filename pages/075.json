@@ -16,7 +16,8 @@
    "kind": "letter_tiles",
    "options": {
     "cols": "3",
-    "colors": "salmon"
+    "colors": "salmon",
+    "ink": "blue"
    },
    "cards": [
     {
@@ -29,11 +30,11 @@
      "text": "أَبَّ - أَبࣰّا",
      "pill": "salmon",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
-      [2, "base", "ink"],
-      [3, "mark", "ink"],
-      [4, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
+      [2, "base", "blue"],
+      [3, "mark", "blue"],
+      [4, "mark", "blue"],
       [6, "base", "green"],
       [8, "base", "red"],
       [9, "mark", "red"],
@@ -53,11 +54,11 @@
      "text": "فَكِّ - فَكࣲّ",
      "pill": "salmon",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
-      [2, "base", "ink"],
-      [3, "mark", "ink"],
-      [4, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
+      [2, "base", "blue"],
+      [3, "mark", "blue"],
+      [4, "mark", "blue"],
       [6, "base", "green"],
       [8, "base", "red"],
       [9, "mark", "red"],
@@ -76,11 +77,11 @@
      "text": "صَبُّ - صَبࣱّ",
      "pill": "salmon",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
-      [2, "base", "ink"],
-      [3, "mark", "ink"],
-      [4, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
+      [2, "base", "blue"],
+      [3, "mark", "blue"],
+      [4, "mark", "blue"],
       [6, "base", "green"],
       [8, "base", "red"],
       [9, "mark", "red"],
@@ -95,7 +96,8 @@
    "kind": "letter_tiles",
    "options": {
     "cols": "4",
-    "colors": "salmon"
+    "colors": "salmon",
+    "ink": "blue"
    },
    "cards": [
     {
@@ -108,8 +110,8 @@
      "text": "طِبَّ",
      "pill": "salmon",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "mark", "red"]
@@ -125,8 +127,8 @@
      "text": "طِبࣰّا",
      "pill": "salmon",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "mark", "red"],
@@ -143,8 +145,8 @@
      "text": "طِبࣲّ",
      "pill": "salmon",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "mark", "red"]
@@ -160,8 +162,8 @@
      "text": "طِبٌّ",
      "pill": "salmon",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "mark", "red"]
@@ -173,7 +175,8 @@
    "kind": "letter_tiles",
    "options": {
     "cols": "4",
-    "colors": "pink,pink"
+    "colors": "pink,pink",
+    "ink": "blue"
    },
    "cards": [
     {
@@ -186,10 +189,10 @@
      "text": "قَوِىَّ",
      "pill": "pink",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
-      [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
+      [2, "base", "blue"],
+      [3, "mark", "blue"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "mark", "red"]
@@ -205,10 +208,10 @@
      "text": "قَوِيࣰّا",
      "pill": "pink",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
-      [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
+      [2, "base", "blue"],
+      [3, "mark", "blue"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "mark", "red"],
@@ -225,10 +228,10 @@
      "text": "قَوِىࣲّ",
      "pill": "pink",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
-      [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
+      [2, "base", "blue"],
+      [3, "mark", "blue"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "mark", "red"]
@@ -244,10 +247,10 @@
      "text": "قَوِىٌّ",
      "pill": "pink",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
-      [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
+      [2, "base", "blue"],
+      [3, "mark", "blue"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "mark", "red"]
@@ -263,8 +266,8 @@
      "text": "حَيࣰّا",
      "pill": "pink",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "mark", "red"],
@@ -281,8 +284,8 @@
      "text": "حَقࣰّا",
      "pill": "pink",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "mark", "red"],
@@ -299,8 +302,8 @@
      "text": "صُمࣰّا",
      "pill": "pink",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "mark", "red"],
@@ -317,8 +320,8 @@
      "text": "فَظࣰّا",
      "pill": "pink",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "mark", "red"],
@@ -331,7 +334,8 @@
    "kind": "letter_tiles",
    "options": {
     "cols": "4",
-    "colors": "sky,sky"
+    "colors": "sky,sky",
+    "ink": "blue"
    },
    "cards": [
     {
@@ -344,10 +348,10 @@
      "text": "عُتُوࣲّ",
      "pill": "sky",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
-      [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
+      [2, "base", "blue"],
+      [3, "mark", "blue"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "mark", "red"]
@@ -363,10 +367,10 @@
      "text": "مَرَدࣲّ",
      "pill": "sky",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
-      [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
+      [2, "base", "blue"],
+      [3, "mark", "blue"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "mark", "red"]
@@ -382,10 +386,10 @@
      "text": "عَدُوࣲّ",
      "pill": "sky",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
-      [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
+      [2, "base", "blue"],
+      [3, "mark", "blue"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "mark", "red"]
@@ -401,8 +405,8 @@
      "text": "شَكࣲّ",
      "pill": "sky",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "mark", "red"]
@@ -418,8 +422,8 @@
      "text": "شَرٌّ",
      "pill": "sky",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "mark", "red"]
@@ -435,10 +439,10 @@
      "text": "فَطَلٌّ",
      "pill": "sky",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
-      [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
+      [2, "base", "blue"],
+      [3, "mark", "blue"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "mark", "red"]
@@ -454,8 +458,8 @@
      "text": "كُلٌّ",
      "pill": "sky",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "mark", "red"]
@@ -471,10 +475,10 @@
      "text": "حَفِىٌّ",
      "pill": "sky",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
-      [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
+      [2, "base", "blue"],
+      [3, "mark", "blue"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "mark", "red"]
@@ -486,7 +490,8 @@
    "kind": "letter_tiles",
    "options": {
     "cols": "4",
-    "colors": "lime,lime"
+    "colors": "lime,lime",
+    "ink": "blue"
    },
    "cards": [
     {
@@ -499,10 +504,10 @@
      "text": "عَفُوࣰّا",
      "pill": "lime",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
-      [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
+      [2, "base", "blue"],
+      [3, "mark", "blue"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "mark", "red"],
@@ -519,8 +524,8 @@
      "text": "غِلࣲّ",
      "pill": "lime",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "mark", "red"]
@@ -536,10 +541,10 @@
      "text": "شَقِىٌّ",
      "pill": "lime",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
-      [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
+      [2, "base", "blue"],
+      [3, "mark", "blue"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "mark", "red"]
@@ -555,8 +560,8 @@
      "text": "حُبࣰّا",
      "pill": "lime",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "mark", "red"],
@@ -573,8 +578,8 @@
      "text": "عِزࣰّا",
      "pill": "lime",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "mark", "red"],
@@ -591,8 +596,8 @@
      "text": "دُرِّىࣱّ",
      "pill": "lime",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "mark", "red"],
@@ -611,10 +616,10 @@
      "text": "وَلِىࣲّ",
      "pill": "lime",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
-      [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
+      [2, "base", "blue"],
+      [3, "mark", "blue"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "mark", "red"]
@@ -630,12 +635,12 @@
      "text": "عَرَبِىࣱّ",
      "pill": "lime",
      "colours": [
-      [0, "base", "ink"],
-      [1, "mark", "ink"],
-      [2, "base", "ink"],
-      [3, "mark", "ink"],
-      [4, "base", "ink"],
-      [5, "mark", "ink"],
+      [0, "base", "blue"],
+      [1, "mark", "blue"],
+      [2, "base", "blue"],
+      [3, "mark", "blue"],
+      [4, "base", "blue"],
+      [5, "mark", "blue"],
       [6, "base", "red"],
       [7, "mark", "red"],
       [8, "mark", "red"]
