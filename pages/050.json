@@ -290,7 +290,8 @@
    "options": {
     "cols": "5",
     "colors": "sky,sky,sky,pink,pink",
-    "label": "تدريب (١) أمثلة قرآنية"
+    "label": "تدريب (١) أمثلة قرآنية",
+    "marks": "red"
    },
    "cards": [
     {
@@ -304,9 +305,9 @@
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "mark", "red"],
@@ -324,9 +325,9 @@
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "mark", "red"],
@@ -344,9 +345,9 @@
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "ink"],
       [5, "base", "red"],
       [6, "mark", "red"],
@@ -364,10 +365,10 @@
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
       [3, "base", "ink"],
-      [4, "mark", "ink"],
+      [4, "mark", "red"],
       [5, "base", "red"],
       [6, "mark", "red"],
       [7, "base", "red"]
@@ -384,9 +385,9 @@
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "base", "red"]
@@ -403,9 +404,9 @@
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "base", "red"]
@@ -422,9 +423,9 @@
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "base", "red"]
@@ -441,9 +442,9 @@
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "ink"],
       [5, "base", "red"],
       [6, "mark", "red"],
@@ -461,9 +462,9 @@
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "base", "red"]
@@ -480,10 +481,10 @@
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
-      [4, "mark", "ink"],
+      [3, "mark", "red"],
+      [4, "mark", "red"],
       [5, "base", "red"],
       [6, "mark", "red"],
       [7, "base", "red"]
@@ -500,9 +501,9 @@
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "base", "red"]
@@ -519,9 +520,9 @@
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "base", "red"]
@@ -538,9 +539,9 @@
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "ink"],
       [5, "base", "red"],
       [6, "mark", "red"],
@@ -558,9 +559,9 @@
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "base", "red"]
@@ -577,9 +578,9 @@
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "base", "red"]
@@ -596,9 +597,9 @@
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "ink"],
       [5, "base", "red"],
       [6, "mark", "red"],
@@ -616,9 +617,9 @@
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "ink"],
       [5, "base", "red"],
       [6, "mark", "red"],
@@ -636,9 +637,9 @@
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "ink"],
       [5, "base", "red"],
       [6, "mark", "red"],
@@ -656,10 +657,10 @@
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
-      [4, "mark", "ink"],
+      [3, "mark", "red"],
+      [4, "mark", "red"],
       [5, "base", "red"],
       [6, "mark", "red"],
       [7, "base", "red"]
@@ -676,9 +677,9 @@
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "base", "red"]
@@ -695,9 +696,9 @@
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "mark", "red"],
@@ -715,9 +716,9 @@
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "base", "red"]
@@ -734,9 +735,9 @@
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "ink"],
       [5, "base", "red"],
       [6, "mark", "red"],
@@ -754,9 +755,9 @@
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "ink"],
       [5, "base", "red"],
       [6, "mark", "red"],
@@ -774,9 +775,9 @@
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "ink"],
       [5, "base", "red"],
       [6, "mark", "red"],

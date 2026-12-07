@@ -377,7 +377,24 @@ def parse_item(src, page_script, section, row, band, stats, problems, where):
     return card
 
 
-def parse_page(path: Path, check: str, stats: dict, problems: list) -> dict:
+def read_section_options(options_csv: Path) -> dict:
+    """section-options.csv: reviewed section options seed/book left out."""
+    try:
+        with options_csv.open(encoding="utf-8-sig", newline="") as fh:
+            rows = list(csv.DictReader(fh))
+    except FileNotFoundError:
+        return {}
+    extra: dict = {}
+    for row in rows:
+        key = (int(row["page"]), int(row["section"]))
+        extra.setdefault(key, {})[row["option"].strip()] = row["value"].strip()
+    return extra
+
+
+def parse_page(
+    path: Path, check: str, stats: dict, problems: list, extra: dict | None = None
+) -> dict:
+    extra = extra or {}
     head: dict[str, str] = {}
     sections: list[dict] = []
     current = None
@@ -388,6 +405,14 @@ def parse_page(path: Path, check: str, stats: dict, problems: list) -> dict:
             continue
         if line.startswith("## "):
             kind, cfg = parse_options(line)
+            key = (int(path.stem), len(sections) + 1)
+            for opt, value in extra.pop(key, {}).items():
+                if opt in cfg:
+                    # seed/book now sets it: the overlay row is stale.
+                    problems.append(
+                        f"section-options.csv p{key[0]} s{key[1]}: {opt} set"
+                    )
+                cfg[opt] = value
             current = {"kind": kind, "options": cfg, "cards": []}
             sections.append(current)
             band = 0
@@ -478,11 +503,13 @@ def convert(src: Path, out_root: Path) -> tuple[list, dict, list]:
     checks = read_checks(out_root / "status.csv")
     stats = dict.fromkeys(STAT_KEYS, 0)
     problems: list[str] = []
+    extra = read_section_options(out_root / "section-options.csv")
     pages = [
-        parse_page(path, checks[int(path.stem)], stats, problems)
+        parse_page(path, checks[int(path.stem)], stats, problems, extra)
         for path in sorted(src.glob("*.txt"))
         if int(path.stem) >= FIRST_PAGE
     ]
+    problems += [f"section-options.csv p{p} s{s}: no such section" for p, s in extra]
     apply_changes(pages, out_root / "changes.csv", problems)
     return pages, stats, problems
 

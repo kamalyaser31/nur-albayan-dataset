@@ -155,6 +155,12 @@ def test_changes_applied(pages, src):
     assert problems and stale[0]["sections"][0]["cards"][0]["text"] == "أ"
 
 
+def test_section_options(pages, src):
+    """section-options.csv adds marks=red where seed/book left it out (p50 s4)."""
+    card = find_card(pages, "p050-r04-i1")  # خِطۡـࣰٔا: kasra and sukun on ink
+    assert card["colours"][1] == [1, "mark", "red"], card["colours"][:3]
+
+
 def test_html_alignment(pages, src):
     """Cards in another order on the site still pair; strangers stay apart."""
     book = ["ابتث", "جحخد", "ذرزس", "شصضط"]
