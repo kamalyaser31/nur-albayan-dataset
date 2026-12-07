@@ -446,7 +446,8 @@
    "kind": "letter_tiles",
    "options": {
     "cols": "5",
-    "colors": "pink,pink,sky,sky"
+    "colors": "pink,pink,sky,sky",
+    "inkmarks": "red"
    },
    "cards": [
     {
@@ -492,9 +493,9 @@
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"]
+      [3, "mark", "red"]
      ]
     },
     {
@@ -572,9 +573,9 @@
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"]
+      [3, "mark", "red"]
      ]
     },
     {
@@ -652,9 +653,9 @@
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"]
+      [3, "mark", "red"]
      ]
     },
     {
@@ -732,9 +733,9 @@
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"]
+      [3, "mark", "red"]
      ]
     },
     {

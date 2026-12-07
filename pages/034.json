@@ -14,7 +14,8 @@
    "kind": "word_rows",
    "options": {
     "cols": "4",
-    "colors": "pink,pink,green,green,peach,peach,sky,sky"
+    "colors": "pink,pink,green,green,peach,peach,sky,sky",
+    "inkmarks": "red"
    },
    "cards": [
     {
@@ -31,9 +32,9 @@
       [1, "mark", "red"],
       [2, "base", "red"],
       [3, "base", "ink"],
-      [4, "mark", "ink"],
+      [4, "mark", "red"],
       [5, "base", "ink"],
-      [6, "mark", "ink"],
+      [6, "mark", "red"],
       [7, "base", "ink"]
      ]
     },
@@ -48,14 +49,14 @@
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "base", "red"],
       [5, "base", "ink"],
-      [6, "mark", "ink"],
+      [6, "mark", "red"],
       [7, "base", "ink"],
-      [8, "mark", "ink"],
+      [8, "mark", "red"],
       [9, "base", "ink"]
      ]
     },
@@ -70,14 +71,14 @@
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "base", "red"],
       [5, "base", "ink"],
-      [6, "mark", "ink"],
+      [6, "mark", "red"],
       [7, "base", "ink"],
-      [8, "mark", "ink"],
+      [8, "mark", "red"],
       [9, "base", "ink"]
      ]
     },
@@ -92,12 +93,12 @@
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "base", "red"],
       [5, "base", "ink"],
-      [6, "mark", "ink"]
+      [6, "mark", "red"]
      ]
     },
     {
@@ -111,12 +112,12 @@
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "base", "red"],
       [5, "base", "ink"],
-      [6, "mark", "ink"]
+      [6, "mark", "red"]
      ]
     },
     {
@@ -130,14 +131,14 @@
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "base", "red"],
       [7, "base", "ink"],
-      [8, "mark", "ink"]
+      [8, "mark", "red"]
      ]
     },
     {
@@ -151,12 +152,12 @@
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "base", "red"],
       [5, "base", "ink"],
-      [6, "mark", "ink"]
+      [6, "mark", "red"]
      ]
     },
     {
@@ -170,14 +171,14 @@
      "pill": "pink",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "base", "red"],
       [7, "base", "ink"],
-      [8, "mark", "ink"]
+      [8, "mark", "red"]
      ]
     },
     {
@@ -194,9 +195,9 @@
       [1, "mark", "red"],
       [2, "base", "red"],
       [3, "base", "ink"],
-      [4, "mark", "ink"],
+      [4, "mark", "red"],
       [5, "base", "ink"],
-      [6, "mark", "ink"]
+      [6, "mark", "red"]
      ]
     },
     {
@@ -210,14 +211,14 @@
      "pill": "green",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "base", "red"],
       [5, "base", "ink"],
-      [6, "mark", "ink"],
+      [6, "mark", "red"],
       [7, "base", "ink"],
-      [8, "mark", "ink"],
+      [8, "mark", "red"],
       [9, "base", "ink"]
      ]
     },
@@ -238,7 +239,7 @@
       [4, "mark", "red"],
       [5, "base", "red"],
       [6, "base", "ink"],
-      [7, "mark", "ink"]
+      [7, "mark", "red"]
      ]
     },
     {
@@ -252,7 +253,7 @@
      "pill": "green",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "base", "red"],
@@ -260,7 +261,7 @@
       [6, "mark", "red"],
       [7, "base", "red"],
       [8, "base", "ink"],
-      [9, "mark", "ink"]
+      [9, "mark", "red"]
      ]
     },
     {
@@ -277,9 +278,9 @@
       [1, "mark", "red"],
       [2, "base", "red"],
       [3, "base", "ink"],
-      [4, "mark", "ink"],
+      [4, "mark", "red"],
       [5, "base", "ink"],
-      [6, "mark", "ink"],
+      [6, "mark", "red"],
       [7, "base", "ink"]
      ]
     },
@@ -297,9 +298,9 @@
       [1, "mark", "red"],
       [2, "base", "red"],
       [3, "base", "ink"],
-      [4, "mark", "ink"],
+      [4, "mark", "red"],
       [5, "base", "ink"],
-      [6, "mark", "ink"]
+      [6, "mark", "red"]
      ]
     },
     {
@@ -316,9 +317,9 @@
       [1, "mark", "red"],
       [2, "base", "red"],
       [3, "base", "ink"],
-      [4, "mark", "ink"],
+      [4, "mark", "red"],
       [5, "base", "ink"],
-      [6, "mark", "ink"]
+      [6, "mark", "red"]
      ]
     },
     {
@@ -332,15 +333,15 @@
      "pill": "green",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "base", "red"],
       [5, "base", "ink"],
-      [6, "mark", "ink"],
+      [6, "mark", "red"],
       [7, "base", "ink"],
       [8, "base", "ink"],
-      [9, "mark", "ink"]
+      [9, "mark", "red"]
      ]
     },
     {
@@ -355,12 +356,12 @@
      "colours": [
       [0, "base", "ink"],
       [1, "base", "ink"],
-      [2, "mark", "ink"],
+      [2, "mark", "red"],
       [3, "base", "red"],
       [4, "mark", "red"],
       [5, "base", "red"],
       [6, "base", "ink"],
-      [7, "mark", "ink"],
+      [7, "mark", "red"],
       [8, "base", "ink"]
      ]
     },
@@ -376,12 +377,12 @@
      "colours": [
       [0, "base", "ink"],
       [1, "base", "ink"],
-      [2, "mark", "ink"],
+      [2, "mark", "red"],
       [3, "base", "red"],
       [4, "mark", "red"],
       [5, "base", "red"],
       [6, "base", "ink"],
-      [7, "mark", "ink"]
+      [7, "mark", "red"]
      ]
     },
     {
@@ -420,7 +421,7 @@
       [4, "mark", "red"],
       [5, "base", "red"],
       [6, "base", "ink"],
-      [7, "mark", "ink"],
+      [7, "mark", "red"],
       [8, "base", "ink"]
      ]
     },
@@ -441,7 +442,7 @@
       [4, "mark", "red"],
       [5, "base", "red"],
       [6, "base", "ink"],
-      [7, "mark", "ink"],
+      [7, "mark", "red"],
       [8, "base", "ink"]
      ]
     },
@@ -456,7 +457,7 @@
      "pill": "peach",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
       [3, "base", "red"],
       [4, "mark", "red"],
@@ -477,7 +478,7 @@
      "pill": "peach",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
       [3, "base", "red"],
       [4, "mark", "red"],
@@ -498,7 +499,7 @@
      "pill": "peach",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
       [3, "base", "red"],
       [4, "mark", "red"],
@@ -519,12 +520,12 @@
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "base", "red"],
       [5, "base", "ink"],
-      [6, "mark", "ink"]
+      [6, "mark", "red"]
      ]
     },
     {
@@ -538,12 +539,12 @@
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "base", "red"],
       [5, "base", "ink"],
-      [6, "mark", "ink"]
+      [6, "mark", "red"]
      ]
     },
     {
@@ -557,14 +558,14 @@
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
       [3, "base", "ink"],
-      [4, "mark", "ink"],
+      [4, "mark", "red"],
       [5, "base", "ink"],
-      [6, "mark", "ink"],
+      [6, "mark", "red"],
       [7, "base", "ink"],
-      [8, "mark", "ink"],
+      [8, "mark", "red"],
       [9, "base", "ink"]
      ]
     },
@@ -579,15 +580,15 @@
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "ink"],
-      [3, "mark", "ink"],
+      [3, "mark", "red"],
       [4, "base", "ink"],
       [5, "base", "red"],
       [6, "mark", "red"],
       [7, "base", "red"],
       [8, "base", "ink"],
-      [9, "mark", "ink"]
+      [9, "mark", "red"]
      ]
     },
     {
@@ -604,11 +605,11 @@
       [1, "mark", "red"],
       [2, "base", "red"],
       [3, "base", "ink"],
-      [4, "mark", "ink"],
+      [4, "mark", "red"],
       [5, "base", "ink"],
-      [6, "mark", "ink"],
+      [6, "mark", "red"],
       [7, "base", "ink"],
-      [8, "mark", "ink"],
+      [8, "mark", "red"],
       [9, "base", "ink"]
      ]
     },
@@ -623,14 +624,14 @@
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "base", "red"],
       [5, "base", "ink"],
-      [6, "mark", "ink"],
+      [6, "mark", "red"],
       [7, "base", "ink"],
-      [8, "mark", "ink"],
+      [8, "mark", "red"],
       [9, "base", "ink"]
      ]
     },
@@ -645,14 +646,14 @@
      "pill": "sky",
      "colours": [
       [0, "base", "ink"],
-      [1, "mark", "ink"],
+      [1, "mark", "red"],
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "base", "red"],
       [5, "base", "ink"],
-      [6, "mark", "ink"],
+      [6, "mark", "red"],
       [7, "base", "ink"],
-      [8, "mark", "ink"],
+      [8, "mark", "red"],
       [9, "base", "ink"]
      ]
     },
@@ -670,12 +671,12 @@
       [1, "mark", "red"],
       [2, "base", "red"],
       [3, "base", "ink"],
-      [4, "mark", "ink"],
+      [4, "mark", "red"],
       [5, "base", "red"],
       [6, "mark", "red"],
       [7, "base", "red"],
       [8, "base", "ink"],
-      [9, "mark", "ink"]
+      [9, "mark", "red"]
      ]
     }
    ]

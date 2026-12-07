@@ -23,7 +23,8 @@
    "kind": "word_rows",
    "options": {
     "cols": "4",
-    "colors": "peach,peach,pink,pink,sky,sky,pink,pink"
+    "colors": "peach,peach,pink,pink,sky,sky,pink,pink",
+    "inkmarks": "red"
    },
    "cards": [
     {
@@ -459,7 +460,7 @@
       [6, "base", "blue"],
       [7, "mark", "blue"],
       [8, "base", "ink"],
-      [9, "mark", "ink"],
+      [9, "mark", "red"],
       [10, "base", "ink"]
      ]
     },
@@ -642,7 +643,7 @@
       [13, "mark", "blue"],
       [14, "base", "ink"],
       [15, "base", "ink"],
-      [16, "mark", "ink"],
+      [16, "mark", "red"],
       [17, "base", "ink"]
      ]
     },

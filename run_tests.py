@@ -159,6 +159,12 @@ def test_section_options(pages, src):
     """section-options.csv adds marks=red where seed/book left it out (p50 s4)."""
     card = find_card(pages, "p050-r04-i1")  # خِطۡـࣰٔا: kasra and sukun on ink
     assert card["colours"][1] == [1, "mark", "red"], card["colours"][:3]
+    # inkmarks=red: marks on black letters red, on blue letters blue (p33 s1).
+    runs = {c[0]: c[2] for c in find_card(pages, "p033-r01-i2")["colours"]}
+    assert (runs[1], runs[11]) == ("blue", "red"), runs  # قُ and the kasra of لِ
+    # The small waw takes the harakat colour (p37 قَمِيصَهُۥ).
+    assert find_card(pages, "p037-r04-i1")["colours"][-1][2] == "red"
+    assert find_card(pages, "p031-r01-i1")["colours"][0][2] == "blue"
 
 
 def test_html_alignment(pages, src):

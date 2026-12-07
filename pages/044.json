@@ -442,7 +442,7 @@
       [10, "mark", "red"],
       [11, "base", "ink"],
       [12, "mark", "red"],
-      [13, "base", "ink"],
+      [13, "base", "red"],
       [15, "base", "ink"],
       [16, "mark", "red"],
       [17, "base", "ink"],
@@ -551,7 +551,7 @@
       [4, "base", "ink"],
       [5, "base", "ink"],
       [6, "mark", "red"],
-      [7, "base", "ink"],
+      [7, "base", "red"],
       [8, "base", "ink"],
       [9, "mark", "red"],
       [11, "base", "ink"],
@@ -948,7 +948,7 @@
       [16, "mark", "red"],
       [17, "base", "ink"],
       [18, "mark", "red"],
-      [19, "base", "ink"],
+      [19, "base", "red"],
       [21, "base", "ink"],
       [22, "mark", "red"],
       [23, "base", "ink"],
@@ -967,7 +967,7 @@
       [38, "mark", "red"],
       [39, "base", "ink"],
       [40, "mark", "red"],
-      [41, "base", "ink"]
+      [41, "base", "red"]
      ]
     }
    ]

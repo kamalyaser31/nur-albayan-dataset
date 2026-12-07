@@ -175,7 +175,7 @@
       [71, "mark", "red"],
       [72, "base", "ink"],
       [73, "mark", "red"],
-      [74, "base", "ink"],
+      [74, "base", "red"],
       [75, "mark", "red"]
      ]
     },
@@ -328,7 +328,7 @@
       [46, "mark", "red"],
       [47, "base", "ink"],
       [48, "mark", "red"],
-      [49, "base", "ink"],
+      [49, "base", "red"],
       [51, "base", "ink"],
       [52, "mark", "red"],
       [53, "base", "ink"],

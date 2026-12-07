@@ -14,8 +14,7 @@
    "kind": "segmented_rows",
    "options": {
     "cols": "1",
-    "colors": "peach",
-    "marks": "red"
+    "colors": "peach"
    },
    "cards": [
     {
@@ -35,16 +34,16 @@
      ],
      "pill": "peach",
      "colours": [
-      [0, "base", "red"],
+      [0, "base", "blue"],
       [1, "mark", "red"],
       [2, "base", "red"],
       [4, "base", "green"],
       [6, "base", "blue"],
-      [7, "mark", "red"],
+      [7, "mark", "blue"],
       [8, "base", "red"],
       [10, "base", "green"],
       [12, "base", "blue"],
-      [13, "mark", "red"],
+      [13, "mark", "blue"],
       [14, "base", "red"]
      ]
     }

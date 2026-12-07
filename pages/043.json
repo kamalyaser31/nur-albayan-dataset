@@ -447,7 +447,7 @@
       [20, "mark", "red"],
       [21, "base", "ink"],
       [22, "mark", "red"],
-      [23, "base", "ink"]
+      [23, "base", "red"]
      ]
     },
     {
@@ -778,7 +778,7 @@
       [17, "mark", "red"],
       [18, "base", "ink"],
       [19, "mark", "red"],
-      [20, "base", "ink"]
+      [20, "base", "red"]
      ]
     },
     {
@@ -844,7 +844,7 @@
       [20, "mark", "red"],
       [21, "base", "ink"],
       [22, "mark", "red"],
-      [23, "base", "ink"]
+      [23, "base", "red"]
      ]
     },
     {

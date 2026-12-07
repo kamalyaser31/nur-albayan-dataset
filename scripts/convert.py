@@ -362,6 +362,12 @@ def parse_item(src, page_script, section, row, band, stats, problems, where):
             return strip[c.cell % len(strip)]
         if kind == "mark" and cfg.get("marks"):
             return cfg["marks"]
+        ink_mark = c.role == "base" and tint in (None, "ink")
+        # The book prints the small waw and yeh like harakat, though Unicode
+        # counts them as letters.
+        mark_like = kind == "mark" or c.ch in SMALL_WAW_YEH
+        if ink_mark and mark_like and (cfg.get("inkmarks") or cfg.get("marks")):
+            return cfg.get("inkmarks") or cfg["marks"]
         if c.role == "base" and tint:
             return tint
         return ROLE_COLOUR[c.role]
@@ -407,12 +413,13 @@ def parse_page(
             kind, cfg = parse_options(line)
             key = (int(path.stem), len(sections) + 1)
             for opt, value in extra.pop(key, {}).items():
-                if opt in cfg:
-                    # seed/book now sets it: the overlay row is stale.
-                    problems.append(
-                        f"section-options.csv p{key[0]} s{key[1]}: {opt} set"
-                    )
-                cfg[opt] = value
+                # "-" removes an option; a row seed/book has caught up with is stale.
+                if (opt in cfg) != (value == "-"):
+                    problems.append(f"section-options.csv p{key[0]} s{key[1]}: {opt}")
+                if value == "-":
+                    cfg.pop(opt, None)
+                else:
+                    cfg[opt] = value
             current = {"kind": kind, "options": cfg, "cards": []}
             sections.append(current)
             band = 0
@@ -511,7 +518,31 @@ def convert(src: Path, out_root: Path) -> tuple[list, dict, list]:
     ]
     problems += [f"section-options.csv p{p} s{s}: no such section" for p, s in extra]
     apply_changes(pages, out_root / "changes.csv", problems)
+    apply_colour_changes(pages, out_root / "colour-changes.csv", problems)
     return pages, stats, problems
+
+
+def apply_colour_changes(pages: list, colours_csv: Path, problems: list) -> None:
+    """colour-changes.csv: id,index,old,new for one letter or mark of a card."""
+    try:
+        with colours_csv.open(encoding="utf-8-sig", newline="") as fh:
+            rows = list(csv.DictReader(fh))
+    except FileNotFoundError:
+        return
+    cards = {c["id"]: c for p in pages for s in p["sections"] for c in s["cards"]}
+    for row in rows:
+        where = f"colour-changes.csv {row['id']}[{row['index']}]"
+        card = cards.get(row["id"])
+        entry = next(
+            (e for e in (card or {}).get("colours", []) if e[0] == int(row["index"])),
+            None,
+        )
+        if entry is None:
+            problems.append(f"{where}: no such card or index")
+        elif entry[2] != row["old"]:
+            problems.append(f"{where}: reads {entry[2]}")
+        else:
+            entry[2] = row["new"]
 
 
 def apply_changes(pages: list, changes_csv: Path, problems: list) -> None:

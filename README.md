@@ -28,7 +28,8 @@
 | [scripts/compare.py](scripts/compare.py) | يكتب `review.csv` و`quran-refs.csv` من الشاهدين دون تغيير نص: `python scripts/compare.py` (المسارات في `config.local.ini` أو `--html` و`--mushaf`)، و`--pages 43-46` لصفحات بعينها |
 | [scripts/compare_html.py](scripts/compare_html.py) | يقارن بطاقات `seed/book` بصفحات `nur-albayan-pages` ويعرض الفروق دون أن يكتب شيئاً |
 | [changes.csv](changes.csv) | كل تصحيح بعد المراجعة: رقم البطاقة، والقديم، والجديد، والسبب، والمراجع، والتاريخ؛ يطبّقه المحوّل ولا يُمسّ `seed/book` |
-| [section-options.csv](section-options.csv) | خيارات أقسام أغفلها `seed/book` وثبتت من صور الكتاب (كالحركات الحمراء `marks=red`): الصفحة، ورقم القسم، والخيار، والقيمة، والسبب؛ يطبّقها المحوّل |
+| [section-options.csv](section-options.csv) | خيارات أقسام أغفلها `seed/book` وثبتت من صور الكتاب (كالحركات الحمراء `marks=red`، أو حركات الحروف السوداء وحدها `inkmarks=red`، والقيمة `-` تحذف خياراً): الصفحة، ورقم القسم، والخيار، والقيمة، والسبب؛ يطبّقها المحوّل |
+| [colour-changes.csv](colour-changes.csv) | تصحيح لون حرف أو حركة في بطاقة بعينها بعد المراجعة: رقم البطاقة، وموضع المحرف، والقديم، والجديد، والسبب |
 | [scripts/patterns.py](scripts/patterns.py) | نمط ألوان كل قسم في سطر (ألوان الحروف، ولون حركات الحروف السوداء)، لمقابلته بصورة الصفحة |
 | [verdicts.csv](verdicts.csv) | حكم المراجع لكل بطاقة رُوجعت (`as_printed` أو `corrected`)، ومنه عمود `verified` في `review.csv` |
 | `checksums.txt` | بصمات ملفات الإصدار (قبل 1.0) |
