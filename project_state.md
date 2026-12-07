@@ -15,8 +15,9 @@
 - الخطوة 1 منجزة ومسجّلة في git: `README.md`، و`LICENSE` (CC BY-NC-ND 4.0 مؤقتاً + شرط النص القرآني، اسم الناشر ناقص)، و`normalization.md` (حصر محارف seed/book)، و`errata.csv` (رأس فقط)، و`status.csv` (95 صفحة: 44 `uthmani` و51 `unlabelled`).
 - `scripts/compare_html.py` (مكتبة قياسية فقط): يقارن البطاقات بالـ HTML ويعرض الفروق، و`--stats N` لأكثر الاستبدالات تكراراً؛ نواة تقرير الخطوة 3. فحص المحارف الدائم في الخطوة 5.
 - الخطوة 2 منجزة: `scripts/convert.py --src <nur-albayan>/seed/book` (أو `[paths] seed_book` في `config.local.ini` المستثنى من git) يكتب `pages/NNN.json` (88 صفحة، 8-95) و`exports/items.csv` (2262 بطاقة)، ويتوقف بتقرير على stderr عند كاشيدة غير مصنّفة. و`run_tests.py` ست حالات تمرّ كلها.
+- قرار كمال (2026-12-07): قرارات المقارنة على ما يفعله مجتمع إتقان: مستوى حرفي لا توحيد فيه إلا NFC (d/540)، ثم مستويات معلنة كلٌّ وحده (d/718)، وشكل التنوين فرق ضبط لا اصطلاح (d/965)، وعمود `verified` لكل فرق.
 - الخطوة 3 منجزة: `scripts/compare.py` يكتب `review.csv` (2262 بطاقة) و`quran-refs.csv` (1118 قطعة من A وB1)، ولا يغيّر نصاً؛ وقواعد التوحيد في `normalization.md` «توحيد المقارنة». و`run_tests.py` عشر حالات تمرّ كلها، و`config.local.ini` (مستثنى من git) فيه مسارات `seed_book` و`html_pages` و`mushaf` على هذا الجهاز.
-- نتيجة التقرير: agree 1509، وdiffer_html 139، وnot_in_mushaf 1 (اسم حرف «اللام» ص80)، وmushaf_spelling 6، وmushaf_marks 47، وmushaf_tanween 121، وno_witness 439 (أكثرها صفحات 8-20 و34 بلا HTML بالصيغة). وفي المصحف: A exact 496 وtanween 69 وmarks 41 وspelling 1؛ وB1 exact 421 وtanween 58 وmarks 24 وspelling 7 وnone 1. و304 قطعة لها أكثر من موضع، و15 تركت «وَ/فَ» المصحف.
+- نتيجة التقرير (بعد مراجعة القرارات على مجتمع إتقان، 2026-12-07): agree 1448، وdiffer_html 139، وnot_in_mushaf 1 (اسم حرف «اللام» ص80)، وmushaf_spelling 6، وmushaf_marks 168 (منها فروق شكل التنوين)، وmushaf_waqf 61، وno_witness 439. وفي المصحف: A exact 327 وnormalized 107 وwaqf 62 وmarks 110 وspelling 1؛ وB1 exact 377 وnormalized 29 وwaqf 15 وmarks 82 وspelling 7 وnone 1. والـ HTML: agree 973 وagree_normalized 689 وdiffer 139 وnone 461.
 - `scripts/compare_html.py` باقٍ لإحصاء الاستبدالات بين seed الخام والـ HTML (`--stats`)؛ وتقرير البطاقات صار في `compare.py`.
 - بنية البطاقة: `id` (`pNNN-rRR-iN`: الصفحة، ثم السطر في الصفحة كلها عبر الأقسام، ثم الموضع في السطر)، و`section`، و`type`، و`row`، و`item`، و`script` (`uthmani`/`imlaei` بقاعدة scriptOf في nur-albayan)، و`text`، ثم عند الحاجة `number` و`cells` (الخلايا مفصولة بمسافة في النص) و`forms` و`lone_marks` و`picture` و`pill`، و`colours` لكل محرف غير المسافة: [الموضع، base أو mark، اللون].
 - الألوان: [ ] أحمر، { } أزرق، < > بنفسجي، ~ ~ والفواصل أخضر، والباقي ink أو لون @؛ و`marks=` يلوّن الحركات (بتعريف word.tsx للحركة)، و`strip=` خلايا الأشكال في picture_grid؛ و`colors=`/`colcolors=` لون الخانة `pill`. ولا يدخل شيء من طبقة الألعاب (#g #s #d، drill).
@@ -74,7 +75,7 @@
 
 ## للخطوة 4
 - قائمة العمل `review.csv`، وترتيبها في `task.md`. ومن أمثلة ما رفعه التقرير: ص46 «ٱلۡأَخِرِينَ» و«وَٱلۡأَخِرَةِ» بفتحة حيث الـ HTML والمصحف بالمدة؛ وص42 «ٱلۡعَاكِفُ» بألف حيث المصحف «ٱلۡعَٰكِفُ» (22:25).
-- ص88 «ءَآلۡـَٔـٰنَ»: الألف الممدودة مكتوبة U+0627 U+0653 والهمزة قبل الفتحة؛ وبعد NFC في المقارنة تطابق 10:51 تماماً، فلا شيء فيها للمراجعة إلا إن أريد توحيد الترميز في النص المخزّن.
+- ص88 «ءَآلۡـَٔـٰنَ»: الألف الممدودة مكتوبة U+0627 U+0653 والهمزة قبل الفتحة؛ وبعد NFC تطابق 10:51، ولا فرق إلا علامة الوقف بعد «بِهِۦٓ» في المصحف (`waqf`).
 - ص27: «<بَـ>[ٰ]» صارت «بَٰ» بقاعدة U+0670؛ تُطابق الصورة إن أريد إظهار الشكل.
 
 ## مفتوح

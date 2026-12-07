@@ -124,19 +124,21 @@ def test_mushaf_places(pages, src):
     level, res = compare.check_mushaf(find_card(pages, "p043-r01-i1"), mushaf())
     assert (level, res[0]["refs"]) == ("exact", ["15:88", "16:127", "27:70"]), res
     level, res = compare.check_mushaf(find_card(pages, "p046-r01-i1"), mushaf())
-    assert (level, res[0]["refs"]) == ("exact", ["26:181"]), res
+    # أَوۡفُوا۟: the book's rounded zero U+06DF is the Mujamma's U+0652.
+    assert (level, res[0]["refs"]) == ("normalized", ["26:181"]), res
 
 
 def test_mushaf_normalising(pages, src):
-    """p88 ءَآلۡـَٔـٰنَ: NFC puts the marks in order and joins alif + madda."""
+    """p88 ءَآلۡـَٔـٰنَ: NFC puts the marks in order and joins alif + madda, so
+    the only difference left is the Mushaf's pause mark after بِهِۦٓ."""
     level, res = compare.check_mushaf(find_card(pages, "p088-r07-i1"), mushaf())
-    assert (level, res[0]["refs"]) == ("exact", ["10:51"]), res
+    assert (level, res[0]["refs"], res[0]["diff"]) == ("waqf", ["10:51"], "->U+06DA")
 
 
 def test_mushaf_prefix_and_cells(pages, src):
     """p37 leaves off the Mushaf's wa-; p42 splits one word into two cells."""
     level, res = compare.check_mushaf(find_card(pages, "p037-r09-i1"), mushaf())
-    assert (level, res[0]["refs"], res[0]["prefix"]) == ("exact", ["2:61"], "yes")
+    assert (level, res[0]["refs"], res[0]["prefix"]) == ("waqf", ["2:61"], "yes")
     level, res = compare.check_mushaf(find_card(pages, "p042-r01-i2"), mushaf())
     assert level == "exact" and res[0]["text"] == "ٱلۡبُرُوجِ", res
 

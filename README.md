@@ -21,8 +21,8 @@
 | [pages/](pages) | صفحة لكل ملف (`008.json` إلى `095.json`): رأس الصفحة، وأقسامها، وبطاقاتها برقمها الثابت ونصها ورسمها ونوعها (A مثال قرآني، B1 كلمة قرآنية، C حروف ومقاطع، D إملائي ونثر) وألوانها حرفاً حرفاً |
 | [exports/items.csv](exports/items.csv) | كل البطاقات في جدول واحد لغير المبرمجين، والألوان فيه مختصرة (من-إلى:نوع:لون) |
 | `book.json` | بيانات الكتاب (تأتي قبل 1.0) |
-| [quran-refs.csv](quran-refs.csv) | مواضع النوعين A وB1 في المصحف: مستوى المطابقة، وعدد المواضع، والمراجع (سورة:آية)، ونص المصحف، وعمود `decision` لقرار المراجع |
-| [review.csv](review.csv) | حالة كل بطاقة بالشاهدين: `agree`، أو `differ_html`، أو `not_in_mushaf`، أو `mushaf_spelling` أو `mushaf_marks` أو `mushaf_tanween`، أو `no_witness`؛ وهي قائمة عمل المراجعة |
+| [quran-refs.csv](quran-refs.csv) | مواضع النوعين A وB1 في المصحف: مستوى المطابقة (`exact` أو `normalized` أو `waqf` أو `marks` أو `spelling` أو `none`)، وعدد المواضع، والمراجع (سورة:آية)، ونص المصحف، والفرق بأكواده، وعمود `decision` لقرار المراجع |
+| [review.csv](review.csv) | حالة كل بطاقة بالشاهدين: `agree`، أو `differ_html`، أو `not_in_mushaf`، أو `mushaf_spelling` أو `mushaf_marks` أو `mushaf_waqf`، أو `no_witness`؛ وعمود `verified` لما راجعه إنسان. وهي قائمة عمل المراجعة |
 | [scripts/convert.py](scripts/convert.py) | يحوّل `seed/book` من مستودع nur-albayan إلى `pages/` و`exports/`: `python scripts/convert.py --src <nur-albayan>/seed/book` (أو `[paths] seed_book` في `config.local.ini`)، و`--dry-run` للفحص بلا كتابة |
 | [run_tests.py](run_tests.py) | فحوص المحوّل: عدد البطاقات، وثبات الأرقام، وقاعدة الكاشيدة، والأشكال، والألوان |
 | [scripts/compare.py](scripts/compare.py) | يكتب `review.csv` و`quran-refs.csv` من الشاهدين دون تغيير نص: `python scripts/compare.py` (المسارات في `config.local.ini` أو `--html` و`--mushaf`)، و`--pages 43-46` لصفحات بعينها |

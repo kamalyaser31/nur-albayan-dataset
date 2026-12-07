@@ -29,8 +29,9 @@ TATWEEL = "\u0640"
 JOIN_MIN = 6
 HTML_CARD = re.compile(r"""\{w:\s*(["'])(.*?)(?<!\\)\1""")
 TAG = re.compile(r"<[^>]+>")
-# The site's encodings for its font, folded on both sides (project_state.md):
-# tanween forms, dotted final yeh, round sukun for the rounded zero, arrows.
+# The site's encodings for its font (project_state.md), folded on both sides at
+# the normalized level only: tanween forms, dotted final yeh, round sukun for
+# the rounded zero, arrows and layout marks.
 HTML_FOLD = str.maketrans(
     {
         "\u08f0": "\u064b",
@@ -46,17 +47,25 @@ HTML_FOLD = str.maketrans(
 HTML_DROP = re.compile("[\\s\u0640|\u25c4\u2190\\-\u2013=/()]+|&nbsp;")
 
 
+def html_exact(text: str) -> str:
+    """Exact level (d/540): markup and whitespace removed, then NFC; nothing else."""
+    text = re.sub(r"\s+|&nbsp;", "", TAG.sub("", text))
+    return unicodedata.normalize("NFC", text)
+
+
 def html_norm(text: str) -> str:
+    """Normalized level: the site's font tricks folded on both sides."""
     text = HTML_DROP.sub("", TAG.sub("", text))
     return unicodedata.normalize("NFC", text.translate(HTML_FOLD))
 
 
-def html_cards(path: Path) -> list[str] | None:
-    """The page's HTML cards in order; None when the page has no card list."""
+def html_cards(path: Path) -> list[tuple[str, str]] | None:
+    """The page's HTML cards in order as (exact, normalized); None when the page
+    has no card list."""
     if not path.exists():
         return None
     cards = [m.group(2) for m in HTML_CARD.finditer(path.read_text("utf-8-sig"))]
-    return [html_norm(c) for c in cards] or None
+    return [(html_exact(c), html_norm(c)) for c in cards] or None
 
 
 def align(book: list[str], html: list[str]) -> list[int | None]:
@@ -101,7 +110,9 @@ def describe(a: str, b: str) -> str:
 
 # --- witness 2: the Mushaf -----------------------------------------------------
 MARK_CLASS = "ً-ٰٟۖ-ࣰۭ-ࣲ"
-PAUSE = re.compile(r"[ۖ-ۜ۞۩۝0-9٠-٩()\[\].,:;،؛]")
+# Not words at all: ayah numbers, the ayah-end sign, brackets and punctuation.
+NOT_WORD = re.compile(r"[۝0-9٠-٩()\[\].,:;،؛]")
+PAUSE = re.compile("[ۖ-ۜ۞۩]")
 MARKS = re.compile(f"[{MARK_CLASS}ـ]")
 FINAL_YEH = re.compile(f"ي(?=[{MARK_CLASS}]*$)")
 SKELETON_FOLD = str.maketrans(
@@ -114,39 +125,41 @@ SKELETON_FOLD = str.maketrans(
     }
 )
 # The looser "spelling" level: alif and hamza seats ignored, so a Quranic word
-# typed in ordinary spelling (مَئَارِبُ for the Mushaf's
-# مَـَٔارِبُ) is still placed.
+# typed in ordinary spelling is still placed (as d/1020 unifies alif and hamza).
 SPELLING_DROP = re.compile("[اءئؤ]")
-# A prefix the book may leave off its first word: wa- or fa- with its fatha.
+# A prefix the book may leave off its first word: wa- or fa- with its fatha
+# (d/1020 meets 76 such words and keeps the book's text).
 CLITIC = re.compile("^[وف]َ")
 SPLIT = re.compile(" (?:-|←|=|ـ) ")
-# The Mushaf shapes the tanween by the next word (open before idgham/ikhfa);
-# the book often prints the closed form: its own way (plan.md), told apart.
-TANWEEN_FOLD = str.maketrans({"ࣰ": "ً", "ࣱ": "ٌ", "ࣲ": "ٍ"})
-LEVELS = ("exact", "tanween", "marks", "spelling")
+# Itqan d/718: report each level apart, so normalizing never hides a difference.
+LEVELS = ("exact", "normalized", "waqf", "marks", "spelling")
 
 
-def mushaf_word(word: str) -> str:
-    """One word as compared with the Mushaf (normalization.md).
+def exact_word(word: str) -> str:
+    """Exact level (d/540): NFC only, which orders the marks and joins
+    U+0627 U+0653 into U+0622."""
+    return unicodedata.normalize("NFC", NOT_WORD.sub("", word))
 
-    NFC orders the marks and joins U+0627 U+0653 into U+0622; the book's rounded
-    zero U+06DF is the Mujamma's U+0652; the book prints a word-final yeh dotless
-    like the alif maqsura, the Mujamma dots it. Tatweel and pause marks are not
-    compared.
-    """
-    word = PAUSE.sub("", word).replace(TATWEEL, "").replace("۟", "ْ")
-    return FINAL_YEH.sub("ى", unicodedata.normalize("NFC", word))
+
+def normalized_word(word: str) -> str:
+    """Normalized level, fixed rules (normalization.md): tatweel dropped, the
+    book's rounded zero U+06DF read as the Mujamma's U+0652, and a word-final yeh
+    read dotless as the book prints it."""
+    word = exact_word(word).replace(TATWEEL, "").replace("۟", "ْ")
+    return FINAL_YEH.sub("ى", word)
 
 
 def skeleton(word: str) -> str:
-    return MARKS.sub("", mushaf_word(word)).translate(SKELETON_FOLD)
+    return MARKS.sub("", PAUSE.sub("", normalized_word(word))).translate(SKELETON_FOLD)
 
 
 def form(word: str, level: str) -> str:
     if level == "exact":
-        return mushaf_word(word)
-    if level == "tanween":
-        return mushaf_word(word).translate(TANWEEN_FOLD)
+        return exact_word(word)
+    if level == "normalized":
+        return normalized_word(word)
+    if level == "waqf":
+        return PAUSE.sub("", normalized_word(word))
     if level == "marks":
         return skeleton(word)
     return SPELLING_DROP.sub("", skeleton(word))
@@ -161,15 +174,21 @@ class Mushaf:
         for key, text in ayahs.items():
             self.starts.append(len(self.raw))
             self.keys.append(key)
-            self.raw += [w for w in text.split() if mushaf_word(w)]
+            # A pause mark or rub-el-hizb sign written as its own token joins
+            # the word before it.
+            for w in text.split():
+                if skeleton(w):
+                    self.raw.append(w)
+                elif self.raw and len(self.raw) > self.starts[-1]:
+                    self.raw[-1] += w
         self.hay = {lv: [form(w, lv) for w in self.raw] for lv in LEVELS}
         self.index: dict[str, dict[str, list[int]]] = {lv: {} for lv in LEVELS}
         self.clitic_index: dict[str, dict[str, list[int]]] = {lv: {} for lv in LEVELS}
         for n, w in enumerate(self.raw):
-            bare = CLITIC.sub("", mushaf_word(w))
+            bare = CLITIC.sub("", exact_word(w))
             for lv in LEVELS:
                 self.index[lv].setdefault(self.hay[lv][n], []).append(n)
-                if bare != mushaf_word(w):
+                if bare != exact_word(w):
                     self.clitic_index[lv].setdefault(form(bare, lv), []).append(n)
 
     def ref(self, start: int, length: int) -> str:
@@ -213,7 +232,7 @@ def quran_chunks(card: dict) -> list[list[str]]:
 
 
 def check_mushaf(card: dict, mushaf: Mushaf) -> tuple[str, list[dict]]:
-    """Return (exact|tanween|marks|spelling|none, one result per chunk)."""
+    """Return (exact|normalized|waqf|marks|spelling|none, one result per chunk)."""
     results = []
     for words in quran_chunks(card):
         level, hits, clitic = "none", [], False
@@ -224,6 +243,11 @@ def check_mushaf(card: dict, mushaf: Mushaf) -> tuple[str, list[dict]]:
                 break
         refs = sorted({mushaf.ref(p, len(words)) for p in hits}, key=ref_key)
         found = " ".join(mushaf.raw[hits[0] : hits[0] + len(words)]) if hits else ""
+        diff = ""
+        if level in ("waqf", "marks", "spelling"):
+            mine = "".join(exact_word(w) for w in words)
+            theirs = "".join(exact_word(w) for w in found.split())
+            diff = describe(mine, theirs)
         results.append(
             {
                 "text": " ".join(words),
@@ -231,9 +255,10 @@ def check_mushaf(card: dict, mushaf: Mushaf) -> tuple[str, list[dict]]:
                 "refs": refs,
                 "mushaf": found,
                 "prefix": "yes" if hits and clitic else "",
+                "diff": diff,
             }
         )
-    order = ("none", "spelling", "marks", "tanween", "exact")
+    order = ("none", "spelling", "marks", "waqf", "normalized", "exact")
     worst = min((r["level"] for r in results), key=order.index, default="none")
     return worst, results
 
@@ -259,27 +284,34 @@ def compare(pages_dir: Path, html_dir: Path, mushaf: Mushaf, wanted):
             continue
         cards = [c for s in page["sections"] for c in s["cards"]]
         html = html_cards(html_dir / f"{page['page']}.html")
-        book = [html_norm(c["text"]) for c in cards]
-        match = align(book, html) if html else [None] * len(cards)
+        book = [(html_exact(c["text"]), html_norm(c["text"])) for c in cards]
+        norms = [n for _, n in book]
+        html_norms = [n for _, n in html] if html else []
+        match = align(norms, html_norms) if html else [None] * len(cards)
         # The site cuts stories and long verses at other points: a card read
-        # whole inside the joined text of the other side still agrees.
-        html_all, book_all = "".join(html or []), "".join(book)
+        # whole inside the joined text of the other side agrees, at the
+        # normalized level.
+        html_all, book_all = "".join(html_norms), "".join(norms)
         if html:
             used = {j for j in match if j is not None}
             extras += [
-                (page["page"], html[j])
+                (page["page"], html_norms[j])
                 for j in range(len(html))
-                if j not in used and html[j] not in book_all
+                if j not in used and html_norms[j] not in book_all
             ]
-        for card, norm, j in zip(cards, book, match):
-            if j is None and html and len(norm) >= JOIN_MIN and norm in html_all:
-                h_state, h_note = "agree", ""
-            elif j is None:
-                h_state, h_note = "none", "" if html else "no HTML card list"
-            elif html[j] == norm:
-                h_state, h_note = "agree", ""
+        for card, (exact, norm), j in zip(cards, book, match):
+            h_note = ""
+            if j is not None and html[j][0] == exact:
+                h_state = "agree"
+            elif j is not None and html[j][1] == norm:
+                h_state = "agree_normalized"
+            elif j is not None:
+                h_state = "differ"
+                h_note = f"{html[j][1]} ({describe(norm, html[j][1])})"
+            elif html and len(norm) >= JOIN_MIN and norm in html_all:
+                h_state = "agree_normalized"
             else:
-                h_state, h_note = "differ", f"{html[j]} ({describe(norm, html[j])})"
+                h_state = "none"
             m_state, chunks = "-", []
             if card["type"] in ("A", "B1"):
                 m_state, chunks = check_mushaf(card, mushaf)
@@ -287,11 +319,11 @@ def compare(pages_dir: Path, html_dir: Path, mushaf: Mushaf, wanted):
                     refs.append(
                         [card["id"], card["type"], ch["text"], ch["level"]]
                         + [len(ch["refs"]), " ".join(ch["refs"]), ch["prefix"]]
-                        + [ch["mushaf"], ""]
+                        + [ch["mushaf"], ch["diff"], ""]
                     )
-            # Most serious first: the HTML reads otherwise (a typing slip is
-            # likely), the Mushaf lacks the words, or only the marks differ
-            # (often the book's own teaching spelling).
+            # Most serious first (step 4 works down this order): the HTML reads
+            # otherwise, the Mushaf lacks the words, its spelling or marks
+            # differ, or only its pause marks do (presentation, d/718).
             if h_state == "differ":
                 status = "differ_html"
             elif m_state == "none":
@@ -300,21 +332,21 @@ def compare(pages_dir: Path, html_dir: Path, mushaf: Mushaf, wanted):
                 status = "mushaf_spelling"
             elif m_state == "marks":
                 status = "mushaf_marks"
-            elif m_state == "tanween":
-                status = "mushaf_tanween"
-            elif h_state == "agree" or m_state == "exact":
+            elif m_state == "waqf":
+                status = "mushaf_waqf"
+            elif h_state.startswith("agree") or m_state in ("exact", "normalized"):
                 status = "agree"
             else:
                 status = "no_witness"
-            notes = [h_note] if h_note and h_state == "differ" else []
+            notes = [h_note] if h_note else []
             for ch in chunks:
-                if ch["level"] in ("tanween", "marks", "spelling"):
-                    notes.append(f"mushaf: {ch['mushaf']}")
+                if ch["level"] in ("waqf", "marks", "spelling"):
+                    notes.append(f"mushaf: {ch['mushaf']} ({ch['diff']})")
                 elif ch["level"] == "none":
                     notes.append(f"not in mushaf: {ch['text']}")
             review.append(
                 [card["id"], page["page"], card["type"], card["script"], card["text"]]
-                + [h_state, m_state, status, " | ".join(notes)]
+                + [h_state, m_state, status, " | ".join(notes), ""]
             )
     return review, refs, extras
 
@@ -359,12 +391,12 @@ def main(argv: list[str] | None = None) -> int:
     out = Path(args.out)
     write_csv(
         out / "review.csv",
-        "id page type script text html mushaf status notes".split(),
+        "id page type script text html mushaf status notes verified".split(),
         review,
     )
     write_csv(
         out / "quran-refs.csv",
-        "id type text match count refs prefix mushaf_text decision".split(),
+        "id type text match count refs prefix mushaf_text diff decision".split(),
         refs,
     )
     count = {}
