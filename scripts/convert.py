@@ -355,6 +355,11 @@ def parse_item(src, page_script, section, row, band, stats, problems, where):
     cfg = section["options"]
     strip = cfg["strip"].split(",") if cfg.get("strip") else []
     last_cell = max((c.cell for c in chars), default=0)
+    # retint=<from>:<to>: seed/book tinted the letters one colour where the book
+    # prints another, as purple for the blue stories of pages 69 and 74.
+    old_tint, _, new_tint = cfg.get("retint", "").partition(":")
+    if tint and tint == old_tint:
+        tint = new_tint
 
     def colour_of(c: Char, kind: str) -> str:
         # picture_grid: the letter's forms before the picture word take strip=.

@@ -165,6 +165,10 @@ def test_section_options(pages, src):
     # The small waw takes the harakat colour (p37 قَمِيصَهُۥ).
     assert find_card(pages, "p037-r04-i1")["colours"][-1][2] == "red"
     assert find_card(pages, "p031-r01-i1")["colours"][0][2] == "blue"
+    # retint=purple:blue: the p74 story prints blue; its title keeps red.
+    story = {c[2] for c in find_card(pages, "p074-r02-i1")["colours"] if c[1] == "base"}
+    assert story == {"blue"}, story
+    assert find_card(pages, "p049-r02-i1")["colours"][0][2] == "blue"  # ink=blue
 
 
 def test_html_alignment(pages, src):
