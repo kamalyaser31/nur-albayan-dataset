@@ -182,3 +182,30 @@ page,section,option,value,reason,reviewer,date
 23,1,recolour,green:cyan,third words print cyan: hue 0.53 #16A5C3 by inkmeter (image p24),agent,2026-12-08
 23,2,recolour,green:cyan,third words print cyan: hue 0.53 #16A5C3 by inkmeter (image p24),agent,2026-12-08
 34,1,inkitem,"1,2,3,9,12,13,14,15,16,28:blue","plain letters print blue: no black ink in the card (black <=15 px, blue >=610 px, R/B 0.43-0.53 by inkmeter, image p35)",agent,2026-12-08
+18,1,recolour,teal:cyan,teal letters print cyan: hue 0.52 #22B3C8 by inkmeter (image p19),agent,2026-12-08
+18,2,recolour,green:cyan,third cells print cyan: hue 0.53 #0D92B5 by inkmeter (image p19),agent,2026-12-08
+24,1,recolour,green:purple,dashes print purple: hue 0.81 #813190 by inkmeter and eye (image p25),agent,2026-12-08
+24,3,recolour,green:red,arrows print red: hue 0.93 by inkmeter and eye (image p25),agent,2026-12-08
+24,4,recolour,green:red,arrows print red by eye on a 1x crop (image p25),agent,2026-12-08
+28,4,recolour,green:ink,arrows print black by eye on a 3x crop (image p29),agent,2026-12-08
+13,1,recolour,teal:green,teal tile prints the same green as the green tile: hue 0.43 #4EB98B vs 0.42 by inkmeter (image p14),agent,2026-12-08
+17,3,recolour,green:purple,dashes print purple: R/B 0.70 #7651AE by inkmeter (image p18),agent,2026-12-08
+31,1,recolour,green:ink,equals signs print black (eye on a 3x crop, image p32),agent,2026-12-08
+31,2,recolour,green:ink,equals signs print black (eye on a 3x crop, image p32),agent,2026-12-08
+50,1,recolour,green:purple,equals signs print in the first letter's purple (eye on a 3x crop, image p51),agent,2026-12-08
+50,3,recolour,teal:cyan,teal tiles print cyan: hue 0.53-0.54 #099AB7 by inkmeter (image p51),agent,2026-12-08
+53,1,recolour,green:purple,equals signs print in the first letter's purple (eye on a 3x crop, image p54),agent,2026-12-08
+56,1,recolour,green:ink,dashes print black like the first letter (eye on a 3x crop, image p57),agent,2026-12-08
+62,1,recolour,green:blue,equals signs print in the first letter's blue (eye on a 2x crop, image p63),agent,2026-12-08
+62,3,recolour,green:ink,arrows print black (eye on a 2x crop, image p63),agent,2026-12-08
+62,4,recolour,green:ink,arrows print black (eye on a 2x crop, image p63),agent,2026-12-08
+66,1,recolour,green:ink,equals signs print black (eye on a 3x crop, image p67),agent,2026-12-08
+66,3,recolour,green:cyan,arrows print cyan (eye on a 3x crop, image p67),agent,2026-12-08
+69,1,recolour,green:teal,salawat sign prints teal: hue 0.49 #43908A by inkmeter (image p70),agent,2026-12-08
+69,2,recolour,green:cyan,opening phrase prints cyan: hue 0.52 #3896A0 by inkmeter (image p70),agent,2026-12-08
+70,1,recolour,green:blue,equals signs print in the first letter's blue (eye on a 2x crop, image p71),agent,2026-12-08
+70,3,recolour,green:blue,dashes print in the first letter's blue (eye on a 2x crop, image p71),agent,2026-12-08
+79,4,recolour,green:ink,dashes between the opening letters print black (eye, image p80),agent,2026-12-08
+80,2,recolour,green:ink,dashes between examples print black (eye, image p81),agent,2026-12-08
+83,7,label,٤ـ أحكام الميم والنون المشَدَّدَتَيۡنِ,heading printed above the rule with its number (image p84),agent,2026-12-08
+93,1,inkitem,"5,6,7,8:purple","hadith lines print purple letters: R/B 0.62-0.66 by inkmeter (image p94)",agent,2026-12-08

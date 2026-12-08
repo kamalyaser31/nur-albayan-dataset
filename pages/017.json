@@ -567,7 +567,8 @@
    "kind": "sentences",
    "options": {
     "cols": "1",
-    "colors": "sky"
+    "colors": "sky",
+    "recolour": "green:purple"
    },
    "cards": [
     {
@@ -594,7 +595,7 @@
       [12, "mark", "red"],
       [13, "base", "red"],
       [14, "mark", "red"],
-      [16, "base", "green"],
+      [16, "base", "purple"],
       [18, "base", "purple"],
       [19, "mark", "purple"],
       [20, "base", "purple"],
@@ -611,7 +612,7 @@
       [32, "mark", "red"],
       [33, "base", "red"],
       [34, "mark", "red"],
-      [36, "base", "green"],
+      [36, "base", "purple"],
       [38, "base", "purple"],
       [39, "mark", "purple"],
       [40, "base", "purple"],

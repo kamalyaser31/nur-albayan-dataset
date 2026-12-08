@@ -8,7 +8,7 @@
 
 - نص واحد موثوق للكتاب تبني عليه التطبيقات والألعاب والأبحاث، دون أن ينقل كل مشروع النص من جديد.
 - كل بطاقة (كلمة أو مثال أو مقطع) لها رقم ثابت لا يتغير بعد 1.0، فيشير إليها أي مشروع بعينها.
-- الكتاب هو المرجع: الفحص الآلي يكشف الفرق عن المصحف ولا يغيّر كلمة، وكل تعديل مسجَّل بقيمته القديمة.
+- الكتاب هو المرجع: الفحص الآلي يكشف الفرق عن المصحف ولا يغيّر كلمة، وكل تعديل محفوظ في تاريخ git بقيمته القديمة وسببه.
 
 ## المحتوى
 
@@ -16,24 +16,23 @@
 | --- | --- |
 | [plan.md](plan.md) | خطة البناء وقراراتها |
 | [normalization.md](normalization.md) | الرموز المسموحة، ومعاملة الكاشيدة، وقاعدة التوحيد عند المقارنة |
-| [status.csv](status.csv) | حالة كل صفحة من الـ95: التحويل، والمراجعة على الصورة، وعلى المصحف، ومن شيخ |
+| [status.csv](status.csv) | حالة كل صفحة من الـ95: التحويل (تمّ)، والمراجعة على الصورة، وعلى المصحف، ومن شيخ |
 | [errata.csv](errata.csv) | أخطاء الكتاب المطبعية؛ تُسجَّل هنا ويبقى النص كما طُبع |
 | [pages/](pages) | صفحة لكل ملف (`008.json` إلى `095.json`): رأس الصفحة، وأقسامها، وبطاقاتها برقمها الثابت ونصها ورسمها ونوعها (A مثال قرآني، B1 كلمة قرآنية، C حروف ومقاطع، D إملائي ونثر) وألوانها حرفاً حرفاً |
 | [exports/items.csv](exports/items.csv) | كل البطاقات في جدول واحد لغير المبرمجين، والألوان فيه مختصرة (من-إلى:نوع:لون) |
 | `book.json` | بيانات الكتاب (تأتي قبل 1.0) |
 | [quran-refs.csv](quran-refs.csv) | مواضع النوعين A وB1 في المصحف: مستوى المطابقة (`exact` أو `normalized` أو `waqf` أو `marks` أو `spelling` أو `none`)، وعدد المواضع، والمراجع (سورة:آية)، ونص المصحف، والفرق بأكواده، وعمود `decision` لقرار المراجع |
 | [review.csv](review.csv) | حالة كل بطاقة بالشاهدين: `agree`، أو `differ_html`، أو `not_in_mushaf`، أو `mushaf_spelling` أو `mushaf_marks` أو `mushaf_waqf`، أو `no_witness`؛ وعمود `verified` لما راجعه إنسان. وهي قائمة عمل المراجعة |
-| [scripts/convert.py](scripts/convert.py) | يحوّل `seed/book` من مستودع nur-albayan إلى `pages/` و`exports/`: `python scripts/convert.py --src <nur-albayan>/seed/book` (أو `[paths] seed_book` في `config.local.ini`)، و`--dry-run` للفحص بلا كتابة |
-| [run_tests.py](run_tests.py) | فحوص المحوّل: عدد البطاقات، وثبات الأرقام، وقاعدة الكاشيدة، والأشكال، والألوان |
+| [scripts/edit_card.py](scripts/edit_card.py) | تصحيح بطاقة في `pages/` مباشرة، وهي مصدر البيانات: لون حرف أو مدى (`colour`)، أو النص بطوله أو بحذف حروف فتبقى الألوان على حروفها (`text`)، أو حقل (`set`)، أو خيار قسم (`section`)؛ مثاله: `python scripts/edit_card.py colour p034-r02-i1 0 blue` |
+| [scripts/export_items.py](scripts/export_items.py) | يكتب `exports/items.csv` من `pages/`؛ يُشغَّل بعد كل تصحيح |
+| [run_tests.py](run_tests.py) | فحوص البيانات وأداة التصحيح: عدد البطاقات وتفرّد أرقامها، ووقوع كل لون على حرفه وفي لوحة الألوان، وحدود الأشكال والخلايا، وحذف الحروف مع إزاحة الألوان |
 | [scripts/compare.py](scripts/compare.py) | يكتب `review.csv` و`quran-refs.csv` من الشاهدين دون تغيير نص: `python scripts/compare.py` (المسارات في `config.local.ini` أو `--html` و`--mushaf`)، و`--pages 43-46` لصفحات بعينها |
-| [changes.csv](changes.csv) | كل تصحيح بعد المراجعة: رقم البطاقة، والقديم، والجديد، والسبب، والمراجع، والتاريخ؛ يطبّقه المحوّل ولا يُمسّ `seed/book`. والجديد بطول القديم، أو أقصر منه بحذف حروف فقط، فتبقى الألوان على حروفها |
-| [section-options.csv](section-options.csv) | خيارات أقسام أغفلها `seed/book` وثبتت من صور الكتاب (كالحركات الحمراء `marks=red`، أو حركات الحروف السوداء وحدها `inkmarks=red`، أو لون الحروف غير الملوّنة `ink=blue`، أو تبديل لون الحروف الملوّنة `retint=purple:blue`، أو تبديل لون نهائي في القسم أو عمود منه `recolour=green:red@1`، أو لون عمود `inkcol=3:purple` أو بطاقات بعينها `inkitem=5,6:purple`، أو تسويد الحروف الملوّنة مع بقاء حركاتها والواو والياء الصغيرتين `plainletters=ink[@2,4]`، أو شكل البلاطة ذات الحرف الواحد بكشيدة `tileform=initial`، والقيمة `-` تحذف خياراً): الصفحة، ورقم القسم، والخيار، والقيمة، والسبب؛ يطبّقها المحوّل |
-| [colour-changes.csv](colour-changes.csv) | تصحيح لون حرف أو حركة في بطاقة بعينها بعد المراجعة: رقم البطاقة، وموضع المحرف، والقديم، والجديد، والسبب |
+| [archive/](archive) | المحوّل القديم من `seed/book` (`convert.py`) وملفات التصحيح التي كان يطبّقها (`changes.csv` و`section-options.csv` و`colour-changes.csv`)، محفوظة لأسباب كل تصحيح؛ ثُبّتت البيانات في `pages/` في 2026-12-08 فلا تُشغَّل |
 | [scripts/patterns.py](scripts/patterns.py) | نمط ألوان كل قسم في سطر (ألوان الحروف، ولون حركات الحروف السوداء)، لمقابلته بصورة الصفحة |
 | [viewer/index.html](viewer/index.html) | واجهة العرض: بطاقات كل صفحة كما طُبعت، بخطها وألوانها وإطاراتها، تُفتح من القرص مباشرة، ومعها خيار إظهار أرقام البطاقات للمراجعة |
 | [viewer/render.js](viewer/render.js) | مكتبة العرض للمطورين، بلا إطار ولا بناء: `await NurBayan.init(window.NUR_ASSETS)` ثم `NurBayan.renderCard(card, section, style)` و`NurBayan.renderPage(page, style)`؛ ترسم البطاقة القرآنية كلمةً كلمة في SVG، كل glyph بلون حرفه، بعد تشكيلها بـ HarfBuzz |
 | [viewer/vendor/](viewer/vendor) | harfbuzzjs 0.10.3 (`hb.js` و`hbjs.js` و`hb.wasm`) ورخصته |
-| [scripts/build_viewer.py](scripts/build_viewer.py) | يكتب `viewer/data.js` من `pages/` و`fonts/fonts.json`، و`viewer/assets.js` وفيه `hb.wasm` وخطوط الرسم (base64): خط المصحف، وNoto Naskh، وخط الكتاب إن سُمّي ملفه في `config.local.ini` (`[paths] imlaei_font_file`، نحو `C:/Windows/Fonts/simpbdo.ttf`)، لأن المتصفح لا يجلب ملفاً من القرص؛ يُشغَّل بعد كل تحويل |
+| [scripts/build_viewer.py](scripts/build_viewer.py) | يكتب `viewer/data.js` من `pages/` و`fonts/fonts.json`، و`viewer/assets.js` وفيه `hb.wasm` وخطوط الرسم (base64): خط المصحف، وNoto Naskh، وخط الكتاب إن سُمّي ملفه في `config.local.ini` (`[paths] imlaei_font_file`، نحو `C:/Windows/Fonts/simpbdo.ttf`)، لأن المتصفح لا يجلب ملفاً من القرص؛ يُشغَّل بعد كل تصحيح |
 | [fonts/](fonts) | خطوط الواجهة: الحرّة (OFL) ورخصها، وخط المجمع KFGQPC Uthmanic Hafs v3.0 للأمثلة القرآنية؛ و`fonts.json` يذكر لكل دور خطه وقيم الألوان والإطارات |
 | [verdicts.csv](verdicts.csv) | حكم المراجع لكل بطاقة رُوجعت (`as_printed` أو `corrected`)، ومنه عمود `verified` في `review.csv` |
 | `checksums.txt` | بصمات ملفات الإصدار (قبل 1.0) |
@@ -51,10 +50,10 @@
 
 وترسم الواجهة كل بطاقة كما طبعها الكتاب، وكل حرف وحركة بلونه: الأمثلة القرآنية بخط مصحف المدينة (KFGQPC Uthmanic Hafs v3.0)، والبقية بخط البطاقات. والرسم مخفي عن قارئ الشاشة، ويقرأ مكانه نص البطاقة نفسه، وهو الذي يُنسخ.
 
-وبعد كل تحويل يُحدَّث ما تعرضه الواجهة:
+وبعد كل تصحيح بـ `scripts/edit_card.py` يُحدَّث الجدول وما تعرضه الواجهة:
 
 ```bash
-python scripts/build_viewer.py
+python scripts/export_items.py && python scripts/build_viewer.py
 ```
 
 ## المساهمة

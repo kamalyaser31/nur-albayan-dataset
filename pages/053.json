@@ -24,7 +24,8 @@
    "kind": "letter_tiles",
    "options": {
     "cols": "3",
-    "colors": "pink"
+    "colors": "pink",
+    "recolour": "green:purple"
    },
    "cards": [
     {
@@ -41,7 +42,7 @@
       [1, "mark", "purple"],
       [2, "base", "purple"],
       [3, "mark", "purple"],
-      [5, "base", "green"],
+      [5, "base", "purple"],
       [7, "base", "red"],
       [8, "mark", "red"]
      ]
@@ -60,7 +61,7 @@
       [1, "mark", "purple"],
       [2, "base", "purple"],
       [3, "mark", "purple"],
-      [5, "base", "green"],
+      [5, "base", "purple"],
       [7, "base", "red"],
       [8, "mark", "red"]
      ]
@@ -79,7 +80,7 @@
       [1, "mark", "purple"],
       [2, "base", "purple"],
       [3, "mark", "purple"],
-      [5, "base", "green"],
+      [5, "base", "purple"],
       [7, "base", "red"],
       [8, "mark", "red"]
      ]

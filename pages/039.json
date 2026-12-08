@@ -80,10 +80,10 @@
      "colours": [
       [0, "base", "purple"],
       [1, "mark", "purple"],
-      [3, "base", "green"],
+      [3, "base", "purple"],
       [5, "base", "red"],
       [6, "mark", "red"],
-      [8, "base", "green"],
+      [8, "base", "purple"],
       [10, "base", "purple"],
       [11, "mark", "purple"]
      ]
@@ -117,11 +117,11 @@
       [0, "base", "purple"],
       [1, "mark", "purple"],
       [2, "base", "purple"],
-      [4, "base", "green"],
+      [4, "base", "purple"],
       [6, "base", "red"],
       [7, "mark", "red"],
       [8, "base", "red"],
-      [10, "base", "green"],
+      [10, "base", "purple"],
       [12, "base", "purple"],
       [13, "mark", "purple"],
       [14, "base", "purple"]
@@ -172,10 +172,10 @@
      "colours": [
       [0, "base", "purple"],
       [1, "mark", "purple"],
-      [3, "base", "green"],
+      [3, "base", "purple"],
       [5, "base", "red"],
       [6, "mark", "red"],
-      [8, "base", "green"],
+      [8, "base", "purple"],
       [10, "base", "purple"],
       [11, "mark", "purple"]
      ]
@@ -216,11 +216,11 @@
       [0, "base", "purple"],
       [1, "mark", "purple"],
       [2, "base", "purple"],
-      [4, "base", "green"],
+      [4, "base", "purple"],
       [6, "base", "red"],
       [7, "mark", "red"],
       [8, "base", "red"],
-      [10, "base", "green"],
+      [10, "base", "purple"],
       [12, "base", "purple"],
       [13, "mark", "purple"],
       [14, "base", "purple"]
@@ -271,10 +271,10 @@
      "colours": [
       [0, "base", "purple"],
       [1, "mark", "purple"],
-      [3, "base", "green"],
+      [3, "base", "purple"],
       [5, "base", "red"],
       [6, "mark", "red"],
-      [8, "base", "green"],
+      [8, "base", "purple"],
       [10, "base", "purple"],
       [11, "mark", "purple"]
      ]
@@ -315,11 +315,11 @@
       [0, "base", "purple"],
       [1, "mark", "purple"],
       [2, "base", "purple"],
-      [4, "base", "green"],
+      [4, "base", "purple"],
       [6, "base", "red"],
       [7, "mark", "red"],
       [8, "base", "red"],
-      [10, "base", "green"],
+      [10, "base", "purple"],
       [12, "base", "purple"],
       [13, "mark", "purple"],
       [14, "base", "purple"]
@@ -370,10 +370,10 @@
      "colours": [
       [0, "base", "purple"],
       [1, "mark", "purple"],
-      [3, "base", "green"],
+      [3, "base", "purple"],
       [5, "base", "red"],
       [6, "mark", "red"],
-      [8, "base", "green"],
+      [8, "base", "purple"],
       [10, "base", "purple"],
       [11, "mark", "purple"]
      ]
@@ -414,11 +414,11 @@
       [0, "base", "purple"],
       [1, "mark", "purple"],
       [2, "base", "purple"],
-      [4, "base", "green"],
+      [4, "base", "purple"],
       [6, "base", "red"],
       [7, "mark", "red"],
       [8, "base", "red"],
-      [10, "base", "green"],
+      [10, "base", "purple"],
       [12, "base", "purple"],
       [13, "mark", "purple"],
       [14, "base", "purple"]

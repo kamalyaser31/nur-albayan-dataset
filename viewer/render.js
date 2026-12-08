@@ -18,7 +18,7 @@
 
   const TATWEEL = "\u0640";
 
-  // Where the book shows a letter's joining form, seed/book typed a tatweel
+  // Where the book shows a letter's joining form, the source typed a tatweel
   // and the dataset records the form instead; draw the tatweel back.
   function insertions(card) {
     const before = {};
@@ -404,7 +404,7 @@
     return li;
   }
 
-  // Header values keep seed/book's markup: [red] {blue} <purple> ~green~.
+  // Header values keep the source's colour markup: [red] {blue} <purple> ~green~.
   // A value is a string or {text, number, forms}; forms are the joining forms
   // the book prints with a kashida, at code-point offsets of the raw text.
   const HEADER_BRACKETS = { "[": ["]", "red"], "{": ["}", "blue"], "<": [">", "purple"], "~": ["~", "green"] };

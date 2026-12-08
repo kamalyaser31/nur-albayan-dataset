@@ -25,7 +25,8 @@
    "options": {
     "cols": "2",
     "colors": "yellow",
-    "ink": "blue"
+    "ink": "blue",
+    "recolour": "green:blue"
    },
    "cards": [
     {
@@ -44,7 +45,7 @@
       [3, "mark", "blue"],
       [5, "base", "blue"],
       [6, "mark", "blue"],
-      [8, "base", "green"],
+      [8, "base", "blue"],
       [10, "base", "red"],
       [11, "mark", "red"],
       [12, "base", "red"],
@@ -69,7 +70,7 @@
       [5, "base", "blue"],
       [6, "mark", "blue"],
       [7, "base", "blue"],
-      [9, "base", "green"],
+      [9, "base", "blue"],
       [11, "base", "red"],
       [12, "mark", "red"],
       [13, "base", "red"],
@@ -275,7 +276,8 @@
     "cols": "3",
     "colors": "lime,lime",
     "label": "تدريب ( ١)",
-    "ink": "blue"
+    "ink": "blue",
+    "recolour": "green:blue"
    },
    "cards": [
     {
@@ -293,7 +295,7 @@
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "mark", "red"],
-      [6, "base", "green"],
+      [6, "base", "blue"],
       [8, "base", "blue"],
       [9, "mark", "blue"],
       [10, "base", "blue"],
@@ -318,7 +320,7 @@
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "mark", "red"],
-      [6, "base", "green"],
+      [6, "base", "blue"],
       [8, "base", "blue"],
       [9, "mark", "blue"],
       [10, "base", "blue"],
@@ -343,7 +345,7 @@
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "mark", "red"],
-      [6, "base", "green"],
+      [6, "base", "blue"],
       [8, "base", "blue"],
       [9, "mark", "blue"],
       [10, "base", "blue"],
@@ -368,7 +370,7 @@
       [2, "base", "red"],
       [3, "mark", "red"],
       [4, "mark", "red"],
-      [6, "base", "green"],
+      [6, "base", "blue"],
       [8, "base", "blue"],
       [9, "mark", "blue"],
       [10, "base", "blue"],
@@ -395,7 +397,7 @@
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "mark", "red"],
-      [8, "base", "green"],
+      [8, "base", "blue"],
       [10, "base", "blue"],
       [11, "mark", "blue"],
       [12, "base", "red"],
@@ -420,7 +422,7 @@
       [4, "base", "red"],
       [5, "mark", "red"],
       [6, "mark", "red"],
-      [8, "base", "green"],
+      [8, "base", "blue"],
       [10, "base", "blue"],
       [11, "mark", "blue"],
       [12, "base", "red"],

@@ -71,3 +71,24 @@ p034-r03-i4,4,red,blue,"letter ink by letterspans+inkmeter: blue 0.98 of 217 px 
 p034-r03-i4,8,blue,red,"letter ink by letterspans+inkmeter: red 1.00 of 399 px (image p35)",agent,2026-12-08
 p034-r04-i4,0,blue,red,"letter ink by letterspans+inkmeter: red 1.00 of 272 px (image p35)",agent,2026-12-08
 p034-r07-i4,8,blue,red,"letter ink by letterspans+inkmeter: red 1.00 of 253 px (image p35)",agent,2026-12-08
+p039-r01-i1,3,green,purple,"dashes print in the colour of the first letter, even after a red letter (eye on 4x crops of r01-i1 and r01-i3, image p40)",agent,2026-12-08
+p039-r01-i1,8,green,purple,"dashes print in the colour of the first letter, even after a red letter (eye on 4x crops of r01-i1 and r01-i3, image p40)",agent,2026-12-08
+p039-r01-i3,4,green,purple,"dashes print in the colour of the first letter, even after a red letter (eye on 4x crops of r01-i1 and r01-i3, image p40)",agent,2026-12-08
+p039-r01-i3,10,green,purple,"dashes print in the colour of the first letter, even after a red letter (eye on 4x crops of r01-i1 and r01-i3, image p40)",agent,2026-12-08
+p039-r02-i1,3,green,purple,"dashes print in the colour of the first letter, even after a red letter (eye on 4x crops of r01-i1 and r01-i3, image p40)",agent,2026-12-08
+p039-r02-i1,8,green,purple,"dashes print in the colour of the first letter, even after a red letter (eye on 4x crops of r01-i1 and r01-i3, image p40)",agent,2026-12-08
+p039-r02-i3,4,green,purple,"dashes print in the colour of the first letter, even after a red letter (eye on 4x crops of r01-i1 and r01-i3, image p40)",agent,2026-12-08
+p039-r02-i3,10,green,purple,"dashes print in the colour of the first letter, even after a red letter (eye on 4x crops of r01-i1 and r01-i3, image p40)",agent,2026-12-08
+p039-r03-i1,3,green,purple,"dashes print in the colour of the first letter, even after a red letter (eye on 4x crops of r01-i1 and r01-i3, image p40)",agent,2026-12-08
+p039-r03-i1,8,green,purple,"dashes print in the colour of the first letter, even after a red letter (eye on 4x crops of r01-i1 and r01-i3, image p40)",agent,2026-12-08
+p039-r03-i3,4,green,purple,"dashes print in the colour of the first letter, even after a red letter (eye on 4x crops of r01-i1 and r01-i3, image p40)",agent,2026-12-08
+p039-r03-i3,10,green,purple,"dashes print in the colour of the first letter, even after a red letter (eye on 4x crops of r01-i1 and r01-i3, image p40)",agent,2026-12-08
+p039-r04-i1,3,green,purple,"dashes print in the colour of the first letter, even after a red letter (eye on 4x crops of r01-i1 and r01-i3, image p40)",agent,2026-12-08
+p039-r04-i1,8,green,purple,"dashes print in the colour of the first letter, even after a red letter (eye on 4x crops of r01-i1 and r01-i3, image p40)",agent,2026-12-08
+p039-r04-i3,4,green,purple,"dashes print in the colour of the first letter, even after a red letter (eye on 4x crops of r01-i1 and r01-i3, image p40)",agent,2026-12-08
+p039-r04-i3,10,green,purple,"dashes print in the colour of the first letter, even after a red letter (eye on 4x crops of r01-i1 and r01-i3, image p40)",agent,2026-12-08
+p081-r01-i1,58,green,red,"arrow prints red (eye on a 2x crop, image p82)",agent,2026-12-08
+p083-r08-i1,0,green,red,"the word حكمهما prints red whole; its first letters took the heading colour (eye, image p84)",agent,2026-12-08
+p083-r08-i1,1,green,red,"the word حكمهما prints red whole; its first letters took the heading colour (eye, image p84)",agent,2026-12-08
+p083-r08-i1,2,green,red,"the word حكمهما prints red whole; its first letters took the heading colour (eye, image p84)",agent,2026-12-08
+p026-r05-i4,0,ink,red,"alif and madda print red (eye on a 6x crop, image p27)",agent,2026-12-08

@@ -506,7 +506,7 @@
      "text": "آخِرِنَا",
      "pill": "sky",
      "colours": [
-      [0, "base", "ink"],
+      [0, "base", "red"],
       [1, "base", "ink"],
       [2, "mark", "red"],
       [3, "base", "ink"],

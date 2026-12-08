@@ -834,7 +834,8 @@
    "options": {
     "cols": "3",
     "colors": "sky,sky",
-    "marks": "red"
+    "marks": "red",
+    "recolour": "green:ink"
    },
    "cards": [
     {
@@ -853,7 +854,7 @@
       [3, "mark", "red"],
       [4, "base", "ink"],
       [5, "mark", "red"],
-      [7, "base", "green"],
+      [7, "base", "ink"],
       [9, "base", "ink"],
       [10, "mark", "red"],
       [11, "base", "red"],
@@ -879,7 +880,7 @@
       [3, "mark", "red"],
       [4, "base", "ink"],
       [5, "mark", "red"],
-      [7, "base", "green"],
+      [7, "base", "ink"],
       [9, "base", "ink"],
       [10, "mark", "red"],
       [11, "base", "red"],
@@ -905,7 +906,7 @@
       [3, "mark", "red"],
       [4, "base", "ink"],
       [5, "mark", "red"],
-      [7, "base", "green"],
+      [7, "base", "ink"],
       [9, "base", "ink"],
       [10, "mark", "red"],
       [11, "base", "red"],
@@ -931,7 +932,7 @@
       [3, "mark", "red"],
       [4, "base", "ink"],
       [5, "mark", "red"],
-      [7, "base", "green"],
+      [7, "base", "ink"],
       [9, "base", "ink"],
       [10, "mark", "red"],
       [11, "base", "red"],
@@ -957,7 +958,7 @@
       [3, "mark", "red"],
       [4, "base", "ink"],
       [5, "mark", "red"],
-      [7, "base", "green"],
+      [7, "base", "ink"],
       [9, "base", "ink"],
       [10, "mark", "red"],
       [11, "base", "red"],
@@ -983,7 +984,7 @@
       [3, "mark", "red"],
       [4, "base", "ink"],
       [5, "mark", "red"],
-      [7, "base", "green"],
+      [7, "base", "ink"],
       [9, "base", "ink"],
       [10, "mark", "red"],
       [11, "base", "red"],

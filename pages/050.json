@@ -49,7 +49,8 @@
    "kind": "letter_tiles",
    "options": {
     "cols": "3",
-    "colors": "pink"
+    "colors": "pink",
+    "recolour": "green:purple"
    },
    "cards": [
     {
@@ -66,7 +67,7 @@
       [1, "mark", "purple"],
       [2, "base", "purple"],
       [3, "mark", "purple"],
-      [5, "base", "green"],
+      [5, "base", "purple"],
       [7, "base", "red"],
       [8, "mark", "red"],
       [9, "base", "red"]
@@ -86,7 +87,7 @@
       [1, "mark", "purple"],
       [2, "base", "purple"],
       [3, "mark", "purple"],
-      [5, "base", "green"],
+      [5, "base", "purple"],
       [7, "base", "red"],
       [8, "mark", "red"],
       [9, "base", "red"]
@@ -106,7 +107,7 @@
       [1, "mark", "purple"],
       [2, "base", "purple"],
       [3, "mark", "purple"],
-      [5, "base", "green"],
+      [5, "base", "purple"],
       [7, "base", "red"],
       [8, "mark", "red"],
       [9, "base", "red"]
@@ -203,7 +204,8 @@
    "options": {
     "cols": "5",
     "colors": "sky",
-    "marks": "red"
+    "marks": "red",
+    "recolour": "teal:cyan"
    },
    "cards": [
     {
@@ -261,10 +263,10 @@
      "text": "كَۢا",
      "pill": "sky",
      "colours": [
-      [0, "base", "teal"],
+      [0, "base", "cyan"],
       [1, "mark", "red"],
       [2, "mark", "red"],
-      [3, "base", "teal"]
+      [3, "base", "cyan"]
      ]
     },
     {
@@ -277,10 +279,10 @@
      "text": "وَۢا",
      "pill": "sky",
      "colours": [
-      [0, "base", "teal"],
+      [0, "base", "cyan"],
       [1, "mark", "red"],
       [2, "mark", "red"],
-      [3, "base", "teal"]
+      [3, "base", "cyan"]
      ]
     }
    ]

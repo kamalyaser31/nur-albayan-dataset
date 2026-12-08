@@ -349,6 +349,10 @@ def parse_item(src, page_script, section, row, band, stats, problems, where):
         text = text[: m.start()].rstrip()
     runs = split_segments(text)
     script = script_of("".join(t for t, _ in runs), page_script)
+    if section.get("kind") == "rule_definition":
+        # Rule text is prose the book sets in its Naskh, even on Qur'anic pages
+        # and around a word with a Mushaf mark (p. 83).
+        script = "imlaei"
     chars, forms, lone, number = apply_tatweel_rule(
         to_chars(runs), script == "uthmani", stats, problems, where
     )
@@ -517,6 +521,9 @@ def parse_page(
             card["page_script"] = page_script
             quranic = is_quranic(card, check, sec["kind"], titles, label)
             del card["page_script"]
+            if card.get("number") and label.startswith(card["number"]):
+                # The number belongs to the heading printed above the rule (p. 83).
+                del card["number"]
             card["type"] = card_type(card, quranic)
             row_id = f"{card['row']:0{width}d}"
             ident = f"p{page:03d}-r{row_id}-i{card['item']}"

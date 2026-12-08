@@ -46,7 +46,8 @@
    "kind": "letter_tiles",
    "options": {
     "cols": "5",
-    "frame": "oval"
+    "frame": "oval",
+    "recolour": "teal:green"
    },
    "cards": [
     {
@@ -85,8 +86,8 @@
       }
      ],
      "colours": [
-      [0, "base", "teal"],
-      [1, "mark", "teal"]
+      [0, "base", "green"],
+      [1, "mark", "green"]
      ]
     },
     {

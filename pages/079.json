@@ -535,7 +535,8 @@
     "cols": "2",
     "colors": "salmon,salmon,salmon",
     "inkmarks": "red",
-    "plainletters": "ink"
+    "plainletters": "ink",
+    "recolour": "green:ink"
    },
    "cards": [
     {
@@ -796,13 +797,13 @@
       [0, "base", "ink"],
       [1, "base", "ink"],
       [2, "mark", "red"],
-      [4, "base", "green"],
+      [4, "base", "ink"],
       [6, "base", "ink"],
       [7, "mark", "red"],
-      [9, "base", "green"],
+      [9, "base", "ink"],
       [11, "base", "ink"],
       [12, "base", "ink"],
-      [14, "base", "green"],
+      [14, "base", "ink"],
       [16, "base", "ink"],
       [17, "base", "ink"],
       [18, "mark", "red"]
