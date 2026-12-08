@@ -29,7 +29,8 @@
    "options": {
     "cols": "6",
     "colors": "green,pink",
-    "marks": "red"
+    "marks": "red",
+    "tileform": "initial"
    },
    "cards": [
     {
@@ -40,6 +41,13 @@
      "row": 1,
      "script": "uthmani",
      "text": "بَٰ",
+     "forms": [
+      {
+       "start": 0,
+       "end": 3,
+       "form": "initial"
+      }
+     ],
      "pill": "green",
      "colours": [
       [0, "base", "purple"],
@@ -55,6 +63,13 @@
      "row": 1,
      "script": "uthmani",
      "text": "نَٰ",
+     "forms": [
+      {
+       "start": 0,
+       "end": 3,
+       "form": "initial"
+      }
+     ],
      "pill": "green",
      "colours": [
       [0, "base", "purple"],
@@ -70,6 +85,13 @@
      "row": 1,
      "script": "uthmani",
      "text": "تَٰ",
+     "forms": [
+      {
+       "start": 0,
+       "end": 3,
+       "form": "initial"
+      }
+     ],
      "pill": "green",
      "colours": [
       [0, "base", "purple"],
@@ -85,6 +107,13 @@
      "row": 1,
      "script": "uthmani",
      "text": "يَٰ",
+     "forms": [
+      {
+       "start": 0,
+       "end": 3,
+       "form": "initial"
+      }
+     ],
      "pill": "green",
      "colours": [
       [0, "base", "purple"],
@@ -100,6 +129,13 @@
      "row": 1,
      "script": "uthmani",
      "text": "ثَٰ",
+     "forms": [
+      {
+       "start": 0,
+       "end": 3,
+       "form": "initial"
+      }
+     ],
      "pill": "green",
      "colours": [
       [0, "base", "purple"],
@@ -115,6 +151,13 @@
      "row": 1,
      "script": "uthmani",
      "text": "شَٰ",
+     "forms": [
+      {
+       "start": 0,
+       "end": 3,
+       "form": "initial"
+      }
+     ],
      "pill": "green",
      "colours": [
       [0, "base", "purple"],

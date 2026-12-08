@@ -353,6 +353,12 @@ def parse_item(src, page_script, section, row, band, stats, problems, where):
         to_chars(runs), script == "uthmani", stats, problems, where
     )
     cfg = section["options"]
+    # tileform=<form>: the book prints each one-letter tile in that joining form
+    # with a kashida, as the dagger-alif tiles of page 27 that seed/book typed
+    # without a tatweel.
+    letters = [c for c in chars if c.ch.strip() and not APP_MARKS.match(c.ch)]
+    if cfg.get("tileform") and not forms and len(letters) == 1:
+        forms = [(0, len(chars), cfg["tileform"])]
     strip = cfg["strip"].split(",") if cfg.get("strip") else []
     last_cell = max((c.cell for c in chars), default=0)
     # retint=<from>:<to>: seed/book tinted the letters one colour where the book
@@ -380,7 +386,23 @@ def parse_item(src, page_script, section, row, band, stats, problems, where):
     if column and int(column) != index % int(cfg.get("cols", 1)) + 1:
         old_colour = ""
 
+    # plainletters=<colour>[@<column>,<column>]: the book prints the letters
+    # seed/book coloured in that colour and keeps only their harakat and the
+    # small waw and yeh coloured, as the tarteel examples of pages 65-89.
+    plain, _, plain_cols = cfg.get("plainletters", "").partition("@")
+    if plain_cols and str(index % int(cfg.get("cols", 1)) + 1) not in plain_cols.split(
+        ","
+    ):
+        plain = ""
+
     def colour_of(c: Char, kind: str) -> str:
+        if (
+            plain
+            and kind == "base"
+            and c.role != "separator"
+            and c.ch not in SMALL_WAW_YEH
+        ):
+            return plain
         colour = book_colour(c, kind)
         return new_colour if old_colour and colour == old_colour else colour
 

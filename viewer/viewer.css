@@ -16,6 +16,8 @@ main { max-width: 1100px; margin: 0 auto; padding: 16px; }
 .sr-only, .nb-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 .nb-title { font-family: "Nur Heading", var(--card-font); font-weight: 400; color: #ed425b; text-align: center; font-size: 40px; margin: 8px 0 16px; }
+.nb-subtitle { font-family: "Nur Heading", var(--card-font); font-weight: 400; color: #4c1889; text-align: center; font-size: 28px; margin: -8px 0 14px; }
+.nb-note { font-family: var(--card-font); font-weight: 700; color: #4c1889; font-size: 20px; line-height: 1.9; margin: 18px 0 0; }
 .nb-label { font-family: "Nur Heading", var(--card-font); font-weight: 400; color: #4c1889; text-align: center; font-size: 26px; margin: 18px 0 8px; }
 .nb-grid { list-style: none; margin: 0 0 14px; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
 .nb-grid > li { flex: 0 0 calc((100% - (var(--cols) - 1) * 14px) / var(--cols)); box-sizing: border-box; }
@@ -25,8 +27,8 @@ main { max-width: 1100px; margin: 0 auto; padding: 16px; }
 .nb-grid > li { min-width: 0; }
 .nb-oneline { white-space: nowrap; }
 .nb-oneline .nb-text { display: inline-block; }
-.nb-cols-4 .nb-sentences { font-size: 30px; }
-.nb-cols-5 .nb-sentences, .nb-cols-6 .nb-sentences { font-size: 26px; }
+.nb-cols-4 .nb-sentences { font-size: 40px; }
+.nb-cols-5 .nb-sentences, .nb-cols-6 .nb-sentences { font-size: 34px; }
 
 .nb-card { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center;
   min-height: 1.9em; padding: 10px 14px 18px; border-radius: 18px; background: #fff;
@@ -43,7 +45,13 @@ main { max-width: 1100px; margin: 0 auto; padding: 16px; }
 .nb-card.nb-plain { border-color: transparent; box-shadow: none; background: transparent; }
 .nb-letter_tiles { font-size: 58px; }
 .nb-word_rows, .nb-segmented_rows, .nb-picture_grid { font-size: 50px; }
-.nb-sentences, .nb-rule_table { font-size: 34px; }
+/* The book sets example phrases as large as its words; fitRows shrinks a row that overflows. */
+.nb-sentences { font-size: 48px; }
+/* Qur'anic sentences keep the size measured against p43 (34px x 1.75). */
+.nb-grid .nb-sentences.nb-uthmani { font-size: 34px; }
+.nb-cols-4 .nb-sentences.nb-uthmani { font-size: 30px; }
+.nb-cols-5 .nb-sentences.nb-uthmani, .nb-cols-6 .nb-sentences.nb-uthmani { font-size: 26px; }
+.nb-rule_table { font-size: 34px; }
 .nb-story { font-size: 30px; text-align: justify; line-height: 2.1; align-items: stretch; }
 .nb-rule_definition { font-size: 22px; text-align: start; align-items: stretch; line-height: 1.9; }
 

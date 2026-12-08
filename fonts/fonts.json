@@ -29,7 +29,9 @@
       "display_map": {"U+06DF": "U+0652", "U+0622": "U+0627 U+0653"},
       "as_text": "- : = . ( ) and U+2190 stay text in the card font",
       "naskh_kinds": ["letter_tiles", "segmented_rows"],
-      "naskh_kinds_note": "the book prints its uthmani letter tiles and syllable rows in the heavy card Naskh, not the Mushaf hand (pp. 27, 39, 80, checked 2026-12-08)"
+      "naskh_kinds_note": "the book prints its uthmani letter tiles and syllable rows in the heavy card Naskh, not the Mushaf hand (pp. 27, 39, 80, checked 2026-12-08)",
+      "naskh_last_page": 76,
+      "naskh_last_page_note": "from unit 6 (p. 77, tarteel rules) the tiles hold Mushaf words printed in the Mushaf hand (pp. 77, 78, 83, 86, checked 2026-12-08)"
     }
   },
   "colours": {

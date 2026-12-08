@@ -202,7 +202,8 @@
    "options": {
     "cols": "5",
     "colors": "sky",
-    "inkmarks": "red"
+    "inkmarks": "red",
+    "plainletters": "ink"
    },
    "cards": [
     {
@@ -223,7 +224,7 @@
       [5, "mark", "red"],
       [6, "base", "ink"],
       [7, "mark", "red"],
-      [8, "base", "red"],
+      [8, "base", "ink"],
       [9, "base", "ink"],
       [10, "mark", "red"]
      ]
@@ -243,7 +244,7 @@
       [2, "base", "ink"],
       [3, "mark", "red"],
       [4, "mark", "red"],
-      [5, "base", "red"],
+      [5, "base", "ink"],
       [6, "base", "ink"],
       [7, "mark", "red"]
      ]
@@ -269,7 +270,7 @@
       [8, "mark", "red"],
       [9, "base", "ink"],
       [10, "mark", "red"],
-      [11, "base", "red"],
+      [11, "base", "ink"],
       [12, "base", "ink"],
       [13, "mark", "red"]
      ]
@@ -295,7 +296,7 @@
       [9, "mark", "red"],
       [10, "base", "ink"],
       [11, "mark", "red"],
-      [12, "base", "red"],
+      [12, "base", "ink"],
       [13, "mark", "red"],
       [14, "base", "ink"],
       [15, "mark", "red"]
@@ -317,7 +318,7 @@
       [3, "mark", "red"],
       [5, "base", "ink"],
       [6, "mark", "red"],
-      [7, "base", "red"],
+      [7, "base", "ink"],
       [8, "mark", "red"],
       [9, "base", "ink"],
       [10, "mark", "red"],
@@ -552,7 +553,8 @@
    "options": {
     "cols": "5",
     "colors": "pink",
-    "inkmarks": "red"
+    "inkmarks": "red",
+    "plainletters": "ink"
    },
    "cards": [
     {
@@ -570,8 +572,8 @@
       [2, "base", "ink"],
       [3, "mark", "red"],
       [4, "mark", "red"],
-      [5, "base", "red"],
-      [6, "base", "red"],
+      [5, "base", "ink"],
+      [6, "base", "ink"],
       [7, "mark", "red"],
       [8, "mark", "red"],
       [9, "base", "ink"],
@@ -594,8 +596,8 @@
       [2, "mark", "red"],
       [3, "base", "ink"],
       [4, "mark", "red"],
-      [5, "base", "red"],
-      [6, "base", "red"],
+      [5, "base", "ink"],
+      [6, "base", "ink"],
       [7, "mark", "red"],
       [8, "mark", "red"],
       [9, "base", "ink"],
@@ -614,8 +616,8 @@
      "colours": [
       [0, "base", "ink"],
       [1, "mark", "red"],
-      [2, "base", "red"],
-      [3, "base", "red"],
+      [2, "base", "ink"],
+      [3, "base", "ink"],
       [4, "mark", "red"],
       [5, "mark", "red"]
      ]
@@ -632,8 +634,8 @@
      "colours": [
       [0, "base", "ink"],
       [1, "mark", "red"],
-      [2, "base", "red"],
-      [3, "base", "red"],
+      [2, "base", "ink"],
+      [3, "base", "ink"],
       [4, "mark", "red"],
       [5, "mark", "red"],
       [6, "base", "ink"],
@@ -652,8 +654,8 @@
      "colours": [
       [0, "base", "ink"],
       [1, "mark", "red"],
-      [2, "base", "red"],
-      [3, "base", "red"],
+      [2, "base", "ink"],
+      [3, "base", "ink"],
       [4, "mark", "red"],
       [5, "base", "ink"],
       [6, "mark", "red"],
@@ -865,7 +867,8 @@
    "kind": "letter_tiles",
    "options": {
     "cols": "7",
-    "colors": "salmon"
+    "colors": "salmon",
+    "plainletters": "ink"
    },
    "cards": [
     {
@@ -879,9 +882,9 @@
      "pill": "salmon",
      "colours": [
       [0, "base", "ink"],
-      [1, "base", "red"],
+      [1, "base", "ink"],
       [2, "mark", "red"],
-      [3, "base", "red"],
+      [3, "base", "ink"],
       [4, "mark", "red"]
      ]
     },
@@ -896,11 +899,11 @@
      "pill": "salmon",
      "colours": [
       [0, "base", "ink"],
-      [1, "base", "red"],
+      [1, "base", "ink"],
       [2, "mark", "red"],
-      [3, "base", "red"],
+      [3, "base", "ink"],
       [4, "mark", "red"],
-      [5, "base", "red"],
+      [5, "base", "ink"],
       [6, "mark", "red"]
      ]
     },
@@ -915,9 +918,9 @@
      "pill": "salmon",
      "colours": [
       [0, "base", "ink"],
-      [1, "base", "red"],
+      [1, "base", "ink"],
       [2, "mark", "red"],
-      [3, "base", "red"],
+      [3, "base", "ink"],
       [4, "mark", "red"],
       [5, "base", "ink"]
      ]
@@ -933,9 +936,9 @@
      "pill": "salmon",
      "colours": [
       [0, "base", "ink"],
-      [1, "base", "red"],
+      [1, "base", "ink"],
       [2, "mark", "red"],
-      [3, "base", "red"],
+      [3, "base", "ink"],
       [4, "mark", "red"]
      ]
     },
@@ -950,7 +953,7 @@
      "pill": "salmon",
      "colours": [
       [0, "base", "ink"],
-      [1, "base", "red"],
+      [1, "base", "ink"],
       [2, "mark", "red"]
      ]
     },
@@ -965,7 +968,7 @@
      "pill": "salmon",
      "colours": [
       [0, "base", "ink"],
-      [1, "base", "red"],
+      [1, "base", "ink"],
       [2, "mark", "red"]
      ]
     },
@@ -979,7 +982,7 @@
      "text": "قٓ",
      "pill": "salmon",
      "colours": [
-      [0, "base", "red"],
+      [0, "base", "ink"],
       [1, "mark", "red"]
      ]
     }
@@ -990,7 +993,8 @@
    "options": {
     "cols": "2",
     "colors": "lime,lime",
-    "inkmarks": "red"
+    "inkmarks": "red",
+    "plainletters": "ink"
    },
    "cards": [
     {
@@ -1003,13 +1007,13 @@
      "text": "كٓهيعٓصٓ ۝١ ذِكۡرُ رَحۡمَتِ رَبِّكَ عَبۡدَهُۥ زَكَرِيَّا",
      "pill": "lime",
      "colours": [
-      [0, "base", "red"],
+      [0, "base", "ink"],
       [1, "mark", "red"],
       [2, "base", "ink"],
       [3, "base", "ink"],
-      [4, "base", "red"],
+      [4, "base", "ink"],
       [5, "mark", "red"],
-      [6, "base", "red"],
+      [6, "base", "ink"],
       [7, "mark", "red"],
       [9, "base", "ink"],
       [10, "base", "ink"],
@@ -1066,15 +1070,15 @@
      "pill": "lime",
      "colours": [
       [0, "base", "ink"],
-      [1, "base", "red"],
+      [1, "base", "ink"],
       [2, "mark", "red"],
       [4, "base", "ink"],
       [5, "base", "ink"],
-      [7, "base", "red"],
+      [7, "base", "ink"],
       [8, "mark", "red"],
-      [9, "base", "red"],
+      [9, "base", "ink"],
       [10, "mark", "red"],
-      [11, "base", "red"],
+      [11, "base", "ink"],
       [12, "mark", "red"],
       [14, "base", "ink"],
       [15, "base", "ink"],
@@ -1115,7 +1119,7 @@
      "pill": "lime",
      "colours": [
       [0, "base", "ink"],
-      [1, "base", "red"],
+      [1, "base", "ink"],
       [2, "mark", "red"],
       [3, "base", "ink"],
       [4, "mark", "red"],
@@ -1165,7 +1169,7 @@
      "text": "صٓۚ وَٱلۡقُرۡءَانِ ذِى ٱلذِّكۡرِ",
      "pill": "lime",
      "colours": [
-      [0, "base", "red"],
+      [0, "base", "ink"],
       [1, "mark", "red"],
       [2, "mark", "red"],
       [4, "base", "ink"],

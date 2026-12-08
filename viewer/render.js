@@ -34,7 +34,17 @@
   function pieces(card, from, to, lineBreak) {
     const chars = Array.from(card.text);
     const colour = {};
-    for (const [i, , c] of card.colours || []) colour[i] = c;
+    const kind = {};
+    for (const [i, k, c] of card.colours || []) {
+      colour[i] = c;
+      kind[i] = k;
+    }
+    // A kashida after a letter's marks still lengthens the letter, not a mark.
+    const letterColour = (i) => {
+      let j = i;
+      while (j > 0 && kind[j] === "mark") j--;
+      return colour[j];
+    };
     const { before, after } = insertions(card);
     const out = [];
     for (let i = from; i < to; i++) {
@@ -43,7 +53,7 @@
       const near = own || colour[i + 1] || colour[i - 1] || "ink";
       for (let k = 0; k < (before[i] || 0); k++) out.push([TATWEEL, near]);
       out.push([i === lineBreak ? "\n" : chars[i], own]);
-      for (let k = 0; k < (after[i] || 0); k++) out.push([TATWEEL, colour[i] || near]);
+      for (let k = 0; k < (after[i] || 0); k++) out.push([TATWEEL, letterColour(i) || near]);
     }
     return out;
   }
@@ -294,13 +304,23 @@
     const chars = [];
     const colours = [];
     let current = "ink";
-    for (const [ch, c] of list) {
+    // The madda of a plain آ takes the colour of the harakat beside it: the
+    // book prints a black alif with a red madda where the harakat are red.
+    const markColour = (n) => {
+      for (const k of [n - 1, n + 1, n - 2, n + 2]) {
+        const e = list[k];
+        if (e && /\p{Mn}/u.test(e[0]) && e[1]) return e[1];
+      }
+      return null;
+    };
+    list.forEach(([ch, c], n) => {
       current = c || current;
       for (const d of DISPLAY_MAP[ch] || ch) {
         chars.push(d);
-        colours.push(current);
+        const madda = ch === "آ" && d === "ٓ" && current === "ink";
+        colours.push((madda && markColour(n)) || current);
       }
-    }
+    });
     const frag = document.createDocumentFragment();
     let i = 0;
     while (i < chars.length) {
@@ -332,8 +352,10 @@
     box.lang = "ar";
     const length = Array.from(card.text).length;
     const lineBreak = bracketBreak(card, kind);
-    const naskhKinds = ((style.roles || {}).quran || {}).naskh_kinds || [];
-    const drawn = Boolean(quran) && card.script === "uthmani" && !naskhKinds.includes(kind);
+    const role = (style.roles || {}).quran || {};
+    const page = parseInt(card.id.slice(1, 4), 10);
+    const naskh = (role.naskh_kinds || []).includes(kind) && page <= (role.naskh_last_page || Infinity);
+    const drawn = Boolean(quran) && card.script === "uthmani" && !naskh;
     const draw = drawn ? (list) => quranRun(list, style) : (list) => layered(list, style);
     if (drawn) {
       box.classList.add("nb-quran");
@@ -396,6 +418,37 @@
     return li;
   }
 
+  // Header values keep seed/book's markup: [red] {blue} <purple> ~green~.
+  // A value is a string or {text, number, forms}; forms are the joining forms
+  // the book prints with a kashida, at code-point offsets of the raw text.
+  const HEADER_BRACKETS = { "[": ["]", "red"], "{": ["}", "blue"], "<": [">", "purple"], "~": ["~", "green"] };
+
+  function headerRuns(value, style) {
+    const v = typeof value === "string" ? { text: value } : value;
+    const chars = Array.from(v.text);
+    const after = new Set();
+    for (const f of v.forms || []) if (f.form === "initial" || f.form === "medial") after.add(f.end - 1);
+    const runs = [];
+    let colour = "inherit";
+    let close = null;
+    const push = (s, c) => {
+      if (runs.length && runs[runs.length - 1][1] === c) runs[runs.length - 1][0] += s;
+      else runs.push([s, c]);
+    };
+    if (v.number) push(v.number + TATWEEL + " ", "inherit");
+    chars.forEach((ch, i) => {
+      if (close && ch === close) {
+        colour = "inherit";
+        close = null;
+      } else if (!close && HEADER_BRACKETS[ch]) {
+        [close, colour] = HEADER_BRACKETS[ch];
+      } else {
+        push(ch + (after.has(i) ? TATWEEL : ""), colour);
+      }
+    });
+    return colourRuns(runs, style);
+  }
+
   function renderPage(page, style) {
     const article = document.createElement("article");
     article.className = "nb-page";
@@ -403,8 +456,15 @@
     const h = page.header || {};
     const title = document.createElement("h2");
     title.className = "nb-title";
-    title.textContent = [h.title, h.subtitle].filter(Boolean).join(" - ") || "صفحة " + page.page;
+    if (h.title) title.appendChild(headerRuns(h.title, style));
+    else title.textContent = "صفحة " + page.page;
     article.appendChild(title);
+    if (h.subtitle) {
+      const sub = document.createElement("p");
+      sub.className = "nb-subtitle";
+      sub.appendChild(headerRuns(h.subtitle, style));
+      article.appendChild(sub);
+    }
     page.sections.forEach((section, n) => {
       const sec = document.createElement("section");
       sec.className = "nb-section nb-kind-" + section.kind;
@@ -433,6 +493,13 @@
       }
       article.appendChild(sec);
     });
+    if (h.note) {
+      // The book prints the note to teachers and parents at the page foot.
+      const note = document.createElement("p");
+      note.className = "nb-note";
+      note.appendChild(headerRuns(h.note, style));
+      article.appendChild(note);
+    }
     return article;
   }
 

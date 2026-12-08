@@ -177,6 +177,17 @@ def test_section_options(pages, src):
     # recolour=green:red@1: only the first column of the p89 table turns red.
     assert find_card(pages, "p089-r02-i1")["colours"][0][2] == "red"
     assert "green" in {c[2] for c in find_card(pages, "p089-r02-i2")["colours"]}
+    # plainletters=ink: letters turn black, harakat and the small waw stay red;
+    # with @columns the label column keeps its red.
+    card = find_card(pages, "p084-r05-i1")
+    letters = {(card["text"][i], c) for i, k, c in card["colours"] if k == "base"}
+    assert {c for ch, c in letters if ch != "ۥ"} == {"ink"}, letters
+    assert ("ۥ", "red") in letters
+    assert "red" in {c for _, k, c in card["colours"] if k == "mark"}
+    assert find_card(pages, "p080-r02-i1")["colours"][0][2] == "red"
+    # tileform=initial: the one-letter tiles of p27 take an initial form.
+    assert find_card(pages, "p027-r01-i1")["forms"][0]["form"] == "initial"
+    assert "forms" not in find_card(pages, "p027-r02-i1")
 
 
 def test_dropped_letter(pages, src):

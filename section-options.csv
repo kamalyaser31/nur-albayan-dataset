@@ -130,3 +130,52 @@ page,section,option,value,reason,reviewer,date
 90,1,recolour,green:red,table headings printed red (image p91),Kamal,2026-12-08
 91,2,recolour,green:red,table headings printed red (image p92),Kamal,2026-12-08
 92,10,recolour,green:orange,rule beside the box printed orange (image p93),Kamal,2026-12-08
+27,1,tileform,initial,one-letter tiles print with a kashida (image p28),agent,2026-12-08
+65,1,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p66),agent,2026-12-08
+67,2,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p68),agent,2026-12-08
+68,1,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p69),agent,2026-12-08
+73,1,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p74),agent,2026-12-08
+76,1,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p77),agent,2026-12-08
+77,2,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p78),agent,2026-12-08
+77,4,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p78),agent,2026-12-08
+77,6,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p78),agent,2026-12-08
+77,8,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p78),agent,2026-12-08
+78,2,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p79),agent,2026-12-08
+78,4,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p79),agent,2026-12-08
+78,6,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p79),agent,2026-12-08
+78,7,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p79),agent,2026-12-08
+79,1,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p80),agent,2026-12-08
+79,2,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p80),agent,2026-12-08
+79,3,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p80),agent,2026-12-08
+79,4,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p80),agent,2026-12-08
+79,5,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p80),agent,2026-12-08
+81,2,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p82),agent,2026-12-08
+81,6,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p82),agent,2026-12-08
+81,8,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p82),agent,2026-12-08
+82,1,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p83),agent,2026-12-08
+82,2,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p83),agent,2026-12-08
+82,3,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p83),agent,2026-12-08
+82,4,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p83),agent,2026-12-08
+82,5,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p83),agent,2026-12-08
+83,2,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p84),agent,2026-12-08
+83,4,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p84),agent,2026-12-08
+83,6,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p84),agent,2026-12-08
+83,8,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p84),agent,2026-12-08
+85,2,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p86),agent,2026-12-08
+85,4,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p86),agent,2026-12-08
+85,6,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p86),agent,2026-12-08
+86,2,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p87),agent,2026-12-08
+86,4,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p87),agent,2026-12-08
+86,6,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p87),agent,2026-12-08
+86,8,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p87),agent,2026-12-08
+86,10,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p87),agent,2026-12-08
+87,1,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p88),agent,2026-12-08
+80,2,plainletters,"ink@2,4",example cells print black letters; label cells keep their colour (image p81),agent,2026-12-08
+80,4,plainletters,"ink@2,3,4",example cells print black letters; label cells keep their colour (image p81),agent,2026-12-08
+80,6,plainletters,"ink@2,3,4,5",example cells print black letters; label cells keep their colour (image p81),agent,2026-12-08
+81,4,plainletters,"ink@2,3,4,5",example cells print black letters; label cells keep their colour (image p82),agent,2026-12-08
+81,4,recolour,green:red@1,label letters print red on a pink cell (image p82),agent,2026-12-08
+89,2,plainletters,ink@2,Mushaf column prints black letters (image p90),agent,2026-12-08
+72,1,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p73),agent,2026-12-08
+84,1,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p85),agent,2026-12-08
+88,1,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p89),agent,2026-12-08

@@ -15,7 +15,8 @@
    "options": {
     "cols": "2",
     "colors": "pink,pink,pink,sky,sky,sky,lime,lime",
-    "inkmarks": "red"
+    "inkmarks": "red",
+    "plainletters": "ink"
    },
    "cards": [
     {
@@ -52,24 +53,24 @@
       [23, "mark", "red"],
       [24, "base", "ink"],
       [25, "mark", "red"],
-      [26, "base", "red"],
+      [26, "base", "ink"],
       [27, "mark", "red"],
       [28, "mark", "red"],
       [30, "base", "ink"],
       [31, "mark", "red"],
       [32, "base", "ink"],
       [33, "mark", "red"],
-      [34, "base", "red"],
+      [34, "base", "ink"],
       [35, "mark", "red"],
       [36, "mark", "red"],
       [38, "base", "ink"],
       [39, "mark", "red"],
       [40, "base", "ink"],
       [41, "mark", "red"],
-      [42, "base", "red"],
+      [42, "base", "ink"],
       [43, "mark", "red"],
       [44, "mark", "red"],
-      [45, "base", "red"]
+      [45, "base", "ink"]
      ]
     },
     {
@@ -84,7 +85,7 @@
      "colours": [
       [0, "base", "ink"],
       [1, "base", "ink"],
-      [2, "base", "red"],
+      [2, "base", "ink"],
       [3, "mark", "red"],
       [4, "mark", "red"],
       [5, "base", "ink"],
@@ -114,10 +115,10 @@
       [32, "mark", "red"],
       [33, "base", "ink"],
       [34, "mark", "red"],
-      [35, "base", "red"],
+      [35, "base", "ink"],
       [36, "mark", "red"],
       [37, "mark", "red"],
-      [38, "base", "red"]
+      [38, "base", "ink"]
      ]
     },
     {
@@ -134,11 +135,11 @@
       [1, "mark", "red"],
       [2, "base", "ink"],
       [3, "mark", "red"],
-      [4, "base", "red"],
+      [4, "base", "ink"],
       [5, "mark", "red"],
       [6, "mark", "red"],
       [8, "base", "ink"],
-      [9, "base", "red"],
+      [9, "base", "ink"],
       [10, "mark", "red"],
       [11, "mark", "red"],
       [12, "base", "ink"],
@@ -170,7 +171,7 @@
       [41, "base", "ink"],
       [43, "base", "ink"],
       [44, "mark", "red"],
-      [45, "base", "red"],
+      [45, "base", "ink"],
       [46, "mark", "red"],
       [47, "mark", "red"]
      ]
@@ -196,10 +197,10 @@
       [9, "mark", "red"],
       [10, "base", "ink"],
       [11, "mark", "red"],
-      [12, "base", "red"],
+      [12, "base", "ink"],
       [13, "mark", "red"],
       [14, "mark", "red"],
-      [15, "base", "red"],
+      [15, "base", "ink"],
       [17, "base", "ink"],
       [18, "mark", "red"],
       [19, "base", "ink"],
@@ -238,7 +239,7 @@
       [8, "mark", "red"],
       [10, "base", "ink"],
       [11, "mark", "red"],
-      [12, "base", "red"],
+      [12, "base", "ink"],
       [13, "mark", "red"],
       [14, "mark", "red"],
       [16, "base", "ink"],
@@ -248,15 +249,15 @@
       [20, "base", "ink"],
       [21, "mark", "red"],
       [23, "base", "ink"],
-      [24, "base", "red"],
-      [25, "base", "red"],
+      [24, "base", "ink"],
+      [25, "base", "ink"],
       [26, "mark", "red"],
       [27, "mark", "red"],
       [28, "base", "ink"],
       [29, "mark", "red"],
       [31, "base", "ink"],
       [32, "mark", "red"],
-      [33, "base", "red"],
+      [33, "base", "ink"],
       [34, "mark", "red"],
       [35, "mark", "red"]
      ]
@@ -275,7 +276,7 @@
       [1, "mark", "red"],
       [2, "base", "ink"],
       [3, "mark", "red"],
-      [4, "base", "red"],
+      [4, "base", "ink"],
       [5, "mark", "red"],
       [6, "mark", "red"],
       [7, "base", "ink"],
@@ -313,10 +314,10 @@
       [43, "mark", "red"],
       [44, "base", "ink"],
       [45, "mark", "red"],
-      [46, "base", "red"],
+      [46, "base", "ink"],
       [47, "mark", "red"],
       [48, "mark", "red"],
-      [49, "base", "red"]
+      [49, "base", "ink"]
      ]
     },
     {
@@ -362,10 +363,10 @@
       [31, "mark", "red"],
       [33, "base", "ink"],
       [34, "mark", "red"],
-      [35, "base", "red"],
+      [35, "base", "ink"],
       [36, "mark", "red"],
       [37, "mark", "red"],
-      [38, "base", "red"],
+      [38, "base", "ink"],
       [40, "base", "ink"],
       [41, "mark", "red"],
       [42, "base", "ink"],
@@ -376,7 +377,7 @@
       [48, "mark", "red"],
       [49, "base", "ink"],
       [50, "mark", "red"],
-      [51, "base", "red"],
+      [51, "base", "ink"],
       [52, "mark", "red"],
       [53, "mark", "red"],
       [54, "base", "ink"],
@@ -402,7 +403,7 @@
       [3, "mark", "red"],
       [4, "base", "ink"],
       [5, "mark", "red"],
-      [6, "base", "red"],
+      [6, "base", "ink"],
       [7, "mark", "red"],
       [8, "mark", "red"],
       [9, "base", "ink"],
@@ -418,16 +419,16 @@
       [20, "mark", "red"],
       [22, "base", "ink"],
       [23, "mark", "red"],
-      [24, "base", "red"],
+      [24, "base", "ink"],
       [25, "mark", "red"],
       [26, "mark", "red"],
-      [27, "base", "red"],
+      [27, "base", "ink"],
       [29, "base", "ink"],
       [30, "mark", "red"],
-      [31, "base", "red"],
+      [31, "base", "ink"],
       [32, "mark", "red"],
       [33, "mark", "red"],
-      [34, "base", "red"]
+      [34, "base", "ink"]
      ]
     },
     {
@@ -481,7 +482,7 @@
       [42, "mark", "red"],
       [43, "base", "ink"],
       [44, "mark", "red"],
-      [45, "base", "red"],
+      [45, "base", "ink"],
       [46, "mark", "red"],
       [47, "mark", "red"]
      ]
@@ -500,7 +501,7 @@
       [1, "mark", "red"],
       [2, "base", "ink"],
       [3, "mark", "red"],
-      [4, "base", "red"],
+      [4, "base", "ink"],
       [5, "mark", "red"],
       [6, "mark", "red"],
       [7, "base", "ink"],
@@ -521,17 +522,17 @@
       [25, "mark", "red"],
       [26, "base", "ink"],
       [27, "mark", "red"],
-      [28, "base", "red"],
+      [28, "base", "ink"],
       [29, "mark", "red"],
       [30, "mark", "red"],
       [31, "base", "ink"],
       [32, "mark", "red"],
       [34, "base", "ink"],
       [35, "mark", "red"],
-      [36, "base", "red"],
+      [36, "base", "ink"],
       [37, "mark", "red"],
       [38, "mark", "red"],
-      [39, "base", "red"]
+      [39, "base", "ink"]
      ]
     },
     {
@@ -548,7 +549,7 @@
       [1, "mark", "red"],
       [2, "base", "ink"],
       [3, "mark", "red"],
-      [4, "base", "red"],
+      [4, "base", "ink"],
       [5, "mark", "red"],
       [6, "mark", "red"],
       [7, "base", "ink"],
@@ -566,7 +567,7 @@
       [21, "mark", "red"],
       [22, "base", "ink"],
       [23, "mark", "red"],
-      [24, "base", "red"],
+      [24, "base", "ink"],
       [25, "mark", "red"],
       [26, "mark", "red"],
       [28, "base", "ink"],
@@ -628,7 +629,7 @@
       [43, "mark", "red"],
       [45, "base", "ink"],
       [46, "mark", "red"],
-      [47, "base", "red"],
+      [47, "base", "ink"],
       [48, "mark", "red"],
       [49, "mark", "red"]
      ]
@@ -653,7 +654,7 @@
       [7, "base", "ink"],
       [8, "mark", "red"],
       [10, "base", "ink"],
-      [11, "base", "red"],
+      [11, "base", "ink"],
       [12, "mark", "red"],
       [13, "mark", "red"],
       [14, "base", "ink"],
@@ -681,7 +682,7 @@
       [38, "mark", "red"],
       [40, "base", "ink"],
       [41, "mark", "red"],
-      [42, "base", "red"],
+      [42, "base", "ink"],
       [43, "mark", "red"],
       [44, "mark", "red"]
      ]
@@ -719,10 +720,10 @@
       [22, "mark", "red"],
       [24, "base", "ink"],
       [25, "mark", "red"],
-      [26, "base", "red"],
+      [26, "base", "ink"],
       [27, "mark", "red"],
       [28, "mark", "red"],
-      [29, "base", "red"]
+      [29, "base", "ink"]
      ]
     },
     {
@@ -753,7 +754,7 @@
       [16, "mark", "red"],
       [17, "base", "ink"],
       [18, "mark", "red"],
-      [19, "base", "red"],
+      [19, "base", "ink"],
       [20, "mark", "red"],
       [21, "mark", "red"],
       [22, "base", "ink"],
@@ -762,7 +763,7 @@
       [26, "mark", "red"],
       [27, "base", "ink"],
       [28, "mark", "red"],
-      [29, "base", "red"],
+      [29, "base", "ink"],
       [30, "mark", "red"],
       [31, "mark", "red"],
       [33, "base", "ink"],
@@ -788,14 +789,14 @@
       [1, "mark", "red"],
       [2, "base", "ink"],
       [3, "mark", "red"],
-      [4, "base", "red"],
+      [4, "base", "ink"],
       [5, "mark", "red"],
       [6, "mark", "red"],
       [7, "base", "ink"],
       [8, "mark", "red"],
       [10, "base", "ink"],
       [11, "mark", "red"],
-      [12, "base", "red"],
+      [12, "base", "ink"],
       [13, "mark", "red"],
       [14, "mark", "red"],
       [15, "base", "ink"],
@@ -822,10 +823,10 @@
       [38, "base", "red"],
       [40, "base", "ink"],
       [41, "mark", "red"],
-      [42, "base", "red"],
+      [42, "base", "ink"],
       [43, "mark", "red"],
       [44, "mark", "red"],
-      [45, "base", "red"]
+      [45, "base", "ink"]
      ]
     }
    ]
