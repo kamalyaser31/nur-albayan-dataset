@@ -2,7 +2,7 @@
   "about": "Fonts for showing the cards as the book prints them. book_font is what the 5th edition appears to use, matched by eye against the 1914px scan (2026-12-08); free_font is the open font shipped in this folder and used when book_font is not installed.",
   "roles": {
     "card": {
-      "use": "every card: letters, syllables, words, sentences, stories, rule text and the Qur'anic examples (the book sets them in the same Naskh, with Uthmani marks)",
+      "use": "every card except the Qur'anic examples (role quran): letters, syllables, words, sentences, stories and rule text",
       "book_font": "Simplified Arabic",
       "book_weight": 700,
       "book_font_license": "Monotype, ships with Windows; not redistributable, so not in this folder",
@@ -19,13 +19,17 @@
       "free_weight": 400,
       "free_license": "OFL-lalezar.txt"
     },
-    "uthmani_option": {
-      "use": "optional Mushaf look for cards whose script is uthmani; the book itself does not use it",
-      "choices": [
-        {"font": "Amiri Quran", "file": "AmiriQuran-Regular.ttf", "license": "OFL-amiriquran.txt"},
-        {"font": "Scheherazade New", "file": "ScheherazadeNew-Regular.ttf", "license": "OFL-scheherazadenew.txt"}
-      ],
-      "rejected": "KFGQPC Uthmanic Script HAFS: lacks U+08F0-08F2 (open tanween) that the dataset uses, because it expects the King Fahd Complex text encoding"
+    "quran": {
+      "use": "cards whose script is uthmani: the Qur'anic examples, which the book sets in the Madinah Mushaf hand",
+      "font": "KFGQPC Uthmanic Hafs v3.0",
+      "file": "UthmanicHafs-v-3.0.ttf",
+      "source": "pip package quran-text 0.1.0, quran_text_data/UthmanicHafs-v-3.0.ttf",
+      "license": "King Fahd Glorious Quran Printing Complex terms, not OFL",
+      "drawing": "viewer/render.js shapes each word with harfbuzzjs 0.10.3 (cluster level 2) and draws every glyph as an SVG path in its character's colour; calt/liga/rlig are switched off on a ligature component coloured apart from its ligature",
+      "display_map": {"U+06DF": "U+0652", "U+0622": "U+0627 U+0653"},
+      "as_text": "- : = . ( ) and U+2190 stay text in the card font",
+      "naskh_kinds": ["letter_tiles", "segmented_rows"],
+      "naskh_kinds_note": "the book prints its uthmani letter tiles and syllable rows in the heavy card Naskh, not the Mushaf hand (pp. 27, 39, 80, checked 2026-12-08)"
     }
   },
   "colours": {

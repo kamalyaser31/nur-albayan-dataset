@@ -5,8 +5,6 @@
   --card-font: "Simplified Arabic", "Nur Naskh", serif;
 }
 body.free-font { --card-font: "Nur Naskh", serif; }
-body.uthmani-amiri { --uthmani-font: "Nur Amiri Quran", "Nur Naskh", serif; }
-body.uthmani-scheherazade { --uthmani-font: "Nur Scheherazade", "Nur Naskh", serif; }
 
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: system-ui, "Segoe UI", sans-serif; }
 header.bar { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center;
@@ -34,7 +32,14 @@ main { max-width: 1100px; margin: 0 auto; padding: 16px; }
   min-height: 1.9em; padding: 10px 14px 18px; border-radius: 18px; background: #fff;
   border: 2px solid var(--line, #8c8c8c); box-shadow: inset 0 0 14px var(--fill, #f4f4f2);
   font-family: var(--card-font); font-weight: 700; font-size: 44px; line-height: 1.8; text-align: center; }
-.nb-card.nb-uthmani { font-family: var(--uthmani-font, var(--card-font)); }
+/* Qur'anic cards: each word is an SVG drawn by render.js in the Mushaf font;
+   the spaces between words take that font's width (Nur Hafs Space). */
+.nb-quran { font-family: "Nur Hafs Space", var(--card-font); }
+.nb-qw { display: inline-block; overflow: visible; }
+/* The book sets its Qur'anic example sentences to fill the card: text about 0.81
+   of the card width on p43 against 0.46 here at the Naskh size (measured
+   2026-12-08), hence 1.75; fitRows then shrinks any row that overflows. */
+.nb-sentences .nb-quran { font-size: 1.75em; }
 .nb-card.nb-plain { border-color: transparent; box-shadow: none; background: transparent; }
 .nb-letter_tiles { font-size: 58px; }
 .nb-word_rows, .nb-segmented_rows, .nb-picture_grid { font-size: 50px; }

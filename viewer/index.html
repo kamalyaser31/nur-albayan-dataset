@@ -22,18 +22,14 @@
       <option value="free">الخط الحر (Noto Naskh Arabic)</option>
     </select>
   </label>
-  <label for="uthmani">النص القرآني
-    <select id="uthmani">
-      <option value="book">كما في الكتاب</option>
-      <option value="amiri">خط عثماني: Amiri Quran</option>
-      <option value="scheherazade">خط عثماني: Scheherazade New</option>
-    </select>
-  </label>
   <label for="ids"><input type="checkbox" id="ids"> أرقام البطاقات</label>
 </header>
 <main id="view" tabindex="-1"></main>
 <p id="status" class="sr-only" aria-live="polite"></p>
 <script src="data.js"></script>
+<script src="vendor/hb.js"></script>
+<script src="vendor/hbjs.js"></script>
+<script src="assets.js"></script>
 <script src="render.js"></script>
 <script>
 (function () {
@@ -48,8 +44,7 @@
   function show(i, announce) {
     i = Math.max(0, Math.min(pages.length - 1, i));
     pick.value = String(i);
-    const uthmaniFont = document.getElementById("uthmani").value !== "book";
-    view.replaceChildren(NurBayan.renderPage(pages[i], { ...style, uthmaniFont }));
+    view.replaceChildren(NurBayan.renderPage(pages[i], style));
     document.fonts.ready.then(() => NurBayan.fitRows(view));
     history.replaceState(null, "", "#" + pages[i].page);
     if (announce) {
@@ -64,17 +59,15 @@
     document.body.classList.toggle("free-font", e.target.value === "free");
     show(Number(pick.value), false);
   });
-  document.getElementById("uthmani").addEventListener("change", (e) => {
-    document.body.classList.remove("uthmani-amiri", "uthmani-scheherazade");
-    if (e.target.value !== "book") document.body.classList.add("uthmani-" + e.target.value);
-    show(Number(pick.value), false);
-  });
   document.getElementById("ids").addEventListener("change", (e) =>
     document.body.classList.toggle("show-ids", e.target.checked));
 
   const wanted = Number(location.hash.slice(1));
   const start = pages.findIndex((p) => p.page === wanted);
-  show(start < 0 ? 0 : start, false);
+  NurBayan.init(window.NUR_ASSETS).then((ready) => {
+    if (!ready) status.textContent = "تعذّر تحميل خط المصحف، فالأمثلة القرآنية بالخط العادي";
+    show(start < 0 ? 0 : start, false);
+  });
 })();
 </script>
 </body>

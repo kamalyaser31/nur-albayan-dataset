@@ -1,4 +1,6 @@
-/* Open fonts of this folder; see fonts.json for which role each one plays. */
+/* Open fonts of this folder; see fonts.json for which role each one plays.
+   The Qur'anic cards are drawn in SVG by viewer/render.js from UthmanicHafs-v-3.0.ttf
+   (embedded by scripts/build_viewer.py), so that font has no @font-face here. */
 @font-face {
   font-family: "Nur Naskh";
   src: url("NotoNaskhArabic.ttf") format("truetype");
@@ -8,15 +10,5 @@
 @font-face {
   font-family: "Nur Heading";
   src: url("Lalezar-Regular.ttf") format("truetype");
-  font-display: swap;
-}
-@font-face {
-  font-family: "Nur Amiri Quran";
-  src: url("AmiriQuran-Regular.ttf") format("truetype");
-  font-display: swap;
-}
-@font-face {
-  font-family: "Nur Scheherazade";
-  src: url("ScheherazadeNew-Regular.ttf") format("truetype");
   font-display: swap;
 }
