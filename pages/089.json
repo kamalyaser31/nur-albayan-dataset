@@ -16,7 +16,8 @@
    "options": {
     "cols": "3",
     "colors": "lavender",
-    "drill": "no"
+    "drill": "no",
+    "recolour": "green:red"
    },
    "cards": [
     {
@@ -29,19 +30,19 @@
      "text": "علامات التشكيل",
      "pill": "lavender",
      "colours": [
-      [0, "base", "green"],
-      [1, "base", "green"],
-      [2, "base", "green"],
-      [3, "base", "green"],
-      [4, "base", "green"],
-      [5, "base", "green"],
-      [7, "base", "green"],
-      [8, "base", "green"],
-      [9, "base", "green"],
-      [10, "base", "green"],
-      [11, "base", "green"],
-      [12, "base", "green"],
-      [13, "base", "green"]
+      [0, "base", "red"],
+      [1, "base", "red"],
+      [2, "base", "red"],
+      [3, "base", "red"],
+      [4, "base", "red"],
+      [5, "base", "red"],
+      [7, "base", "red"],
+      [8, "base", "red"],
+      [9, "base", "red"],
+      [10, "base", "red"],
+      [11, "base", "red"],
+      [12, "base", "red"],
+      [13, "base", "red"]
      ]
     },
     {
@@ -54,18 +55,18 @@
      "text": "الرسم القرآنى",
      "pill": "lavender",
      "colours": [
-      [0, "base", "green"],
-      [1, "base", "green"],
-      [2, "base", "green"],
-      [3, "base", "green"],
-      [4, "base", "green"],
-      [6, "base", "green"],
-      [7, "base", "green"],
-      [8, "base", "green"],
-      [9, "base", "green"],
-      [10, "base", "green"],
-      [11, "base", "green"],
-      [12, "base", "green"]
+      [0, "base", "red"],
+      [1, "base", "red"],
+      [2, "base", "red"],
+      [3, "base", "red"],
+      [4, "base", "red"],
+      [6, "base", "red"],
+      [7, "base", "red"],
+      [8, "base", "red"],
+      [9, "base", "red"],
+      [10, "base", "red"],
+      [11, "base", "red"],
+      [12, "base", "red"]
      ]
     },
     {
@@ -78,19 +79,19 @@
      "text": "الرسم الإملائى",
      "pill": "lavender",
      "colours": [
-      [0, "base", "green"],
-      [1, "base", "green"],
-      [2, "base", "green"],
-      [3, "base", "green"],
-      [4, "base", "green"],
-      [6, "base", "green"],
-      [7, "base", "green"],
-      [8, "base", "green"],
-      [9, "base", "green"],
-      [10, "base", "green"],
-      [11, "base", "green"],
-      [12, "base", "green"],
-      [13, "base", "green"]
+      [0, "base", "red"],
+      [1, "base", "red"],
+      [2, "base", "red"],
+      [3, "base", "red"],
+      [4, "base", "red"],
+      [6, "base", "red"],
+      [7, "base", "red"],
+      [8, "base", "red"],
+      [9, "base", "red"],
+      [10, "base", "red"],
+      [11, "base", "red"],
+      [12, "base", "red"],
+      [13, "base", "red"]
      ]
     }
    ]
@@ -101,7 +102,8 @@
     "cols": "3",
     "colcolors": "pink,pink,sky",
     "inkmarks": "red",
-    "inkcol": "3:purple"
+    "inkcol": "3:purple",
+    "recolour": "green:red@1"
    },
    "cards": [
     {
@@ -115,12 +117,12 @@
      "number": "١",
      "pill": "pink",
      "colours": [
-      [0, "base", "green"],
-      [1, "base", "green"],
-      [2, "base", "green"],
-      [3, "base", "green"],
-      [4, "base", "green"],
-      [5, "base", "green"]
+      [0, "base", "red"],
+      [1, "base", "red"],
+      [2, "base", "red"],
+      [3, "base", "red"],
+      [4, "base", "red"],
+      [5, "base", "red"]
      ]
     },
     {
@@ -264,13 +266,13 @@
      "number": "٢",
      "pill": "pink",
      "colours": [
-      [0, "base", "green"],
-      [1, "base", "green"],
-      [2, "base", "green"],
-      [3, "base", "green"],
-      [4, "base", "green"],
-      [5, "base", "green"],
-      [6, "base", "green"]
+      [0, "base", "red"],
+      [1, "base", "red"],
+      [2, "base", "red"],
+      [3, "base", "red"],
+      [4, "base", "red"],
+      [5, "base", "red"],
+      [6, "base", "red"]
      ]
     },
     {
@@ -393,11 +395,11 @@
      "number": "٣",
      "pill": "pink",
      "colours": [
-      [0, "base", "green"],
-      [1, "base", "green"],
-      [2, "base", "green"],
-      [3, "base", "green"],
-      [4, "base", "green"]
+      [0, "base", "red"],
+      [1, "base", "red"],
+      [2, "base", "red"],
+      [3, "base", "red"],
+      [4, "base", "red"]
      ]
     },
     {
@@ -540,14 +542,14 @@
      "number": "٤",
      "pill": "pink",
      "colours": [
-      [0, "base", "green"],
-      [1, "base", "green"],
-      [2, "base", "green"],
-      [4, "base", "green"],
-      [5, "base", "green"],
-      [6, "base", "green"],
-      [7, "base", "green"],
-      [8, "base", "green"]
+      [0, "base", "red"],
+      [1, "base", "red"],
+      [2, "base", "red"],
+      [4, "base", "red"],
+      [5, "base", "red"],
+      [6, "base", "red"],
+      [7, "base", "red"],
+      [8, "base", "red"]
      ]
     },
     {
@@ -686,13 +688,13 @@
      "number": "٥",
      "pill": "pink",
      "colours": [
-      [0, "base", "green"],
-      [1, "base", "green"],
-      [2, "base", "green"],
-      [4, "base", "green"],
-      [5, "base", "green"],
-      [6, "base", "green"],
-      [7, "base", "green"]
+      [0, "base", "red"],
+      [1, "base", "red"],
+      [2, "base", "red"],
+      [4, "base", "red"],
+      [5, "base", "red"],
+      [6, "base", "red"],
+      [7, "base", "red"]
      ]
     },
     {
@@ -850,29 +852,29 @@
      "number": "٦",
      "pill": "pink",
      "colours": [
-      [0, "base", "green"],
-      [1, "base", "green"],
-      [2, "base", "green"],
-      [3, "base", "green"],
-      [4, "base", "green"],
-      [6, "base", "green"],
-      [7, "base", "green"],
-      [8, "base", "green"],
-      [9, "base", "green"],
-      [10, "base", "green"],
-      [11, "base", "green"],
-      [13, "base", "green"],
-      [14, "base", "green"],
-      [15, "base", "green"],
-      [17, "base", "green"],
-      [18, "base", "green"],
-      [19, "base", "green"],
-      [20, "base", "green"],
-      [22, "base", "green"],
-      [23, "base", "green"],
-      [24, "base", "green"],
-      [25, "base", "green"],
-      [26, "base", "green"]
+      [0, "base", "red"],
+      [1, "base", "red"],
+      [2, "base", "red"],
+      [3, "base", "red"],
+      [4, "base", "red"],
+      [6, "base", "red"],
+      [7, "base", "red"],
+      [8, "base", "red"],
+      [9, "base", "red"],
+      [10, "base", "red"],
+      [11, "base", "red"],
+      [13, "base", "red"],
+      [14, "base", "red"],
+      [15, "base", "red"],
+      [17, "base", "red"],
+      [18, "base", "red"],
+      [19, "base", "red"],
+      [20, "base", "red"],
+      [22, "base", "red"],
+      [23, "base", "red"],
+      [24, "base", "red"],
+      [25, "base", "red"],
+      [26, "base", "red"]
      ]
     },
     {
@@ -990,13 +992,13 @@
      "number": "٧",
      "pill": "pink",
      "colours": [
-      [0, "base", "green"],
-      [1, "base", "green"],
-      [2, "base", "green"],
-      [4, "base", "green"],
-      [5, "base", "green"],
-      [6, "base", "green"],
-      [7, "base", "green"]
+      [0, "base", "red"],
+      [1, "base", "red"],
+      [2, "base", "red"],
+      [4, "base", "red"],
+      [5, "base", "red"],
+      [6, "base", "red"],
+      [7, "base", "red"]
      ]
     },
     {

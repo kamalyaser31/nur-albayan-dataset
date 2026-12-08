@@ -174,6 +174,9 @@ def test_section_options(pages, src):
     assert find_card(pages, "p089-r02-i3")["colours"][0][2] == "purple"
     assert find_card(pages, "p094-r04-i1")["colours"][0][2] == "ink"
     assert find_card(pages, "p094-r05-i1")["colours"][0][2] == "purple"
+    # recolour=green:red@1: only the first column of the p89 table turns red.
+    assert find_card(pages, "p089-r02-i1")["colours"][0][2] == "red"
+    assert "green" in {c[2] for c in find_card(pages, "p089-r02-i2")["colours"]}
 
 
 def test_dropped_letter(pages, src):

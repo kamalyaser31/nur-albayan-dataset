@@ -1,0 +1,22 @@
+/* Open fonts of this folder; see fonts.json for which role each one plays. */
+@font-face {
+  font-family: "Nur Naskh";
+  src: url("NotoNaskhArabic.ttf") format("truetype");
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nur Heading";
+  src: url("Lalezar-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nur Amiri Quran";
+  src: url("AmiriQuran-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nur Scheherazade";
+  src: url("ScheherazadeNew-Regular.ttf") format("truetype");
+  font-display: swap;
+}

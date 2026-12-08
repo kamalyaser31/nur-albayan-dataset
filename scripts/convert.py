@@ -373,7 +373,18 @@ def parse_item(src, page_script, section, row, band, stats, problems, where):
         if str(place) in where.split(","):
             ink = colour
 
+    # recolour=<from>:<to>[@<column>]: a role colour seed/book gives that the
+    # book prints otherwise, as the red table headings of pages 89-91.
+    swap, _, column = cfg.get("recolour", "").partition("@")
+    old_colour, _, new_colour = swap.partition(":")
+    if column and int(column) != index % int(cfg.get("cols", 1)) + 1:
+        old_colour = ""
+
     def colour_of(c: Char, kind: str) -> str:
+        colour = book_colour(c, kind)
+        return new_colour if old_colour and colour == old_colour else colour
+
+    def book_colour(c: Char, kind: str) -> str:
         # picture_grid: the letter's forms before the picture word take strip=.
         if strip and c.cell < last_cell:
             return strip[c.cell % len(strip)]

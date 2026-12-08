@@ -125,3 +125,8 @@ page,section,option,value,reason,reviewer,date
 92,9,inkitem,3:purple,ordinary-spelling line printed purple (image p93),Kamal,2026-12-07
 92,10,inkitem,3:purple,ordinary-spelling line printed purple (image p93),Kamal,2026-12-07
 94,1,inkitem,"5,6,7,8:purple",hadith lines printed purple (image p95),Kamal,2026-12-07
+89,1,recolour,green:red,table headings printed red (image p90),Kamal,2026-12-08
+89,2,recolour,green:red@1,sign names printed red (image p90),Kamal,2026-12-08
+90,1,recolour,green:red,table headings printed red (image p91),Kamal,2026-12-08
+91,2,recolour,green:red,table headings printed red (image p92),Kamal,2026-12-08
+92,10,recolour,green:orange,rule beside the box printed orange (image p93),Kamal,2026-12-08

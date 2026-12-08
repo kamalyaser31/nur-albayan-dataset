@@ -113,7 +113,8 @@
    "options": {
     "cols": "2",
     "colors": "lavender",
-    "drill": "no"
+    "drill": "no",
+    "recolour": "green:red"
    },
    "cards": [
     {
@@ -126,18 +127,18 @@
      "text": "الرسم القرآنى",
      "pill": "lavender",
      "colours": [
-      [0, "base", "green"],
-      [1, "base", "green"],
-      [2, "base", "green"],
-      [3, "base", "green"],
-      [4, "base", "green"],
-      [6, "base", "green"],
-      [7, "base", "green"],
-      [8, "base", "green"],
-      [9, "base", "green"],
-      [10, "base", "green"],
-      [11, "base", "green"],
-      [12, "base", "green"]
+      [0, "base", "red"],
+      [1, "base", "red"],
+      [2, "base", "red"],
+      [3, "base", "red"],
+      [4, "base", "red"],
+      [6, "base", "red"],
+      [7, "base", "red"],
+      [8, "base", "red"],
+      [9, "base", "red"],
+      [10, "base", "red"],
+      [11, "base", "red"],
+      [12, "base", "red"]
      ]
     },
     {
@@ -150,19 +151,19 @@
      "text": "الرسم الإملائى",
      "pill": "lavender",
      "colours": [
-      [0, "base", "green"],
-      [1, "base", "green"],
-      [2, "base", "green"],
-      [3, "base", "green"],
-      [4, "base", "green"],
-      [6, "base", "green"],
-      [7, "base", "green"],
-      [8, "base", "green"],
-      [9, "base", "green"],
-      [10, "base", "green"],
-      [11, "base", "green"],
-      [12, "base", "green"],
-      [13, "base", "green"]
+      [0, "base", "red"],
+      [1, "base", "red"],
+      [2, "base", "red"],
+      [3, "base", "red"],
+      [4, "base", "red"],
+      [6, "base", "red"],
+      [7, "base", "red"],
+      [8, "base", "red"],
+      [9, "base", "red"],
+      [10, "base", "red"],
+      [11, "base", "red"],
+      [12, "base", "red"],
+      [13, "base", "red"]
      ]
     }
    ]

@@ -28,15 +28,33 @@
 | [scripts/compare.py](scripts/compare.py) | يكتب `review.csv` و`quran-refs.csv` من الشاهدين دون تغيير نص: `python scripts/compare.py` (المسارات في `config.local.ini` أو `--html` و`--mushaf`)، و`--pages 43-46` لصفحات بعينها |
 | [scripts/compare_html.py](scripts/compare_html.py) | يقارن بطاقات `seed/book` بصفحات `nur-albayan-pages` ويعرض الفروق دون أن يكتب شيئاً |
 | [changes.csv](changes.csv) | كل تصحيح بعد المراجعة: رقم البطاقة، والقديم، والجديد، والسبب، والمراجع، والتاريخ؛ يطبّقه المحوّل ولا يُمسّ `seed/book`. والجديد بطول القديم، أو أقصر منه بحذف حروف فقط، فتبقى الألوان على حروفها |
-| [section-options.csv](section-options.csv) | خيارات أقسام أغفلها `seed/book` وثبتت من صور الكتاب (كالحركات الحمراء `marks=red`، أو حركات الحروف السوداء وحدها `inkmarks=red`، أو لون الحروف غير الملوّنة `ink=blue`، أو تبديل لون الحروف الملوّنة `retint=purple:blue`، أو لون عمود `inkcol=3:purple` أو بطاقات بعينها `inkitem=5,6:purple`، والقيمة `-` تحذف خياراً): الصفحة، ورقم القسم، والخيار، والقيمة، والسبب؛ يطبّقها المحوّل |
+| [section-options.csv](section-options.csv) | خيارات أقسام أغفلها `seed/book` وثبتت من صور الكتاب (كالحركات الحمراء `marks=red`، أو حركات الحروف السوداء وحدها `inkmarks=red`، أو لون الحروف غير الملوّنة `ink=blue`، أو تبديل لون الحروف الملوّنة `retint=purple:blue`، أو تبديل لون نهائي في القسم أو عمود منه `recolour=green:red@1`، أو لون عمود `inkcol=3:purple` أو بطاقات بعينها `inkitem=5,6:purple`، والقيمة `-` تحذف خياراً): الصفحة، ورقم القسم، والخيار، والقيمة، والسبب؛ يطبّقها المحوّل |
 | [colour-changes.csv](colour-changes.csv) | تصحيح لون حرف أو حركة في بطاقة بعينها بعد المراجعة: رقم البطاقة، وموضع المحرف، والقديم، والجديد، والسبب |
 | [scripts/patterns.py](scripts/patterns.py) | نمط ألوان كل قسم في سطر (ألوان الحروف، ولون حركات الحروف السوداء)، لمقابلته بصورة الصفحة |
+| [viewer/index.html](viewer/index.html) | واجهة العرض: بطاقات كل صفحة كما طُبعت، بخطها وألوانها وإطاراتها، تُفتح من القرص مباشرة، ومعها خيار إظهار أرقام البطاقات للمراجعة |
+| [viewer/render.js](viewer/render.js) | مكتبة العرض للمطورين، بلا إطار ولا بناء: `NurBayan.renderCard(card, section, style)` و`NurBayan.renderPage(page, style)` |
+| [scripts/build_viewer.py](scripts/build_viewer.py) | يكتب `viewer/data.js` من `pages/` و`fonts/fonts.json`؛ يُشغَّل بعد كل تحويل |
+| [fonts/](fonts) | الخطوط الحرّة (OFL) ورخصها، و`fonts.json` الذي يذكر لكل دور خط الكتاب وبديله الحر وقيم الألوان والإطارات |
 | [verdicts.csv](verdicts.csv) | حكم المراجع لكل بطاقة رُوجعت (`as_printed` أو `corrected`)، ومنه عمود `verified` في `review.csv` |
 | `checksums.txt` | بصمات ملفات الإصدار (قبل 1.0) |
 
 ## طريقة الاستعمال
 
 حين تُنشر الصفحات يكفي قراءة `pages/NNN.json` بأي لغة برمجة، أو فتح `exports/items.csv` في جدول بيانات. والنص يونيكود عادي؛ فلا يحتاج خطاً بعينه، والأشكال التي كانت تُصنع بالكاشيدة مسجَّلة خاصيةً في البطاقة.
+
+### واجهة العرض
+
+افتح `viewer/index.html` في المتصفح، واختر الصفحة من القائمة أو بزرّي السابقة والتالية. وفيها ثلاثة خيارات:
+
+- **خط البطاقات:** خط الكتاب (Simplified Arabic Bold، وهو على كل Windows)، أو الخط الحر Noto Naskh Arabic لمن لا يملكه.
+- **النص القرآني:** كما في الكتاب، أو بخط عثماني (Amiri Quran أو Scheherazade New) لمن أراد شكل المصحف. والكتاب نفسه لا يستعمل خطاً عثمانياً.
+- **أرقام البطاقات:** تُظهر رقم كل بطاقة ليُذكر عند الإبلاغ عن خطأ.
+
+وبعد كل تحويل يُحدَّث ما تعرضه الواجهة:
+
+```bash
+python scripts/build_viewer.py
+```
 
 ## المساهمة
 
@@ -60,4 +78,4 @@ The text of the Arabic primer «Nur al-Bayan» (5th edition) as plain Unicode da
 
 ## رخصة الاستخدام (License)
 
-نص الكتاب ملك لناشره، ومنشور برخصة CC BY-NC-ND 4.0 مؤقتاً حتى يكتب الناشر شروطه، مع شرط ألّا يُغيَّر النص القرآني.
+نص الكتاب ملك لناشره، ومنشور برخصة CC BY-NC-ND 4.0 مؤقتاً حتى يكتب الناشر شروطه، مع شرط ألّا يُغيَّر النص القرآني. والخطوط في `fonts/` برخصة SIL Open Font License 1.1، ورخصة كل خط بجانبه.

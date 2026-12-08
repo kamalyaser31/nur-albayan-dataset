@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بطاقات نور البيان</title>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="viewer.css">
+</head>
+<body>
+<header class="bar">
+  <h1 class="sr-only">بطاقات نور البيان كما في الكتاب</h1>
+  <nav aria-label="الصفحات" style="display:flex;gap:8px;align-items:center">
+    <button type="button" id="prev">الصفحة السابقة</button>
+    <label for="page">الصفحة</label>
+    <select id="page"></select>
+    <button type="button" id="next">الصفحة التالية</button>
+  </nav>
+  <label for="font">خط البطاقات
+    <select id="font">
+      <option value="book">خط الكتاب (Simplified Arabic إن كان مثبّتاً)</option>
+      <option value="free">الخط الحر (Noto Naskh Arabic)</option>
+    </select>
+  </label>
+  <label for="uthmani">النص القرآني
+    <select id="uthmani">
+      <option value="book">كما في الكتاب</option>
+      <option value="amiri">خط عثماني: Amiri Quran</option>
+      <option value="scheherazade">خط عثماني: Scheherazade New</option>
+    </select>
+  </label>
+  <label for="ids"><input type="checkbox" id="ids"> أرقام البطاقات</label>
+</header>
+<main id="view" tabindex="-1"></main>
+<p id="status" class="sr-only" aria-live="polite"></p>
+<script src="data.js"></script>
+<script src="render.js"></script>
+<script>
+(function () {
+  "use strict";
+  const pages = window.NUR_PAGES;
+  const style = window.NUR_STYLE;
+  const pick = document.getElementById("page");
+  const view = document.getElementById("view");
+  const status = document.getElementById("status");
+  pages.forEach((p, i) => pick.add(new Option(String(p.page), String(i))));
+
+  function show(i, announce) {
+    i = Math.max(0, Math.min(pages.length - 1, i));
+    pick.value = String(i);
+    const uthmaniFont = document.getElementById("uthmani").value !== "book";
+    view.replaceChildren(NurBayan.renderPage(pages[i], { ...style, uthmaniFont }));
+    document.fonts.ready.then(() => NurBayan.fitRows(view));
+    history.replaceState(null, "", "#" + pages[i].page);
+    if (announce) {
+      status.textContent = "الصفحة " + pages[i].page;
+      view.focus();
+    }
+  }
+  pick.addEventListener("change", () => show(Number(pick.value), true));
+  document.getElementById("prev").addEventListener("click", () => show(Number(pick.value) - 1, true));
+  document.getElementById("next").addEventListener("click", () => show(Number(pick.value) + 1, true));
+  document.getElementById("font").addEventListener("change", (e) => {
+    document.body.classList.toggle("free-font", e.target.value === "free");
+    show(Number(pick.value), false);
+  });
+  document.getElementById("uthmani").addEventListener("change", (e) => {
+    document.body.classList.remove("uthmani-amiri", "uthmani-scheherazade");
+    if (e.target.value !== "book") document.body.classList.add("uthmani-" + e.target.value);
+    show(Number(pick.value), false);
+  });
+  document.getElementById("ids").addEventListener("change", (e) =>
+    document.body.classList.toggle("show-ids", e.target.checked));
+
+  const wanted = Number(location.hash.slice(1));
+  const start = pages.findIndex((p) => p.page === wanted);
+  show(start < 0 ? 0 : start, false);
+})();
+</script>
+</body>
+</html>
