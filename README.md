@@ -2,7 +2,7 @@
 
 نصُّ كتاب «نور البيان لتعليم القراءة وترتيل القرآن» (الطبعة الخامسة، جمع طارق السعيد) بيانات مفتوحة البنية، مطابقةً للمطبوع حرفاً وضبطاً ولوناً، يقرؤها أي برنامج وأي خط، ومعها واجهة تعرض الصفحات كما طُبعت.
 
-> **الحالة:** قيد البناء، مستودع خاص حتى الإصدار 1.0. حُوّلت صفحات الكتاب 8-95 وقوبلت بالشاهدين ورُوجعت على الصور، وبقيت تسعة مواضع للنسخة الورقية؛ وواجهة العرض ترسم الأمثلة القرآنية بخط المصحف وكل علامة بلونها. والخطة في [plan.md](plan.md).
+> **الحالة:** قيد البناء، مفتوح للمراجعة قبل الإصدار 1.0. حُوّلت صفحات الكتاب 8-95 وقوبلت بالشاهدين ورُوجعت على الصور، وبقيت مواضع للنسخة الورقية؛ وواجهة العرض ترسم كل بطاقة وكل علامة بلونها، وتُفتح على الويب: [kamalyaser31.github.io/nur-albayan-dataset/viewer/](https://kamalyaser31.github.io/nur-albayan-dataset/viewer/). والخطة في [plan.md](plan.md).
 
 ## الغاية
 
@@ -39,7 +39,7 @@
 
 ## طريقة الاستعمال
 
-حين تُنشر الصفحات يكفي قراءة `pages/NNN.json` بأي لغة برمجة، أو فتح `exports/items.csv` في جدول بيانات. والنص يونيكود عادي؛ فلا يحتاج خطاً بعينه، والأشكال التي كانت تُصنع بالكاشيدة مسجَّلة خاصيةً في البطاقة.
+يكفي قراءة `pages/NNN.json` بأي لغة برمجة، أو فتح `exports/items.csv` في جدول بيانات. والنص يونيكود عادي؛ فلا يحتاج خطاً بعينه، والأشكال التي كانت تُصنع بالكاشيدة مسجَّلة خاصيةً في البطاقة.
 
 ### واجهة العرض
 
@@ -66,7 +66,7 @@ python scripts/export_items.py && python scripts/build_viewer.py
 
 ## English
 
-The text of the Arabic primer «Nur al-Bayan» (5th edition) as plain Unicode data that matches the printed book. Work in progress: private until 1.0. Every card gets a permanent ID, the Quranic text is never altered, and differences from the Mushaf are recorded, not silently fixed. See [plan.md](plan.md) and [normalization.md](normalization.md).
+The text of the Arabic primer «Nur al-Bayan» (5th edition) as plain Unicode data that matches the printed book. Work in progress, open for review before 1.0; the viewer is at https://kamalyaser31.github.io/nur-albayan-dataset/viewer/. Every card gets a permanent ID, the Quranic text is never altered, and differences from the Mushaf are recorded, not silently fixed. See [plan.md](plan.md) and [normalization.md](normalization.md).
 
 ## بيانات المطور (Developer Details)
 

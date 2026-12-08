@@ -5,5 +5,5 @@
 *.jpg
 *.webp
 __pycache__/
-# Machine-specific paths for scripts/convert.py
+# Machine-specific paths (witnesses, book font)
 config.local.ini
