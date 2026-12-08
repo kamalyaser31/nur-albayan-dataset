@@ -2,13 +2,15 @@
  * render.js: draw a Nur al-Bayan card (pages/NNN.json) as the book prints it.
  *
  *   await NurBayan.init(window.NUR_ASSETS)     -> true when the Mushaf font is ready
+ *   NurBayan.setCardFont("book" | "free")      font of the non-Qur'anic cards
+ *   NurBayan.hasBookFont()                     assets.js carries the book's font
  *   NurBayan.renderCard(card, section, style)  -> <li> element
  *   NurBayan.renderPage(page, style)           -> <article> element
  *   NurBayan.fitRows(scope)                    after layout
  *
  * style is fonts/fonts.json (colours, pills). Load ../fonts/fonts.css first,
  * and before init: vendor/hb.js, vendor/hbjs.js (harfbuzzjs 0.10.3), assets.js.
- * Cards whose script is uthmani are drawn in SVG once init has resolved true.
+ * Once init has resolved, every card is drawn in SVG (HarfBuzz glyph paths).
  * No framework and no build step, so any page or app can reuse it.
  */
 (function (root) {
@@ -22,8 +24,13 @@
     const before = {};
     const after = {};
     const add = (map, i) => { map[i] = (map[i] || 0) + 1; };
+    const chars = Array.from(card.text);
     for (const f of card.forms || []) {
-      if (f.form === "initial" || f.form === "medial") add(after, f.end - 1);
+      // The book sets a dagger alif over the kashida, not stacked on the
+      // letter's haraka (p. 27 بَٰـ): the kashida goes before it.
+      let last = f.end - 1;
+      while (last > f.start && chars[last] === "ٰ") last--;
+      if (f.form === "initial" || f.form === "medial") add(after, last);
       if (f.form === "final" || f.form === "medial") add(before, f.start);
     }
     for (const m of card.lone_marks || []) add(before, m.index);
@@ -58,74 +65,6 @@
     return out;
   }
 
-  const ZWJ = "\u200d";
-  const MARK = /\p{Mn}/u;
-  const ARABIC_LETTER = /[\u0620-\u064a\u0640\u066e-\u06d3\u06d5\u06fa-\u06ff]/;
-  // Letters that join only to the letter before them, never to the next one.
-  const RIGHT_JOINING = /[\u0621-\u0625\u0627\u0629\u062f-\u0632\u0648\u0671-\u0673\u0675-\u0677\u0688-\u0699\u06c0-\u06cb\u06cd\u06cf\u06d2\u06d3\u06d5\u06ee\u06ef]/;
-
-  function lastLetter(text) {
-    for (const ch of Array.from(text).reverse()) if (!MARK.test(ch) && ch !== ZWJ) return ch;
-    return "";
-  }
-
-  function firstLetter(text) {
-    for (const ch of text) if (!MARK.test(ch) && ch !== ZWJ) return ch;
-    return "";
-  }
-
-  // Some browsers shape each element apart, and a font ligature takes one
-  // colour: a ZWJ on both sides of a colour change between two joined letters
-  // keeps them joined and each in its own colour.
-  function joinBoundaries(runs) {
-    for (let k = 1; k < runs.length; k++) {
-      const prev = runs[k - 1];
-      const next = runs[k];
-      const before = lastLetter(prev[0]);
-      const after = firstLetter(next[0]);
-      const joins = ARABIC_LETTER.test(before) && !RIGHT_JOINING.test(before)
-        && ARABIC_LETTER.test(after) && after !== "\u0621";
-      if (joins) {
-        prev[0] += ZWJ;
-        next[0] = ZWJ + next[0];
-      }
-    }
-    return runs;
-  }
-
-  // Chromium paints a mark in its letter's colour whatever element holds it.
-  // So a mark coloured apart from its letter takes two layers: below, the full
-  // text with each letter in its mark's colour; above, the letters alone in
-  // their own colours, covering the letters below and leaving the marks.
-  function layered(list, style) {
-    const resolved = [];
-    let current = "ink";
-    for (const [ch, c] of list) {
-      current = c || current;
-      resolved.push([ch, current]);
-    }
-    const below = resolved.map(([ch, c], i) => {
-      if (MARK.test(ch)) return [ch, c];
-      for (let j = i + 1; j < resolved.length && MARK.test(resolved[j][0]); j++) {
-        if (resolved[j][1] !== c) return [ch, resolved[j][1]];
-      }
-      return [ch, c];
-    });
-    const split = below.some(([, c], i) => c !== resolved[i][1]);
-    if (!split) return colourRuns(resolved, style);
-    const box = document.createElement("span");
-    box.className = "nb-layers";
-    const under = document.createElement("span");
-    under.appendChild(colourRuns(below, style));
-    const over = document.createElement("span");
-    over.className = "nb-over";
-    over.setAttribute("aria-hidden", "true");
-    over.appendChild(colourRuns(resolved.filter(([ch]) => !MARK.test(ch)), style));
-    box.append(under, over);
-    box.flatten = () => colourRuns(resolved, style);
-    return box;
-  }
-
   // Runs of one colour become one span; spaces join the run they sit in.
   function colourRuns(list, style) {
     const runs = [];
@@ -140,7 +79,7 @@
       }
     }
     const frag = document.createDocumentFragment();
-    for (const [text, colour] of joinBoundaries(runs)) {
+    for (const [text, colour] of runs) {
       const span = document.createElement("span");
       span.style.color = (style.colours || {})[colour] || colour;
       span.dataset.colour = colour;
@@ -150,11 +89,16 @@
     return frag;
   }
 
-  // ---- Qur'anic cards: HarfBuzz shapes the text in the Madinah Mushaf font
-  // (KFGQPC Uthmanic Hafs v3.0) and every glyph is drawn as an SVG path in the
-  // colour of its own character, since Chromium paints a mark in its letter's
-  // colour (Khaled Hosny, csswg-drafts#699).
-  let quran = null;
+  // ---- Every card is drawn: HarfBuzz shapes its text in the font of its
+  // role and every glyph becomes an SVG path in the colour of its own
+  // character, since Chromium paints a mark in its letter's colour (Khaled
+  // Hosny, csswg-drafts#699). Qur'anic examples take the Madinah Mushaf font
+  // (KFGQPC Uthmanic Hafs v3.0); the rest the book's card Naskh (Simplified
+  // Arabic Bold when assets.js carries it, else the shipped Noto Naskh).
+  let fonts = null; // { quran, free, book? }
+  let cardFont = "free";
+  // The spaces between drawn words keep the drawing font's own width.
+  const SPACE_FAMILY = { quran: "Nur Hafs Space", free: "Nur Free Space", book: "Nur Book Space" };
 
   function fromBase64(text) {
     const bin = atob(text);
@@ -163,38 +107,65 @@
     return bytes;
   }
 
+  function loadFont(hb, bytes, variations) {
+    const face = hb.createFace(hb.createBlob(bytes), 0);
+    const font = hb.createFont(face);
+    if (variations) font.setVariations(variations);
+    const ext = font.hExtents();
+    return { hb, font, upem: face.upem, ascender: ext.ascender, descender: ext.descender,
+      cmap: new Set(face.collectUnicodes()), paths: new Map() };
+  }
+
   // assets: window.NUR_ASSETS from assets.js; needs vendor/hb.js and hbjs.js.
-  // Resolves false (and the Qur'anic cards fall back to plain text) on failure.
+  // Resolves true when the Mushaf font is ready; on failure every card falls
+  // back to plain text.
   async function init(assets) {
     try {
-      const font = fromBase64(assets.quranFont);
       const hb = root.hbjs(await root.createHarfBuzz({ wasmBinary: fromBase64(assets.wasm) }));
-      const face = hb.createFace(hb.createBlob(font), 0);
-      const hbFont = hb.createFont(face);
-      const ext = hbFont.hExtents();
-      quran = { hb, font: hbFont, upem: face.upem, ascender: ext.ascender, descender: ext.descender,
-        cmap: new Set(face.collectUnicodes()), paths: new Map() };
-      if (root.FontFace && root.document) {
-        // The spaces between the drawn words keep the Mushaf font's own width.
-        const space = new FontFace("Nur Hafs Space", font, { unicodeRange: "U+0020" });
-        document.fonts.add(await space.load());
+      const loaded = {};
+      for (const [key, data] of [["quran", assets.quranFont], ["free", assets.freeFont], ["book", assets.bookFont]]) {
+        if (!data) continue;
+        const bytes = fromBase64(data);
+        // Noto Naskh is a variable font: draw the bold the book prints.
+        loaded[key] = loadFont(hb, bytes, key === "free" ? { wght: 700 } : null);
+        loaded[key].space = SPACE_FAMILY[key];
+        loaded[key].mushaf = key === "quran";
+        if (root.FontFace && root.document) {
+          const space = new FontFace(SPACE_FAMILY[key], bytes, { unicodeRange: "U+0020" });
+          document.fonts.add(await space.load());
+        }
       }
-      return true;
+      fonts = loaded;
+      cardFont = fonts.book ? "book" : "free";
+      return Boolean(fonts.quran);
     } catch (err) {
-      console.error("Qur'anic font unavailable:", err);
-      quran = null;
+      console.error("Card fonts unavailable:", err);
+      fonts = null;
       return false;
     }
   }
 
-  // The dataset follows hafs.json of quran-text; the font wants two of its
-  // characters spelt otherwise. For display only: the data never changes.
-  const DISPLAY_MAP = { "۟": "ْ", "آ": "آ" };
-  // Signs the book prints in its Naskh: they stay text (fonts.json).
-  const TEXT_ONLY = /[\s\-:=.()←]/;
+  // "book" (the card font assets.js carries, if any) or "free" (Noto Naskh).
+  function setCardFont(name) {
+    if (fonts && fonts[name]) cardFont = name;
+    return cardFont;
+  }
 
-  function shapeOnce(text, features) {
-    const { hb, font } = quran;
+  function hasBookFont() {
+    return Boolean(fonts && fonts.book);
+  }
+
+  // The dataset follows hafs.json of quran-text; the Mushaf font wants two of
+  // its characters spelt otherwise. For display only: the data never changes.
+  const DISPLAY_MAP = { "۟": "ْ", "آ": "آ" };
+  // Signs the book prints in its Naskh beside Mushaf words: they stay text.
+  const MUSHAF_TEXT = /[\s\-:=.()←]/;
+  // In the card font only spaces and line breaks stay text, so lines break
+  // between words; digits would also need the browser's bidi (none in cards).
+  const CARD_TEXT = /[\s0-9٠-٩]/;
+
+  function shapeOnce(f, text, features) {
+    const { hb, font } = f;
     const buf = hb.createBuffer();
     buf.addText(text);
     buf.setDirection("rtl");
@@ -207,13 +178,13 @@
     return infos.map((g, i) => ({ gid: g.codepoint, cl: g.cluster, ...pos[i] }));
   }
 
-  // The font's contextual ligatures swallow some marks and letters into one
-  // glyph (إِ، رۡ، لۡأٓ، بِـَٔا، lam-lam-heh...). shapeWithTrace names each
-  // ligature's components; the calt/liga/rlig features are then switched off
-  // on each component coloured apart from the ligature's first character
+  // The Mushaf font's contextual ligatures swallow some marks and letters
+  // into one glyph (إِ، رۡ، لۡأٓ، بِـَٔا، lam-lam-heh...). shapeWithTrace names
+  // each ligature's components; the calt/liga/rlig features are then switched
+  // off on each component coloured apart from the ligature's first character
   // (hb_feature_t start/end), so it is drawn as its own glyph.
-  function ligatureSplits(text, colours, features) {
-    const { hb, font } = quran;
+  function ligatureSplits(f, text, colours, features) {
+    const { hb, font } = f;
     const buf = hb.createBuffer();
     buf.addText(text);
     buf.setDirection("rtl");
@@ -229,10 +200,14 @@
       if (prev && m) {
         const after = new Set(entry.t.map((g) => g.cl));
         const head = prev[Number(m[1])].cl;
+        // Lam-alif is a required ligature in the card Naskh: split, it would
+        // print a lone lam and alif, while the book prints the ligature with
+        // its lam and alif in two colours (p. 24). It keeps the lam's colour.
+        const lamAlif = !f.mushaf && text[head] === "ل";
         for (const g of prev) {
           const i = g.cl;
-          if (!after.has(i) && colours[i] !== colours[head]) {
-            for (const f of ["calt", "liga", "rlig"]) extra.push(`-${f}[${i}:${i + 1}]`);
+          if (!after.has(i) && colours[i] !== colours[head] && !lamAlif) {
+            for (const ft of ["calt", "liga", "rlig"]) extra.push(`-${ft}[${i}:${i + 1}]`);
           }
         }
       }
@@ -242,9 +217,11 @@
   }
 
   // One word (no spaces) -> glyphs in visual order with their colours.
-  function shapeWord(text, colours) {
+  // key names the font: "quran" (default), "book" or "free".
+  function shapeWord(text, colours, key) {
+    const f = fonts[key || "quran"];
     const features = [];
-    let glyphs = shapeOnce(text, features);
+    let glyphs = shapeOnce(f, text, features);
     for (let round = 0; round < 3; round++) {
       // Cluster level 2 leaves a character without a glyph of its own only
       // when a ligature took it in.
@@ -252,10 +229,10 @@
       let swallowed = false;
       for (let i = 0; i < text.length; i++) if (!seen.has(i)) swallowed = true;
       if (!swallowed || new Set(colours).size < 2) break;
-      const extra = ligatureSplits(text, colours, features);
+      const extra = ligatureSplits(f, text, colours, features);
       if (!extra.length) break;
       features.push(...extra);
-      glyphs = shapeOnce(text, features);
+      glyphs = shapeOnce(f, text, features);
     }
     let x = 0;
     for (const g of glyphs) {
@@ -267,16 +244,17 @@
     return { glyphs, width: x, features };
   }
 
-  function glyphPath(gid) {
-    if (!quran.paths.has(gid)) quran.paths.set(gid, quran.font.glyphToPath(gid));
-    return quran.paths.get(gid);
+  function glyphPath(f, gid) {
+    if (!f.paths.has(gid)) f.paths.set(gid, f.font.glyphToPath(gid));
+    return f.paths.get(gid);
   }
 
   const SVG = "http://www.w3.org/2000/svg";
 
-  function wordSvg(text, colours, style) {
-    const { upem, ascender, descender } = quran;
-    const { glyphs, width } = shapeWord(text, colours);
+  function wordSvg(key, text, colours, style) {
+    const f = fonts[key];
+    const { upem, ascender, descender } = f;
+    const { glyphs, width } = shapeWord(text, colours, key);
     const svg = document.createElementNS(SVG, "svg");
     svg.setAttribute("class", "nb-qw");
     svg.setAttribute("aria-hidden", "true");
@@ -286,7 +264,7 @@
     svg.style.height = (ascender - descender) / upem + "em";
     svg.style.verticalAlign = descender / upem + "em";
     for (const g of glyphs) {
-      const d = glyphPath(g.gid);
+      const d = glyphPath(f, g.gid);
       if (!d) continue;
       const path = document.createElementNS(SVG, "path");
       path.setAttribute("d", d);
@@ -298,14 +276,17 @@
     return svg;
   }
 
-  // pieces() -> words drawn in the Mushaf font, the rest (spaces, line breaks,
-  // signs not in the font) left as text in its colour.
-  function quranRun(list, style) {
+  // pieces() -> words drawn in the font named by key, the rest (spaces, line
+  // breaks, signs left as text) as text in its colour.
+  function drawnRun(list, style, key) {
+    const mushaf = key === "quran";
     const chars = [];
     const colours = [];
     let current = "ink";
-    // The madda of a plain آ takes the colour of the harakat beside it: the
-    // book prints a black alif with a red madda where the harakat are red.
+    // Display rule, Mushaf font only: the madda of a plain آ takes the colour
+    // of the harakat beside it, as the book prints a black alif with a red
+    // madda where the harakat are red (pp. 65-89). The card Naskh prints آ in
+    // one colour (p. 34), and HarfBuzz composes ا+ٓ back into it anyway.
     const markColour = (n) => {
       for (const k of [n - 1, n + 1, n - 2, n + 2]) {
         const e = list[k];
@@ -315,23 +296,25 @@
     };
     list.forEach(([ch, c], n) => {
       current = c || current;
-      for (const d of DISPLAY_MAP[ch] || ch) {
+      for (const d of (mushaf && DISPLAY_MAP[ch]) || ch) {
         chars.push(d);
         const madda = ch === "آ" && d === "ٓ" && current === "ink";
         colours.push((madda && markColour(n)) || current);
       }
     });
+    const f = fonts[key];
+    const textOnly = mushaf ? MUSHAF_TEXT : CARD_TEXT;
+    const asText = (k) => textOnly.test(chars[k]) || !f.cmap.has(chars[k].codePointAt(0));
     const frag = document.createDocumentFragment();
     let i = 0;
     while (i < chars.length) {
-      const asText = (k) => TEXT_ONLY.test(chars[k]) || !quran.cmap.has(chars[k].codePointAt(0));
       let j = i;
       const text = asText(i);
       while (j < chars.length && asText(j) === text) j++;
       if (text) {
         frag.appendChild(colourRuns(chars.slice(i, j).map((ch, k) => [ch, colours[i + k]]), style));
       } else {
-        frag.appendChild(wordSvg(chars.slice(i, j).join(""), colours.slice(i, j), style));
+        frag.appendChild(wordSvg(key, chars.slice(i, j).join(""), colours.slice(i, j), style));
       }
       i = j;
     }
@@ -355,10 +338,13 @@
     const role = (style.roles || {}).quran || {};
     const page = parseInt(card.id.slice(1, 4), 10);
     const naskh = (role.naskh_kinds || []).includes(kind) && page <= (role.naskh_last_page || Infinity);
-    const drawn = Boolean(quran) && card.script === "uthmani" && !naskh;
-    const draw = drawn ? (list) => quranRun(list, style) : (list) => layered(list, style);
+    const key = card.script === "uthmani" && !naskh ? "quran" : cardFont;
+    const drawn = Boolean(fonts && fonts[key]);
+    const draw = drawn ? (list) => drawnRun(list, style, key) : (list) => colourRuns(list, style);
     if (drawn) {
-      box.classList.add("nb-quran");
+      box.classList.add("nb-drawn");
+      if (key === "quran") box.classList.add("nb-quran");
+      else box.style.fontFamily = `"${fonts[key].space}", var(--card-font)`;
       box.setAttribute("aria-hidden", "true");
     }
     if (card.number) {
@@ -402,7 +388,7 @@
       li.classList.add("nb-plain");
     }
     const text = cardText(card, style, section.kind);
-    if (text.classList.contains("nb-quran")) li.appendChild(spokenText(card));
+    if (text.classList.contains("nb-drawn")) li.appendChild(spokenText(card));
     li.appendChild(text);
     if (card.picture) {
       const pic = document.createElement("span");
@@ -505,27 +491,7 @@
 
   // After layout: shrink each printed row by one factor until every card in it
   // fits on one line, as the book sets a row of cards in one size.
-  function textBox(el) {
-    const range = document.createRange();
-    range.selectNodeContents(el);
-    const tops = new Set([...range.getClientRects()].map((r) => Math.round(r.top)));
-    const { left, right } = range.getBoundingClientRect();
-    return [left, right, tops.size];
-  }
-
-  // Where marks shift their letters in this font the layers drift apart and the
-  // marks would show twice; such a card falls back to one layer.
-  function settleLayers(scope) {
-    for (const box of scope.querySelectorAll(".nb-layers")) {
-      const [a, b] = [...box.children].map(textBox);
-      if (Math.abs(a[0] - b[0]) > 1 || Math.abs(a[1] - b[1]) > 1 || a[2] !== b[2]) {
-        box.replaceWith(box.flatten());
-      }
-    }
-  }
-
   function fitRows(scope) {
-    settleLayers(scope);
     for (const list of scope.querySelectorAll(".nb-grid")) {
       const cards = [...list.children].filter((li) => li.classList.contains("nb-oneline"));
       if (!cards.length) continue;
@@ -533,14 +499,12 @@
       for (const li of cards) {
         const text = li.querySelector(".nb-text");
         const room = li.clientWidth - 16;
-        // The box, not scrollWidth: the upper layer is absolute and would count twice.
         const width = text.getBoundingClientRect().width;
         if (width > room) scale = Math.min(scale, room / width);
       }
       if (scale < 1) for (const li of cards) li.style.fontSize = (parseFloat(getComputedStyle(li).fontSize) * scale * 0.97) + "px";
     }
-    settleLayers(scope);
   }
 
-  root.NurBayan = { init, renderCard, renderPage, fitRows, shapeWord };
+  root.NurBayan = { init, setCardFont, hasBookFont, renderCard, renderPage, fitRows, shapeWord, pieces };
 })(typeof window !== "undefined" ? window : globalThis);

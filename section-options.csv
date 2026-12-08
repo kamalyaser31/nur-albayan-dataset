@@ -179,3 +179,6 @@ page,section,option,value,reason,reviewer,date
 72,1,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p73),agent,2026-12-08
 84,1,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p85),agent,2026-12-08
 88,1,plainletters,ink,letters print black; only harakat and small waw/yeh red (image p89),agent,2026-12-08
+23,1,recolour,green:cyan,third words print cyan: hue 0.53 #16A5C3 by inkmeter (image p24),agent,2026-12-08
+23,2,recolour,green:cyan,third words print cyan: hue 0.53 #16A5C3 by inkmeter (image p24),agent,2026-12-08
+34,1,inkitem,"1,2,3,9,12,13,14,15,16,28:blue","plain letters print blue: no black ink in the card (black <=15 px, blue >=610 px, R/B 0.43-0.53 by inkmeter, image p35)",agent,2026-12-08

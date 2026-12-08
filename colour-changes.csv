@@ -1,2 +1,73 @@
 id,index,old,new,reason,reviewer,date
 p031-r01-i1,0,red,blue,the ha of the first tile is blue (image p32),Kamal,2026-12-07
+p075-r01-i1,1,blue,red,"by inkmeter: first letter blue R/B 0.41, doubled letter and harakat red hue 0.96, dash blue (image p76)",agent,2026-12-08
+p075-r01-i1,2,blue,red,"by inkmeter: first letter blue R/B 0.41, doubled letter and harakat red hue 0.96, dash blue (image p76)",agent,2026-12-08
+p075-r01-i1,3,blue,red,"by inkmeter: first letter blue R/B 0.41, doubled letter and harakat red hue 0.96, dash blue (image p76)",agent,2026-12-08
+p075-r01-i1,4,blue,red,"by inkmeter: first letter blue R/B 0.41, doubled letter and harakat red hue 0.96, dash blue (image p76)",agent,2026-12-08
+p075-r01-i1,6,green,blue,"by inkmeter: first letter blue R/B 0.41, doubled letter and harakat red hue 0.96, dash blue (image p76)",agent,2026-12-08
+p075-r01-i1,8,red,blue,"by inkmeter: first letter blue R/B 0.41, doubled letter and harakat red hue 0.96, dash blue (image p76)",agent,2026-12-08
+p075-r01-i2,1,blue,red,"by inkmeter: first letter blue R/B 0.41, doubled letter and harakat red hue 0.96, dash blue (image p76)",agent,2026-12-08
+p075-r01-i2,2,blue,red,"by inkmeter: first letter blue R/B 0.41, doubled letter and harakat red hue 0.96, dash blue (image p76)",agent,2026-12-08
+p075-r01-i2,3,blue,red,"by inkmeter: first letter blue R/B 0.41, doubled letter and harakat red hue 0.96, dash blue (image p76)",agent,2026-12-08
+p075-r01-i2,4,blue,red,"by inkmeter: first letter blue R/B 0.41, doubled letter and harakat red hue 0.96, dash blue (image p76)",agent,2026-12-08
+p075-r01-i2,6,green,blue,"by inkmeter: first letter blue R/B 0.41, doubled letter and harakat red hue 0.96, dash blue (image p76)",agent,2026-12-08
+p075-r01-i2,8,red,blue,"by inkmeter: first letter blue R/B 0.41, doubled letter and harakat red hue 0.96, dash blue (image p76)",agent,2026-12-08
+p075-r01-i3,1,blue,red,"by inkmeter: first letter blue R/B 0.41, doubled letter and harakat red hue 0.96, dash blue (image p76)",agent,2026-12-08
+p075-r01-i3,2,blue,red,"by inkmeter: first letter blue R/B 0.41, doubled letter and harakat red hue 0.96, dash blue (image p76)",agent,2026-12-08
+p075-r01-i3,3,blue,red,"by inkmeter: first letter blue R/B 0.41, doubled letter and harakat red hue 0.96, dash blue (image p76)",agent,2026-12-08
+p075-r01-i3,4,blue,red,"by inkmeter: first letter blue R/B 0.41, doubled letter and harakat red hue 0.96, dash blue (image p76)",agent,2026-12-08
+p075-r01-i3,6,green,blue,"by inkmeter: first letter blue R/B 0.41, doubled letter and harakat red hue 0.96, dash blue (image p76)",agent,2026-12-08
+p075-r01-i3,8,red,blue,"by inkmeter: first letter blue R/B 0.41, doubled letter and harakat red hue 0.96, dash blue (image p76)",agent,2026-12-08
+p034-r01-i4,0,ink,blue,"letter ink by letterspans+inkmeter: blue 1.00 of 293 px (image p35)",agent,2026-12-08
+p034-r02-i1,0,ink,blue,"letter ink by letterspans+inkmeter: blue 0.99 of 591 px (image p35)",agent,2026-12-08
+p034-r02-i2,0,ink,blue,"letter ink by letterspans+inkmeter: blue 0.99 of 294 px (image p35)",agent,2026-12-08
+p034-r02-i2,2,ink,blue,"letter ink by letterspans+inkmeter: blue 0.91 of 229 px (image p35)",agent,2026-12-08
+p034-r02-i3,0,ink,blue,"letter ink by letterspans+inkmeter: blue 0.99 of 554 px (image p35)",agent,2026-12-08
+p034-r02-i4,0,ink,blue,"letter ink by letterspans+inkmeter: blue 0.99 of 273 px (image p35)",agent,2026-12-08
+p034-r02-i4,2,ink,blue,"letter ink by letterspans+inkmeter: blue 0.99 of 545 px (image p35)",agent,2026-12-08
+p034-r03-i2,0,ink,blue,"letter ink by letterspans+inkmeter: blue 0.98 of 412 px (image p35)",agent,2026-12-08
+p034-r03-i3,3,red,blue,"letter ink by letterspans+inkmeter: blue 0.99 of 265 px (image p35)",agent,2026-12-08
+p034-r03-i3,5,red,blue,"letter ink by letterspans+inkmeter: blue 0.99 of 306 px (image p35)",agent,2026-12-08
+p034-r05-i1,0,ink,blue,"letter ink by letterspans+inkmeter: blue 0.95 of 195 px (image p35)",agent,2026-12-08
+p034-r05-i1,1,ink,blue,"letter ink by letterspans+inkmeter: blue 0.77 of 224 px (image p35)",agent,2026-12-08
+p034-r05-i2,0,ink,blue,"letter ink by letterspans+inkmeter: blue 0.96 of 187 px (image p35)",agent,2026-12-08
+p034-r05-i2,1,ink,blue,"letter ink by letterspans+inkmeter: blue 0.98 of 232 px (image p35)",agent,2026-12-08
+p034-r05-i3,0,ink,blue,"letter ink by letterspans+inkmeter: blue 0.98 of 200 px (image p35)",agent,2026-12-08
+p034-r05-i3,4,red,ink,"letter ink by letterspans+inkmeter: black 0.98 of 272 px (image p35)",agent,2026-12-08
+p034-r05-i3,6,red,ink,"letter ink by letterspans+inkmeter: black 1.00 of 292 px (image p35)",agent,2026-12-08
+p034-r05-i4,3,red,blue,"letter ink by letterspans+inkmeter: blue 1.00 of 227 px (image p35)",agent,2026-12-08
+p034-r05-i4,5,red,blue,"letter ink by letterspans+inkmeter: blue 0.99 of 186 px (image p35)",agent,2026-12-08
+p034-r06-i1,3,red,blue,"letter ink by letterspans+inkmeter: blue 0.98 of 266 px (image p35)",agent,2026-12-08
+p034-r06-i1,5,red,blue,"letter ink by letterspans+inkmeter: blue 0.97 of 127 px (image p35)",agent,2026-12-08
+p034-r06-i2,0,ink,blue,"letter ink by letterspans+inkmeter: blue 0.99 of 339 px (image p35)",agent,2026-12-08
+p034-r06-i2,2,ink,blue,"letter ink by letterspans+inkmeter: blue 0.99 of 73 px (image p35)",agent,2026-12-08
+p034-r06-i2,6,red,ink,"letter ink by letterspans+inkmeter: black 1.00 of 330 px (image p35)",agent,2026-12-08
+p034-r06-i2,8,red,ink,"letter ink by letterspans+inkmeter: black 1.00 of 431 px (image p35)",agent,2026-12-08
+p034-r06-i3,0,ink,blue,"letter ink by letterspans+inkmeter: blue 0.99 of 355 px (image p35)",agent,2026-12-08
+p034-r06-i3,2,ink,blue,"letter ink by letterspans+inkmeter: blue 0.95 of 86 px (image p35)",agent,2026-12-08
+p034-r06-i3,6,red,ink,"letter ink by letterspans+inkmeter: black 1.00 of 256 px (image p35)",agent,2026-12-08
+p034-r06-i3,8,red,ink,"letter ink by letterspans+inkmeter: black 1.00 of 646 px (image p35)",agent,2026-12-08
+p034-r06-i4,0,ink,blue,"letter ink by letterspans+inkmeter: blue 0.98 of 305 px (image p35)",agent,2026-12-08
+p034-r06-i4,2,ink,blue,"letter ink by letterspans+inkmeter: blue 1.00 of 42 px (image p35)",agent,2026-12-08
+p034-r06-i4,6,red,ink,"letter ink by letterspans+inkmeter: black 1.00 of 268 px (image p35)",agent,2026-12-08
+p034-r06-i4,8,red,ink,"letter ink by letterspans+inkmeter: black 1.00 of 271 px (image p35)",agent,2026-12-08
+p034-r07-i1,0,ink,blue,"letter ink by letterspans+inkmeter: blue 0.99 of 350 px (image p35)",agent,2026-12-08
+p034-r07-i2,0,ink,blue,"letter ink by letterspans+inkmeter: blue 0.74 of 196 px (image p35)",agent,2026-12-08
+p034-r07-i3,0,ink,red,"letter ink by letterspans+inkmeter: red 1.00 of 340 px (image p35)",agent,2026-12-08
+p034-r07-i3,2,ink,red,"letter ink by letterspans+inkmeter: red 1.00 of 137 px (image p35)",agent,2026-12-08
+p034-r07-i3,3,ink,blue,"letter ink by letterspans+inkmeter: blue 0.99 of 163 px (image p35)",agent,2026-12-08
+p034-r07-i3,5,ink,blue,"letter ink by letterspans+inkmeter: blue 1.00 of 256 px (image p35)",agent,2026-12-08
+p034-r08-i1,7,ink,blue,"letter ink by letterspans+inkmeter: blue 0.99 of 201 px (image p35)",agent,2026-12-08
+p034-r08-i1,9,ink,blue,"letter ink by letterspans+inkmeter: blue 0.99 of 90 px (image p35)",agent,2026-12-08
+p034-r08-i2,0,ink,blue,"letter ink by letterspans+inkmeter: blue 0.98 of 427 px (image p35)",agent,2026-12-08
+p034-r08-i3,0,ink,blue,"letter ink by letterspans+inkmeter: blue 0.96 of 233 px (image p35)",agent,2026-12-08
+p034-r08-i4,3,ink,blue,"letter ink by letterspans+inkmeter: blue 0.99 of 249 px (image p35)",agent,2026-12-08
+p034-r08-i4,5,red,blue,"letter ink by letterspans+inkmeter: blue 0.99 of 375 px (image p35)",agent,2026-12-08
+p034-r08-i4,7,red,ink,"letter ink by letterspans+inkmeter: black 1.00 of 407 px (image p35)",agent,2026-12-08
+p034-r01-i2,0,blue,red,"letter ink by letterspans+inkmeter: red 1.00 of 509 px (image p35)",agent,2026-12-08
+p034-r01-i3,0,blue,red,"letter ink by letterspans+inkmeter: red 1.00 of 520 px (image p35)",agent,2026-12-08
+p034-r03-i4,2,red,blue,"letter ink by letterspans+inkmeter: blue 1.00 of 156 px (image p35)",agent,2026-12-08
+p034-r03-i4,4,red,blue,"letter ink by letterspans+inkmeter: blue 0.98 of 217 px (image p35)",agent,2026-12-08
+p034-r03-i4,8,blue,red,"letter ink by letterspans+inkmeter: red 1.00 of 399 px (image p35)",agent,2026-12-08
+p034-r04-i4,0,blue,red,"letter ink by letterspans+inkmeter: red 1.00 of 272 px (image p35)",agent,2026-12-08
+p034-r07-i4,8,blue,red,"letter ink by letterspans+inkmeter: red 1.00 of 253 px (image p35)",agent,2026-12-08

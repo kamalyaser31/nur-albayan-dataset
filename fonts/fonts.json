@@ -9,7 +9,9 @@
       "free_font": "Noto Naskh Arabic",
       "free_file": "NotoNaskhArabic.ttf",
       "free_weight": 700,
-      "free_license": "OFL-notonaskharabic.txt"
+      "free_license": "OFL-notonaskharabic.txt",
+      "imlaei_font_file": "config.local.ini [paths] imlaei_font_file (here C:/Windows/Fonts/simpbdo.ttf) is embedded by scripts/build_viewer.py; without it the shipped free_file draws the cards",
+      "drawing": "render.js shapes each word with harfbuzzjs in the chosen card font (Noto at wght 700) and draws every glyph as an SVG path in its character's colour; lam-alif stays one ligature in the lam's colour (p. 24); a kashida after a form goes before a trailing dagger alif (p. 27)"
     },
     "heading": {
       "use": "page title and section labels around the cards",
@@ -40,6 +42,7 @@
     "blue": "#3D68CA",
     "purple": "#6A3FA0",
     "green": "#2CA775",
+    "cyan": "#16A5C3",
     "teal": "#25A792",
     "magenta": "#DE5698",
     "orange": "#E09D5E",

@@ -33,7 +33,7 @@
 | [viewer/index.html](viewer/index.html) | واجهة العرض: بطاقات كل صفحة كما طُبعت، بخطها وألوانها وإطاراتها، تُفتح من القرص مباشرة، ومعها خيار إظهار أرقام البطاقات للمراجعة |
 | [viewer/render.js](viewer/render.js) | مكتبة العرض للمطورين، بلا إطار ولا بناء: `await NurBayan.init(window.NUR_ASSETS)` ثم `NurBayan.renderCard(card, section, style)` و`NurBayan.renderPage(page, style)`؛ ترسم البطاقة القرآنية كلمةً كلمة في SVG، كل glyph بلون حرفه، بعد تشكيلها بـ HarfBuzz |
 | [viewer/vendor/](viewer/vendor) | harfbuzzjs 0.10.3 (`hb.js` و`hbjs.js` و`hb.wasm`) ورخصته |
-| [scripts/build_viewer.py](scripts/build_viewer.py) | يكتب `viewer/data.js` من `pages/` و`fonts/fonts.json`، و`viewer/assets.js` وفيه `hb.wasm` وخط المصحف (base64) لأن المتصفح لا يجلب ملفاً من القرص؛ يُشغَّل بعد كل تحويل |
+| [scripts/build_viewer.py](scripts/build_viewer.py) | يكتب `viewer/data.js` من `pages/` و`fonts/fonts.json`، و`viewer/assets.js` وفيه `hb.wasm` وخطوط الرسم (base64): خط المصحف، وNoto Naskh، وخط الكتاب إن سُمّي ملفه في `config.local.ini` (`[paths] imlaei_font_file`، نحو `C:/Windows/Fonts/simpbdo.ttf`)، لأن المتصفح لا يجلب ملفاً من القرص؛ يُشغَّل بعد كل تحويل |
 | [fonts/](fonts) | خطوط الواجهة: الحرّة (OFL) ورخصها، وخط المجمع KFGQPC Uthmanic Hafs v3.0 للأمثلة القرآنية؛ و`fonts.json` يذكر لكل دور خطه وقيم الألوان والإطارات |
 | [verdicts.csv](verdicts.csv) | حكم المراجع لكل بطاقة رُوجعت (`as_printed` أو `corrected`)، ومنه عمود `verified` في `review.csv` |
 | `checksums.txt` | بصمات ملفات الإصدار (قبل 1.0) |
@@ -46,10 +46,10 @@
 
 افتح `viewer/index.html` في المتصفح، واختر الصفحة من القائمة أو بزرّي السابقة والتالية. وفيها خياران:
 
-- **خط البطاقات:** خط الكتاب للبطاقات الإملائية وبطاقات الحروف (Simplified Arabic Bold، وهو على كل Windows)، أو الخط الحر Noto Naskh Arabic لمن لا يملكه.
+- **خط البطاقات:** خط الكتاب للبطاقات الإملائية وبطاقات الحروف (Simplified Arabic Bold، يُضمَّن عند البناء من `config.local.ini`)، أو الخط الحر Noto Naskh Arabic؛ وإن لم يُضمَّن خط الكتاب عُطّل خياره.
 - **أرقام البطاقات:** تُظهر رقم كل بطاقة ليُذكر عند الإبلاغ عن خطأ.
 
-أما الأمثلة القرآنية فترسمها الواجهة بخط مصحف المدينة (KFGQPC Uthmanic Hafs v3.0) كما طبعها الكتاب، وكل حرف وحركة بلونه. والرسم مخفي عن قارئ الشاشة، ويقرأ مكانه نص البطاقة نفسه، وهو الذي يُنسخ.
+وترسم الواجهة كل بطاقة كما طبعها الكتاب، وكل حرف وحركة بلونه: الأمثلة القرآنية بخط مصحف المدينة (KFGQPC Uthmanic Hafs v3.0)، والبقية بخط البطاقات. والرسم مخفي عن قارئ الشاشة، ويقرأ مكانه نص البطاقة نفسه، وهو الذي يُنسخ.
 
 وبعد كل تحويل يُحدَّث ما تعرضه الواجهة:
 

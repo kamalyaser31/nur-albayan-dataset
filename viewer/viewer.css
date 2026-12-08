@@ -34,8 +34,9 @@ main { max-width: 1100px; margin: 0 auto; padding: 16px; }
   min-height: 1.9em; padding: 10px 14px 18px; border-radius: 18px; background: #fff;
   border: 2px solid var(--line, #8c8c8c); box-shadow: inset 0 0 14px var(--fill, #f4f4f2);
   font-family: var(--card-font); font-weight: 700; font-size: 44px; line-height: 1.8; text-align: center; }
-/* Qur'anic cards: each word is an SVG drawn by render.js in the Mushaf font;
-   the spaces between words take that font's width (Nur Hafs Space). */
+/* Every card's words are SVGs drawn by render.js (HarfBuzz glyph paths); the
+   spaces between them take the drawing font's width (Nur Hafs Space for the
+   Mushaf font, set inline for the card Naskh). */
 .nb-quran { font-family: "Nur Hafs Space", var(--card-font); }
 .nb-qw { display: inline-block; overflow: visible; }
 /* The book sets its Qur'anic example sentences to fill the card: text about 0.81
@@ -52,17 +53,15 @@ main { max-width: 1100px; margin: 0 auto; padding: 16px; }
 .nb-cols-4 .nb-sentences.nb-uthmani { font-size: 30px; }
 .nb-cols-5 .nb-sentences.nb-uthmani, .nb-cols-6 .nb-sentences.nb-uthmani { font-size: 26px; }
 .nb-rule_table { font-size: 34px; }
+/* The book justifies its stories. */
 .nb-story { font-size: 30px; text-align: justify; line-height: 2.1; align-items: stretch; }
 .nb-rule_definition { font-size: 22px; text-align: start; align-items: stretch; line-height: 1.9; }
 
-/* Inline, never flex: a flex parent turns every colour span into its own box
-   and the letters stop joining across colours. */
+/* Inline, never flex: a flex parent turns every drawn word and text run into
+   its own box, and lines would stop breaking between words. */
 .nb-text { display: inline; }
 .nb-story .nb-text, .nb-rule_definition .nb-text { display: block; }
 .nb-cell { display: inline-block; padding: 0 0.3em; }
-.nb-layers { position: relative; display: inline-block; }
-.nb-story .nb-layers, .nb-rule_definition .nb-layers { display: block; }
-.nb-over { position: absolute; inset: 0; pointer-events: none; user-select: none; }
 .nb-cell + .nb-cell { border-inline-start: 2px solid #3d68ca; }
 .nb-picture { font-family: system-ui, sans-serif; font-size: 14px; font-weight: 400; color: #5a5550; }
 .nb-id { display: none; position: absolute; inset-block-end: 2px; inset-inline-end: 10px; font: 12px/1 ui-monospace, monospace; color: #5a5550; }
