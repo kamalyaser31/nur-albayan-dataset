@@ -69,3 +69,27 @@ body.show-ids .nb-id { display: block; }
 .nb-rule_table .nb-text { white-space: pre-line; }
 .nb-rule_table .nb-cell { display: block; padding: 0.1em 0; }
 .nb-rule_table .nb-cell + .nb-cell { border-inline-start: 0; border-top: 2px solid #9a7bc4; }
+
+/* Phones: a small bar that scrolls away, and printed rows that wrap onto a
+   new line rather than shrinking their text below reading size; the book's
+   cards per row hold on wider screens. min() caps each row's columns. */
+@media (max-width: 640px) {
+  header.bar { position: static; gap: 8px 12px; padding: 8px; font-size: 15px; }
+  header.bar select, header.bar button { padding: 4px 8px; min-height: 44px; }
+  main { padding: 8px; }
+  .nb-title { font-size: 30px; margin: 4px 0 10px; }
+  .nb-subtitle { font-size: 22px; }
+  .nb-label { font-size: 21px; }
+  .nb-note { font-size: 17px; }
+  .nb-grid { gap: 10px; margin-bottom: 10px; }
+  .nb-grid > li { flex-basis: calc((100% - (min(var(--cols), 2) - 1) * 10px) / min(var(--cols), 2)); }
+  .nb-grid > li.nb-letter_tiles { flex-basis: calc((100% - (min(var(--cols), 3) - 1) * 10px) / min(var(--cols), 3)); }
+  .nb-grid > li.nb-sentences, .nb-grid > li.nb-rule_table { flex-basis: 100%; }
+  .nb-card { padding: 8px 10px 14px; font-size: 32px; }
+  .nb-letter_tiles { font-size: 40px; }
+  .nb-word_rows, .nb-segmented_rows, .nb-picture_grid { font-size: 34px; }
+  .nb-grid[class] .nb-sentences { font-size: 26px; }
+  .nb-rule_table { font-size: 26px; }
+  .nb-story { font-size: 24px; }
+  .nb-rule_definition { font-size: 18px; }
+}

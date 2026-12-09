@@ -304,7 +304,11 @@
     });
     const f = fonts[key];
     const textOnly = mushaf ? MUSHAF_TEXT : CARD_TEXT;
-    const asText = (k) => textOnly.test(chars[k]) || !f.cmap.has(chars[k].codePointAt(0));
+    // In the card font a space before a punctuation mark is drawn with the word
+    // before it, so a line never starts with «،» (the book keeps them together).
+    const keepsPunct = (k) => !mushaf && chars[k] === " " && k > 0 && !/\s/.test(chars[k - 1])
+      && /[،؛؟.:!]/.test(chars[k + 1] || "");
+    const asText = (k) => !keepsPunct(k) && (textOnly.test(chars[k]) || !f.cmap.has(chars[k].codePointAt(0)));
     const frag = document.createDocumentFragment();
     let i = 0;
     while (i < chars.length) {

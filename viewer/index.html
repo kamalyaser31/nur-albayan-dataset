@@ -18,8 +18,8 @@
   </nav>
   <label for="font">خط البطاقات
     <select id="font">
-      <option value="book">خط الكتاب (Simplified Arabic إن ضُمّن عند البناء)</option>
-      <option value="free">الخط الحر (Noto Naskh Arabic)</option>
+      <option value="book">خط الكتاب</option>
+      <option value="free">الخط الحر</option>
     </select>
   </label>
   <label for="ids"><input type="checkbox" id="ids"> أرقام البطاقات</label>
@@ -62,6 +62,15 @@
   });
   document.getElementById("ids").addEventListener("change", (e) =>
     document.body.classList.toggle("show-ids", e.target.checked));
+  // A phone turned sideways changes the room each row has: lay the page out again.
+  let lastWidth = window.innerWidth;
+  let resizeTimer = 0;
+  window.addEventListener("resize", () => {
+    if (window.innerWidth === lastWidth) return;
+    lastWidth = window.innerWidth;
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => show(Number(pick.value), false), 250);
+  });
 
   const wanted = Number(location.hash.slice(1));
   const start = pages.findIndex((p) => p.page === wanted);
