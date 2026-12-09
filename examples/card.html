@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>نور البيان: بطاقة وكلمة</title>
+<script src="../nur-bayan/nur-bayan.js"></script>
+</head>
+<body>
+<main>
+  <h1>بطاقة واحدة برقمها</h1>
+  <div id="card"></div>
+  <h1>كلمة بألوانها</h1>
+  <p id="word" style="font-size: 48px"></p>
+</main>
+<script>
+  NurBayan.load(43).then((page) => {
+    const first = page.sections[0].cards[0];
+    NurBayan.card(first.id, document.getElementById("card"));
+  });
+  // One colour per code point: [index, "base" or "mark", colour name from style.json].
+  NurBayan.word("قَلَمٌ", [[0, "base", "red"], [1, "mark", "red"], [2, "base", "blue"],
+    [3, "mark", "blue"], [4, "base", "ink"], [5, "mark", "ink"]], document.getElementById("word"));
+</script>
+</body>
+</html>

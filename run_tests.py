@@ -1,6 +1,7 @@
 """Manual checks of the dataset and its edit tool: python run_tests.py"""
 
 import json
+import re
 import sys
 import unicodedata
 from pathlib import Path
@@ -95,6 +96,74 @@ def test_html_alignment():
     book = ["ابتث", "جحخد", "ذرزس", "شصضط"]
     html = ["ابتث", "ذرزس", "جحخد", "ظعغف"]
     assert compare.align(book, html) == [0, 2, 1, None]
+
+
+# Every code point the 1.0 data may hold beyond the Arabic letters U+0621-064A:
+# spaces and the book's signs, harakat and Qur'anic marks, Arabic-Indic digits.
+ALLOWED = (
+    set(' "().-:=،←ﷺٰٱۖۚ۝۟۠' "ۡۢۥۦࣰࣱࣲۭۧ")
+    | {chr(c) for c in range(0x0621, 0x065D)}
+    | {chr(c) for c in range(0x0660, 0x066A)}
+)
+
+
+def test_allowed_characters(pages):
+    bad = {
+        (c["id"], f"U+{ord(ch):04X}")
+        for c in all_cards(pages)
+        for ch in c["text"]
+        if ch not in ALLOWED
+    }
+    assert not bad, sorted(bad)[:5]
+
+
+# Code points by number: these marks are invisible or reorder in an editor.
+TATWEEL = chr(0x0640)
+HARAKAT = f"{chr(0x064B)}-{chr(0x0652)}{chr(0x08F0)}-{chr(0x08F2)}"
+HAMZA_SEAT = re.compile(f"{TATWEEL}[{HARAKAT}]*[{chr(0x0654)}{chr(0x06E7)}]")
+LONE_TATWEEL = re.compile(rf"(?<!\S){TATWEEL}(?!\S)")
+
+
+def test_no_tatweel_or_repeated_mark(pages):
+    """Joining forms live in forms, not as a tatweel; no mark twice on a letter.
+
+    normalization.md keeps three tatweels: the seat of a hamza above or of a
+    small yeh (مَـَٔارِبُ، إِبۡرَٰهِـۧمَ) and a lone one between spaces, a
+    printed dash (تدريب ـ أمثلة).
+    """
+    bad = []
+    for c in all_cards(pages):
+        kept = HAMZA_SEAT.sub("", c["text"])
+        kept = LONE_TATWEEL.sub("", kept)
+        if TATWEEL in kept:
+            bad.append(c["id"])
+        marks = []
+        for ch in c["text"] + " ":
+            if unicodedata.combining(ch):
+                if ch in marks:
+                    bad.append(c["id"])
+                marks.append(ch)
+            else:
+                marks = []
+    assert not bad, bad[:5]
+
+
+def test_card_ids_frozen(pages):
+    """Card ids are fixed from 1.0: card-ids.txt must change only on purpose."""
+    frozen = (ROOT / "card-ids.txt").read_text(encoding="utf-8").split()
+    assert [c["id"] for c in all_cards(pages)] == frozen, "card ids changed"
+
+
+def test_package_matches_data():
+    """nur-bayan/ carries the current pages, and checksums.txt holds for it."""
+    import hashlib
+
+    pkg = ROOT / "nur-bayan"
+    for page in (ROOT / "pages").glob("*.json"):
+        assert (pkg / "pages" / page.name).read_bytes() == page.read_bytes(), page.name
+    for line in (pkg / "checksums.txt").read_text(encoding="utf-8").splitlines():
+        digest, name = line.split("  ", 1)
+        assert hashlib.sha256((pkg / name).read_bytes()).hexdigest() == digest, name
 
 
 def main() -> int:

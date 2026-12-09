@@ -7,7 +7,11 @@
  *   NurBayan.renderCard(card, section, style)  -> <li> element
  *   NurBayan.renderPage(page, style)           -> <article> element
  *   NurBayan.fitRows(scope)                    after layout
+ *   NurBayan.cardText(card, style, kind)       the drawn words of a card alone
+ *   NurBayan.spokenText(card)                  its text for screen readers
  *
+ * init takes the wasm and fonts as base64 (assets.js) or as bytes
+ * (ArrayBuffer or Uint8Array), for a site that serves them as files.
  * style is fonts/fonts.json (colours, pills). Load ../fonts/fonts.css first,
  * and before init: vendor/hb.js, vendor/hbjs.js (harfbuzzjs 0.10.3), assets.js.
  * Once init has resolved, every card is drawn in SVG (HarfBuzz glyph paths).
@@ -100,7 +104,10 @@
   // The spaces between drawn words keep the drawing font's own width.
   const SPACE_FAMILY = { quran: "Nur Hafs Space", free: "Nur Free Space", book: "Nur Book Space" };
 
+  // assets.js carries base64 text; a site that fetches the files passes bytes.
   function fromBase64(text) {
+    if (text instanceof ArrayBuffer) return new Uint8Array(text);
+    if (ArrayBuffer.isView(text)) return new Uint8Array(text.buffer, text.byteOffset, text.byteLength);
     const bin = atob(text);
     const bytes = new Uint8Array(bin.length);
     for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
@@ -510,5 +517,6 @@
     }
   }
 
-  root.NurBayan = { init, setCardFont, hasBookFont, renderCard, renderPage, fitRows, shapeWord, pieces };
+  root.NurBayan = { init, setCardFont, hasBookFont, renderCard, renderPage, fitRows, shapeWord, pieces,
+    cardText, spokenText };
 })(typeof window !== "undefined" ? window : globalThis);
